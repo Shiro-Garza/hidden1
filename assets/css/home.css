@@ -1,186 +1,136 @@
-/* ==========================
-   General reset
-========================== */
+/* General Site Settings */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* ==========================
-   Body and fonts
-========================== */
 body {
-    background-color: white;
-    color: #00308F;
-    font-family: 'Orbitron', sans-serif;
+  background-color: white;
+  color: #00308F;
+  font-family: 'Orbitron', sans-serif;
 }
 
-/* ==========================
- Header
-========================== */
-.main-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 40px;
-    background-color: white;
-    border-bottom: 2px solid #00308F;
+/* start page container */
+@media (min-width: 768px) {
+  .container {
+    width: 700px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    width: 900px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    width: 1200px;
+  }
+}
+/* end page container */
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: white !important;
+  border-bottom: 1px solid #00308F;
 }
 
-/* Logos */
-.header-logo {
-    height: 90px;
-    width: auto;
-    max-width: 100%;
+.navbar img {
+  height: 50px;
+  width: auto;
+  max-width: 100%;
 }
 
-/* Header text */
-.logo-text {
+.navbar .nav-title {
   font-family: 'Orbitron', sans-serif;
   font-size: 1.5rem;
-  color: #00308F;
+  color: #00308F !important;
   font-weight: bold;
-  margin: 0 auto; /* centers horizontally */
+  text-decoration: none !important;
 }
 
-
-
-/* ==========================
-   Navigation
-========================== */
-.top-nav {
-    display: flex;
-    gap: 25px;
-}
-
-/* Header Navigation Font Fix */
-.top-nav a,
-.top-nav button.nav {
+.navbar a {
   font-family: 'Orbitron', sans-serif;
   font-weight: 700;
   letter-spacing: 1px;
-  color: #00308F; /* Air Force blue */
+  color: #00308F;
   text-transform: uppercase;
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
-.top-nav a:hover,
-.top-nav button.nav:hover {
-  color: #E27D3C; /* Accent orange from site palette */
+.navbar a:hover {
+  color: #E27D3C;
 }
 
-.top-nav a.active {
-  color: #E27D3C; /* highlight the current page */
+/* Overlay */
+.hero {
+  background: url('../images/cadetwing-2025.jpg') no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 700px;
 }
 
-
-/* ===== DROPDOWN MENU STYLES ===== */
-
-/* General nav item container */
-.nav-item {
-    position: relative;
-    display: inline-block;
+.hero img {
+  height: 100px;
+  height: 100px;
 }
 
-/* Shared dropdown button styles (POC + Resources) */
-#poc-button,
-#Resources-button {
-    background: transparent;
-    border: none;
-    color: #00308F;
-    font-weight: bold;
-    cursor: pointer;
-    font-family: 'Orbitron', sans-serif;
-    font-size: 1rem;
-    padding: 0;
-    transition: color 0.3s ease;
+.hero h1 {
+  color: #E27D3C;
 }
 
-#poc-button:hover,
-#Resources-button:hover {
-    color: #005bbb;
+.hero h2 {
+  color: #00308F;
 }
 
-/* Shared submenu container styles */
-#poc-submenu,
-#Resources-submenu {
-    display: none;
-    position: absolute;
-    background-color: white;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-    z-index: 1000;
-    min-width: 180px;
-    flex-direction: column;
-    padding: 5px 0;
-    border-radius: 6px;
+/* Divider */
+.divider {
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 0px;
+  padding-left: 60px;
+  padding-right: 60px;
 }
 
-/* Individual submenu items */
-.submenu-item {
-    padding: 8px 12px;
+.divider .fa {
+  color: #00308F;
+  font-size: 60px;
+  margin-bottom: 10px;
 }
 
-/* Submenu links */
-.submenu-link {
-    color: #00308F;
-    text-decoration: none;
-    font-weight: bold;
-    font-family: 'Roboto', sans-serif;
-    display: block;
-    transition: background-color 0.3s ease, color 0.3s ease;
+/* Image Carousel */
+.carousel {
+  position: relative;
+  width: 100%;
+  margin: 0px auto;
+  overflow: hidden;
 }
-
-.submenu-link:hover {
-    background-color: #e5e5e5;
-    color: #001f66;
-}
-
-/* Ensure dropdown arrow spacing */
-.nav-item button::after {
-    content: "";
-    margin-left: 5px;
-}
-
-/* Optional: make dropdowns align neatly below the buttons */
-.nav-item {
-    vertical-align: middle;
-}
-
-/* ==========================
-   Carousel
-========================== */
-.carousel-container {
-    position: relative;
-    width: 100%;
-    margin: 10px auto;
-    overflow: hidden;
-}
-
-.carousel-track { display: flex; transition: transform 0.5s ease-in-out; }
 
 .carousel-item {
-    min-width: 100%;
-    position: relative;
-    text-align: center;
+  min-width: 100%;
+  position: relative;
+  text-align: center;
 }
 
-/* Keep original height on desktop */
 .carousel-item img {
-    width: 100%;
-    height: 400px;
-    object-fit: cover;
+  width: 100vw;
+  height: 90vh;
+  object-fit: cover;
+  display:inline-block;
 }
 
-/* Carousel text overlay */
 .carousel-text {
   position: absolute;
-  bottom: 20px;
+  bottom: 40px;
   left: 50%;
   transform: translateX(-50%);
   color: white;
-  background-color: rgba(0,0,0,0.5);
+  background-color: rgba(0, 0, 0, 0.5);
   padding: 10px 20px;
   border-radius: 5px;
   font-family: 'Roboto', sans-serif;
@@ -189,55 +139,12 @@ body {
   letter-spacing: 1px;
 }
 
-/* Carousel buttons */
-.carousel-button {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background-color: rgba(0,0,0,0.5);
-    color: white;
-    font-size: 2rem;
-    border: none;
-    padding: 10px;
-    cursor: pointer;
-    z-index: 2;
-    border-radius: 5px;
+.callout {
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
 
-/* ==========================
-   Carousel Indicators
-========================== */
-.carousel-indicators {
-    position: absolute;
-    bottom: 15px;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    gap: 10px;
-    z-index: 6;
-}
-
-.carousel-indicators div {
-    width: 12px;
-    height: 12px;
-    background-color: rgba(255, 255, 255, 0.5);
-    border-radius: 50%;
-    cursor: pointer;
-    transition: background-color 0.3s ease, transform 0.3s ease;
-}
-
-.carousel-indicators div.active {
-    background-color: white;
-    transform: scale(1.2);
-}
-
-
-.prev { left: 10px; }
-.next { right: 10px; }
-
-/* ==========================
-   DET 842 OPPORTUNITIES
-========================== */
+/* DET 842 OPPORTUNITIES */
 .det-news {
   text-align: center;
   padding: 40px 0;
@@ -246,14 +153,16 @@ body {
 
 .det-news-header {
   font-family: 'Orbitron', sans-serif;
-  color: #00308F; /* Air Force blue */
+  color: #00308F;
+  /* Air Force blue */
   font-size: 2rem;
   margin-bottom: 50px;
 }
 
 .news-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* exactly 3 per row */
+  grid-template-columns: repeat(3, 1fr);
+  /* exactly 3 per row */
   gap: 20px;
   width: 85%;
   margin: 0 auto;
@@ -269,17 +178,19 @@ body {
   cursor: pointer;
   width: 100%;
   max-width: 400px;
-  aspect-ratio: 4 / 3; /* Keeps all cards the same proportion */
+  aspect-ratio: 4 / 3;
+  /* Keeps all cards the same proportion */
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
 }
 
-.news-item img {
+.card img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Crop without stretching */
-  border-radius: 12px;
+  object-fit: cover;
+  /* Crop without stretching */
+  /* border-radius: 12px; */
   display: block;
 }
 
@@ -292,7 +203,7 @@ body {
   position: absolute;
   bottom: 0;
   width: 100%;
-  background: rgba(0,0,0,0.5);
+  background: rgba(0, 0, 0, 0.5);
   color: white;
   text-transform: uppercase;
   padding: 12px;
@@ -302,55 +213,56 @@ body {
   border-bottom-right-radius: 12px;
 }
 
-/* ==========================
-   Info Sections
-========================== */
+/* Info Sections */
 .info-sections {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 40px;
-    max-width: 1200px;
-    margin: 50px auto;
-    padding: 0 20px;
-    text-align: center;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+  text-align: center;
 }
 
-.info-item { background-color: white; }
+.info-item {
+  background-color: white;
+}
 
 .info-header {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 1.5rem;
-    color: #00308F;
-    position: relative;
-    display: inline-block;
-    margin-bottom: 20px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  color: #00308F;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
 }
 
 .info-header::after {
-    content: "";
-    display: block;
-    width: 60%;
-    height: 3px;
-    background-color: #00308F;
-    margin: 8px auto 0;
+  content: "";
+  display: block;
+  width: 60%;
+  height: 3px;
+  background-color: #00308F;
+  margin: 8px auto 0;
 }
 
 .info-list {
-    list-style-type: none;
-    padding: 0;
-    margin: 0;
-    font-family: 'Roboto', sans-serif;
-    font-size: 1rem;
-    color: #00308F;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  color: #00308F;
 }
 
-.info-list li { 
-  margin-bottom: 10px; 
+.info-list li {
+  margin-bottom: 10px;
 }
 
 /* CONNECT SECTION */
 .connect-section {
-  background-color: #00308F; /* light gray */
+  background-color: #00308F;
+  /* light gray */
   padding: 50px 10%;
   display: flex;
   justify-content: center;
@@ -362,7 +274,8 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap; /* allows stacking on mobile */
+  flex-wrap: wrap;
+  /* allows stacking on mobile */
   width: 100%;
   max-width: 1200px;
 }
@@ -379,8 +292,6 @@ body {
   margin-bottom: 20px;
   position: relative;
 }
-
-
 
 .social-links {
   list-style: none;
@@ -416,7 +327,7 @@ body {
   width: 250px;
   height: auto;
   border-radius: 12px;
-  box-shadow: 4px 4px 12px rgba(0,0,0,0.1);
+  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .social-links a {
@@ -439,54 +350,4 @@ footer {
   font-family: 'Roboto', sans-serif;
   text-align: center;
   padding: 1rem 0;
-}
-
-/* Responsive adjustments */
-@media (max-width: 768px) {
-  .connect-content {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .connect-left h2::after {
-    margin: 8px auto 0;
-  }
-
-  .connect-right {
-    margin-top: 20px;
-  }
-}
-
-
-/* ==========================
-   Mobile Responsiveness
-========================== */
-
-/* Tablets / small screens */
-@media (max-width: 768px) {
-    /* Stack header */
-    .main-header { flex-direction: column; align-items: center; }
-    .logo-text { font-size: 1.5rem; margin: 10px 0; text-align: center; }
-
-    /* Nav wrap */
-    .top-nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-        width: 100%;
-    }
-
-    /* News and info sections stack */
-    .news-grid { grid-template-columns: 1fr; }
-    .info-sections { grid-template-columns: 1fr; gap: 30px; }
-
-    /* Carousel scales on smaller screens */
-    .carousel-item img { height: auto; }
-}
-
-/* Small phones */
-@media (max-width: 480px) {
-    .top-nav a, .nav-item { flex: 1 1 100%; margin: 5px 0; text-align: center; }
-    #poc-submenu { width: 100%; box-sizing: border-box; }
-    .carousel-text { font-size: 1rem; padding: 6px 10px; }
 }

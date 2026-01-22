@@ -2,334 +2,301 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UT San Antonio Detachment 842</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UT San Antonio Detachment 842</title>
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/materials.css">
-    <link rel="stylesheet" href="assets/css/home.css">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <!-- Javascript -->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
 </head>
 
 <body>
-    <!-- ================= NAV BAR ================= -->
-    <!-- Header -->
-    <header class="main-header">
+  <!-- ================= NAV BAR ================= -->
+  <nav class="navbar navbar-expand-lg sticky-top" aria-label="Fifth navbar example">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/images/detlogo.png" class="header-logo">
+      </a>
+      <a class="nav-title-sm d-lg-none" href="index.html">DETACHMENT 842</a>
+      <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbar"
+        aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="navbar-collapse collapse" id="navbar" style="">
+        <a class="nav-title me-auto d-none d-lg-block" href="index.html">UT SAN ANTONIO DETACHMENT 842</a>
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"> <a class="nav-link" href="index.html">Home</a> </li>
+          <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
+              aria-expanded="false">Resources</a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li><a class="dropdown-item" href="materials.html">Materials</a></li>
+              <li><a class="dropdown-item" href="dc_videos.html">D&C Videos</a></li>
+              <li><a class="dropdown-item" href="poc_afscs.html">POC AFSCs</a></li>
+              <li><a class="dropdown-item" href="clubs.html">Extracurriculars</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
+              aria-expanded="false">POC Access</a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li><a class="dropdown-item" href="poc_login.html?target=pdt.html">PDT Continuity</a></li>
+              <li><a class="dropdown-item" href="poc_login.html?target=pocjob.html">POC Job Continuity</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Command Staff Log-In</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-
-        <!-- Logos -->
-        <img src="assets/images/airforcelogo.jpg" alt="Air Force Logo" class="header-logo">
-        <img src="assets/images/spaceforcedelta.jpg" alt="Space Force Logo" class="header-logo">
-        <a href="home.html">
-            <img src="assets/images/detlogo.png" alt="DET Logo" class="header-logo">
-        </a>
-
-        <!-- Text -->
-        <div class="logo-text">UT SAN ANTONIO DETACHMENT 842</div>
-        <nav class="top-nav">
-            <!-- <a href="weekly_folders.html" target="_blank">WEEKLY FOLDERS</a> -->
-            <a href="home.html" target="_blank">HOME</a>
-
-            <!-- Resources dropdown -->
-            <div class="nav-item" id="Resources-access">
-                <button class="nav" id="Resources-button">RESOURCES ▾</button>
-                <div class="submenu" id="Resources-submenu" style="display: none;">
-                    <div class="submenu-item">
-                        <a href="materials.html" class="submenu-link">MATERIALS</a>
-                    </div>
-                    <div class="submenu-item">
-                        <a href="dc_videos.html" class="submenu-link">D&C VIDEOS</a>
-                    </div>
-                    <div class="submenu-item">
-                        <a href="poc_afscs.html" class="submenu-link">POC AFSCs</a>
-                    </div>
-                    <div class="submenu-item">
-                        <a href="clubs.html" class="submenu-link">CLUBS</a>
-                    </div>
+  <section class="det-news text-uppercase">
+    <h2 class="header mb-4">manuals</h2>
+    <div class="container text-center mb-5">
+      <div class="row">
+        <div class="col-6 col-md-3">
+          <a href="https://static.e-publishing.af.mil/production/1/saf_ds/publication/afh33-337/afh33-337.pdf"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/nsop-cadets.JPG" alt="Air Force Public Affairs">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>tongue and quill</p>
                 </div>
+              </div>
             </div>
-
-            <!-- POC ACCESS dropdown -->
-            <div class="nav-item" id="poc-access">
-                <button class="nav" id="poc-button">POC ACCESS ▾</button>
-                <div class="submenu" id="poc-submenu" style="display: none;">
-                    <div class="submenu-item">
-                        <a href="poc_login.html?target=pdt.html" class="submenu-link">PDT CONTINUITY</a>
-                    </div>
-                    <div class="submenu-item">
-                        <a href="poc_login.html?target=pocjob.html" class="submenu-link">POC JOB CONTINUITY</a>
-                    </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3">
+          <a href="https://drive.google.com/file/d/100AjqdQjNLNnUnklSw7198M9qPBhUpPT/view?usp=sharing" target="_blank"
+            class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/mti.jpg" alt="BMT Graduation">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>bmt manual</p>
                 </div>
+              </div>
             </div>
-
-        </nav>
-    </header>
-
-    <!-- Manuals Section -->
-    <section class="resources-category drill">
-        <h2>MANUALS</h2>
-        <div class="box">
-            <a href="https://drive.google.com/file/d/1fEAs3OxTYTxco6f3q_yPXICw8G4ow7V4/view?usp=sharing" target="_blank"
-                rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/tongueandquill.png" alt="Tongue and Quill">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">TONGUE AND QUILL</span>
-                    </div>
-                </div>
-            </a>
-
-            <a href="https://drive.google.com/file/d/100AjqdQjNLNnUnklSw7198M9qPBhUpPT/view?usp=sharing" target="_blank"
-                rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/bmtmanual.JPG" alt="BMT Manual">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">BMT MANUAL</span>
-                    </div>
-                </div>
-            </a>
-
-            <a href="https://drive.google.com/file/d/1mgesz4NkT7A6ygfLTLznJvNTRVOM9AzK/view?usp=sharing" target="_blank"
-                rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/dafpam.JPG" alt="DAFPAM">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">DAFPAM</span>
-                    </div>
-                </div>
-            </a>
-
-            <a href="https://drive.google.com/file/d/1JMDQ4s7QINQZKSGalcwKE_csyoyOZKg3/view?usp=sharing" target="_blank"
-                rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/dafi.png" alt="DAFI 36-2903">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">DAFI 36-2903</span>
-                    </div>
-                </div>
-            </a>
+          </a>
         </div>
-    </section>
-
-    <!-- Important DocumentsS Section -->
-    <section class="resources-category fitness">
-        <h2>IMPORTANT DOCUMENTS</h2>
-        <div class="box">
-            <a href="https://drive.google.com/file/d/1qmK8g_n3cw7FuCjmOV3HbBQtHOAsOrXQ/view?usp=sharing" target="_blank"
-                rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/fsq.png" alt="FSQ">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">FSQ</span>
-                    </div>
+        <div class="col-6 col-md-3">
+          <a href="https://static.e-publishing.af.mil/production/1/af_a1/publication/dafi36-2903/dafi36-2903.pdf"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/mti-inspection.JPG" alt="Dress and Appearance"
+                style="transform: scale(1.15); object-position: 50% center">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>DAFI 36-2903</p>
                 </div>
-            </a>
-
-            <a href="https://drive.google.com/file/d/1cfLp1soYvIzkgndN9Eot9Rny3E2pqoXU/view?usp=sharin" target="_blank"
-                rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/ptscorecard.png" alt="PT Scorecard">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">PT SCORECARD</span>
-                    </div>
-                </div>
-            </a>
-
-            <a href="https://docs.google.com/presentation/d/1q8JqKH_S3DquAiKdHp2AUGq6_s1AVJRX_OEEXQfeVSg/edit?usp=sharing"
-                target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/warriorknowledgespring2026.png" alt="Warrior Knowledge">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">WARRIOR KNOWLEDGE</span>
-                    </div>
-                </div>
-            </a>
-
-            <a href="https://drive.google.com/file/d/1Yy3I09t5h0ktfkBo6JTNdyIlHrZ3YrLM/view?usp=drive_link"
-                target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/orgchartspring2026.png" alt="Org Chart" style="height: 50%;">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">ORG CHART</span>
-                    </div>
-                </div>
-            </a>
-
-            <a href="https://drive.google.com/file/d/1ZoVTH5FquTxbPX4ODn_9cVIMbuhSqUbN/view?usp=drive_link"
-                target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/cadethandbookspring2026.png" alt="Cadet Handbook">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">CADET HANDBOOK</span>
-                    </div>
-                </div>
-            </a>
-
-            <a href="https://drive.google.com/file/d/1h2btAdgZBV_xmu2O8GNHz_zHIOqnLqI0/view?usp=sharing" target="_blank"
-                rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/form2.png" alt="Form 2">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">FORM 2</span>
-                    </div>
-                </div>
-            </a>
-
-            <a href="https://docs.google.com/document/d/10e144jED8t1q-PBqj7wUy2A_aH4YCcsFMYC8okrypKQ/edit?usp=sharing"
-                target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/carousel_1.JPG" alt="ORI step by step">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">ORI STEP BY STEP</span>
-                    </div>
-                </div>
-            </a>
+              </div>
+            </div>
+          </a>
         </div>
-    </section>
-
-
-    <!-- Template Section -->
-    <section class="resources-category other">
-        <h2>TEMPLATES</h2>
-        <div class="box">
-            <a href="https://docs.google.com/document/d/1Jhlqjud2BrKhGCEbPxmEwlnqe2itHFZk/edit?usp=sharing&ouid=109263377781552805610&rtpof=true&sd=true"
-                target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/memotemplate.png" alt="Memo Template">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">MEMO TEMPLATE</span>
-                    </div>
+        <div class="col-6 col-md-3 ">
+          <a href="https://static.e-publishing.af.mil/production/1/af_a1/publication/dafpam34-1203/dafpam34-1203.pdf"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/dafpam.JPG" alt="Pass In Review">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>dafpam 34-1203</p>
                 </div>
-            </a>
-
-            <a href="https://docs.google.com/presentation/d/1nqc0TabF6_baWVnYobqyd2tNra4q7RvR/edit?usp=sharing&ouid=109263377781552805610&rtpof=true&sd=true"
-                target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/slidetemplate.png" alt="Slides Template">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">SLIDES TEMPLATE</span>
-                    </div>
-                </div>
-            </a>
-
-            <a href="https://docs.google.com/document/d/1NnspVk0H9aOWx_imNZTucp0_FKy1scJ9/edit?usp=sharing&ouid=115151021899360603970&rtpof=true&sd=true"
-                target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/flightrankings.png" alt="Flight Rankings">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">FLIGHT RANKINGS</span>
-                    </div>
-                </div>
-            </a>
+              </div>
+            </div>
+          </a>
         </div>
-
-
-    </section>
-
-    <!-- Other Section -->
-    <section class="resources-category det">
-        <h2>OTHER</h2>
-        <div class="box">
-            <a href="https://docs.google.com/document/d/1gCW1pfp_ax7Q7-QH17Vdci_Kql_HHfL9UNANJTPw1HU/edit?usp=sharing"
-                target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/pastpaalbums.jpg" alt="PA Album">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">PAST PA ALBUMS</span>
-                    </div>
+      </div>
+    </div>
+    <h2 class="header mb-4">Cadet Resources</h2>
+    <div class="container text-center mb-5">
+      <div class="row">
+        <div class="col-6 col-md-3">
+          <a href="https://drive.google.com/file/d/1ZoVTH5FquTxbPX4ODn_9cVIMbuhSqUbN/view?usp=drive_link"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/nsop-f25.JPG" alt="Air Force Public Affairs">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>cadet handbook</p>
                 </div>
-            </a>
-
-            <a href="https://wings.holmcenter.com/" target="_blank" rel="noopener noreferrer">
-                <div class="card">
-                    <div class="card_container">
-                        <img src="assets/images/wings.png" alt="WINGS">
-                    </div>
-                    <div class="sub-card named">
-                        <span class="text_span">WINGS</span>
-                    </div>
+              </div>
+            </div>
+          </a>
+          <a href="https://drive.google.com/file/d/1pg3Xbta-7zNaX3Bi3BzwyXk6eexv80ER/view?usp=drivesdk" target="_blank"
+            class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/career-day.JPG" alt="Pass In Review">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>usaf form 724</p>
                 </div>
-            </a>
-
-    </section>
-
-    <footer>
-        <p>© 2025 Detachment 842 | University of Texas at San Antonio</p>
-    </footer>
-
-    <script>
-        const pocButton = document.getElementById('poc-button');
-        const pocMenu = document.getElementById('poc-submenu');
-
-        pocButton.addEventListener('click', () => {
-            pocMenu.style.display = pocMenu.style.display === 'block' ? 'none' : 'block';
-        });
-
-        document.addEventListener('click', (e) => {
-            if (!document.getElementById('poc-access').contains(e.target)) {
-                pocMenu.style.display = 'none';
-            }
-        });
-    </script>
-
-    <!-- dropdown script -->
-    <script>
-        const ResourcesButton = document.getElementById('Resources-button');
-        const ResourcesMenu = document.getElementById('Resources-submenu');
-
-        // Toggle visibility for each dropdown
-        pocButton.addEventListener('click', () => {
-            pocMenu.style.display = pocMenu.style.display === 'block' ? 'none' : 'block';
-            ResourcesMenu.style.display = 'none'; // close other menu if open
-        });
-
-        ResourcesButton.addEventListener('click', () => {
-            ResourcesMenu.style.display = ResourcesMenu.style.display === 'block' ? 'none' : 'block';
-            pocMenu.style.display = 'none'; // close other menu if open
-        });
-
-        // Close both menus if clicking outside
-        document.addEventListener('click', (e) => {
-            if (!document.getElementById('poc-access').contains(e.target) &&
-                !document.getElementById('Resources-access').contains(e.target)) {
-                pocMenu.style.display = 'none';
-                ResourcesMenu.style.display = 'none';
-            }
-        });
-    </script>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3">
+          <a href="https://drive.google.com/file/d/1Yy3I09t5h0ktfkBo6JTNdyIlHrZ3YrLM/view?usp=drive_link"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/change-of-command.JPG" alt="BMT Graduation">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>organization chart</p>
+                </div>
+              </div>
+            </div>
+          </a>
+          <a href="https://drive.google.com/file/d/1qmK8g_n3cw7FuCjmOV3HbBQtHOAsOrXQ/view?usp=sharing" target="_blank"
+            class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/log-pt.JPG" alt="Pass In Review" style="transform: scale(1.2);">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>FSQ</p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3">
+          <a href="https://docs.google.com/presentation/d/1q8JqKH_S3DquAiKdHp2AUGq6_s1AVJRX_OEEXQfeVSg/edit?usp=sharing"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/warrior-knowledge.JPG" alt="Dress and Appearance">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>warrior knowledge</p>
+                </div>
+              </div>
+            </div>
+          </a>
+          <a href="https://drive.google.com/file/d/1cfLp1soYvIzkgndN9Eot9Rny3E2pqoXU/view?usp=sharin" target="_blank"
+            class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/glasser-hero.JPG" alt="Pass In Review" style="transform: scale(1.2);">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>pt scorecard</p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3 ">
+          <a href="https://drive.google.com/file/d/1h2btAdgZBV_xmu2O8GNHz_zHIOqnLqI0/view?usp=sharing" target="_blank"
+            class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/honor-guard.JPG" alt="Pass In Review">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>AFROTC form 2</p>
+                </div>
+              </div>
+            </div>
+          </a>
+          <a href="https://docs.google.com/document/d/10e144jED8t1q-PBqj7wUy2A_aH4YCcsFMYC8okrypKQ/edit?usp=sharing"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/mti-1.JPG" alt="Pass In Review" style="object-position: 60% center;">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>ori procedures</p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <h2 class="header mb-4">templates</h2>
+    <div class="container text-center mb-5">
+      <div class="row justify-content-center align-items-center">
+        <div class="col-6 col-md-3">
+          <a href="https://docs.google.com/document/d/1Jhlqjud2BrKhGCEbPxmEwlnqe2itHFZk/edit?usp=sharing&ouid=109263377781552805610&rtpof=true&sd=true"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/cstaff-takeover.JPG" alt="Air Force Public Affairs"
+                style="object-position: 100% 100%;">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>memorandums</p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3">
+          <a href="https://docs.google.com/presentation/d/1nqc0TabF6_baWVnYobqyd2tNra4q7RvR/edit?usp=sharing&ouid=109263377781552805610&rtpof=true&sd=true"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/auditorium.JPG" alt="BMT Graduation">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>slides</p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3">
+          <a href="https://docs.google.com/document/d/1dv_wETftru9E-O4RH7Cc6K50he0J0rQ9/edit?usp=sharing&ouid=101999497999038349968&rtpof=true&sd=true"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/zoe-pose.JPG" alt="Dress and Appearance">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>flight rankings</p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <h2 class="header mb-4">other</h2>
+    <div class="container text-center mb-5">
+      <div class="row justify-content-center align-items-center">
+        <div class="col-6 col-md-3">
+          <a href="https://docs.google.com/document/d/1gCW1pfp_ax7Q7-QH17Vdci_Kql_HHfL9UNANJTPw1HU/edit?usp=sharing"
+            target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/pastpaalbums.jpg" alt="Air Force Public Affairs">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>Past PA Albums</p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-6 col-md-3">
+          <a href="https://wings.holmcenter.com/" target="_blank" class="news-link">
+            <div class="card mb-3">
+              <img src="assets/images/materials/bmtmanual.JPG" alt="BMT Graduation">
+              <div class="card-img-overlay">
+                <div class="card-text">
+                  <p>WINGS</p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+  </section>
+  <footer>
+    <p>© 2025 Detachment 842 | University of Texas at San Antonio</p>
+  </footer>
 </body>
 
 </html>

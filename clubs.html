@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,64 +9,56 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet" />
 
-  <!-- CSS -->
-  <link rel="stylesheet" href="assets/css/home.css" />
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
   <link rel="stylesheet" href="assets/css/clubs.css" />
+
+  <!-- Javascript -->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
 </head>
+
 <body>
-
   <!-- ================= NAV BAR ================= -->
-    <!-- Header -->
-    <header class="main-header">
-
-
-    <!-- Logos -->
-    <img src="assets/images/airforcelogo.jpg" alt="Air Force Logo" class="header-logo">
-    <img src="assets/images/spaceforcedelta.jpg" alt="Space Force Logo" class="header-logo">
-          <a href="home.html">
-  <img src="assets/images/detlogo.png" alt="DET Logo" class="header-logo">
-</a>
-
-    <!-- Text -->
-        <div class="logo-text">UT SAN ANTONIO DETACHMENT 842</div>
-        <nav class="top-nav">
-           <!-- <a href="weekly_folders.html" target="_blank">WEEKLY FOLDERS</a> -->
-            <a href="home.html" target="_blank">HOME</a>
-
-            <!-- Resources dropdown -->
-    <div class="nav-item" id="Resources-access">
-        <button class="nav" id="Resources-button">RESOURCES ▾</button>
-        <div class="submenu" id="Resources-submenu" style="display: none;">
-            <div class="submenu-item">
-                <a href="materials.html" class="submenu-link">MATERIALS</a>
-            </div>
-              <div class="submenu-item">
-                <a href="dc_videos.html" class="submenu-link">D&C VIDEOS</a>
-            </div>
-            <div class="submenu-item">
-                <a href="poc_afscs.html" class="submenu-link">POC AFSCs</a>
-            </div>
-              <div class="submenu-item">
-                <a href="clubs.html" class="submenu-link">CLUBS</a>
-            </div>
-        </div>
+  <nav class="navbar navbar-expand-lg sticky-top" aria-label="Fifth navbar example">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/images/detlogo.png" class="header-logo">
+      </a>
+      <a class="nav-title-sm d-lg-none" href="index.html">DETACHMENT 842</a>
+      <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbar"
+        aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="navbar-collapse collapse" id="navbar" style="">
+        <a class="nav-title me-auto d-none d-lg-block" href="index.html">UT SAN ANTONIO DETACHMENT 842</a>
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"> <a class="nav-link" href="index.html">Home</a> </li>
+          <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
+              aria-expanded="false">Resources</a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li><a class="dropdown-item" href="materials.html">Materials</a></li>
+              <li><a class="dropdown-item" href="dc_videos.html">D&C Videos</a></li>
+              <li><a class="dropdown-item" href="poc_afscs.html">POC AFSCs</a></li>
+              <li><a class="dropdown-item" href="clubs.html">Extracurriculars</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
+              aria-expanded="false">POC Access</a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li><a class="dropdown-item" href="poc_login.html?target=pdt.html">PDT Continuity</a></li>
+              <li><a class="dropdown-item" href="poc_login.html?target=pocjob.html">POC Job Continuity</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Command Staff Log-In</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
     </div>
-
-    <!-- POC ACCESS dropdown -->
-         <div class="nav-item" id="poc-access">
-    <button class="nav" id="poc-button">POC ACCESS ▾</button>
-    <div class="submenu" id="poc-submenu" style="display: none;">
-        <div class="submenu-item">
-            <a href="poc_login.html?target=pdt.html" class="submenu-link">PDT CONTINUITY</a>
-        </div>
-        <div class="submenu-item">
-            <a href="poc_login.html?target=pocjob.html" class="submenu-link">POC JOB CONTINUITY</a>
-        </div>
-    </div>
-</div>
-
-        </nav>
-    </header>
+  </nav>
 
 
   <!-- Main Club Section -->
@@ -73,7 +66,7 @@
     <!-- Club 1 -->
     <div class="club-card">
       <div class="club-image">
-        <img src="assets/images/valor_club.png" alt="Valor" />
+        <img src="assets/images/clubs/valor_club.png" alt="Valor" />
       </div>
       <div class="club-info">
         <div class="club-header">
@@ -84,7 +77,9 @@
           <button class="dropdown-btn">▼</button>
         </div>
         <div class="club-details">
-          <p><strong>Mission:</strong> Valor aims to aid others in growing a relationship with God and how to apply it while serving in the military. Valor is open to everyone, and all cadets, regardless of background or faith, are welcomed.</p>
+          <p><strong>Mission:</strong> Valor aims to aid others in growing a relationship with God and how to apply it
+            while serving in the military. Valor is open to everyone, and all cadets, regardless of background or faith,
+            are welcomed.</p>
           <p><strong>Candidacy:</strong> N/A, Join anytime!</p>
           <p><strong>Meeting Times:</strong> Every Thursday after LLAB, 1900-2000</p>
         </div>
@@ -92,56 +87,61 @@
     </div>
 
     <!-- Club 2 -->
-     <div class="club-card">
+    <div class="club-card">
       <div class="club-image">
-        <img src="assets/images/aaslogo.png" alt="Arnold Air Society" />
+        <img src="assets/images/clubs/aaslogo.png" alt="Arnold Air Society" />
       </div>
       <div class="club-info">
         <div class="club-header">
           <div>
             <h3>ARNOLD AIR SOCIETY</h3>
-            <p class="contact">Contact: <span>Squadron Commander - C/Burri | Deputy SQ Commander - C/Scroggins</span></p>
+            <p class="contact">Contact: <span>Squadron Commander - C/Burri | Deputy SQ Commander - C/Scroggins</span>
+            </p>
           </div>
           <button class="dropdown-btn">▼</button>
         </div>
         <div class="club-details">
-          <p><strong>Mission:</strong>Join to be a part of a squadron defined by professionalism, respect, and servant leadership. Develop as a cadet through
-            meaningful service and contribute to a supportive community that upholds the highest standards embodying the ideals of Arnold Air Society and the
+          <p><strong>Mission:</strong>Join to be a part of a squadron defined by professionalism, respect, and servant
+            leadership. Develop as a cadet through
+            meaningful service and contribute to a supportive community that upholds the highest standards embodying the
+            ideals of Arnold Air Society and the
             US Air and Space Forces. </p>
           <p><strong>Candidacy:</strong> Fall Semester Only</p>
           <p><strong>Meeting Times:</strong> Candidacy: Tuesdays, 1600–1800 | Actives: Biweekly Thursdays, 1825–1855</p>
-          <p><strong>Benefits:</strong> Arnold Air Society offers cadets opportunities for leadership development, professional growth
-            through guest speakers and events, community service, access to national scholarships, and participation in conferences like RCON and NATCON.</p>
+          <p><strong>Benefits:</strong> Arnold Air Society offers cadets opportunities for leadership development,
+            professional growth
+            through guest speakers and events, community service, access to national scholarships, and participation in
+            conferences like RCON and NATCON.</p>
         </div>
       </div>
     </div>
 
-     <!-- Club 3 -->
+    <!-- Club 3 -->
     <div class="club-card">
       <div class="club-image">
-        <img src="assets/images/honorguardlogo.png" alt="Honor Guard" />
+        <img src="assets/images/clubs/honorguardlogo.png" alt="Honor Guard" />
       </div>
       <div class="club-info">
         <div class="club-header">
           <div>
             <h3>HONOR GUARD</h3>
-            <p class="contact">Contact(s): <span> Commander - C/Talamantez | Deputy Commander - C/Valadez</span></p>
+            <p class="contact">Contact(s): <span> Commander - C/Vazquez, I. | Deputy Commander - C/Davis, W.</span></p>
           </div>
           <button class="dropdown-btn">▼</button>
         </div>
         <div class="club-details">
           <p><strong>Mission: </strong> Ensure the preservation of Air Force & Space Force heritage through training,
-            adherence to standards, and promotion of traditions.  </p>
-           <p><strong>Candidacy:</strong> Come to practice, take the test, and be a part of Honor Guard!</p>
+            adherence to standards, and promotion of traditions. </p>
+          <p><strong>Candidacy:</strong> Come to practice, take the test, and be a part of Honor Guard!</p>
           <p><strong>Meeting Times:</strong> Monday and Wednesday 1430-1530, Friday 1300-1400</p>
         </div>
       </div>
     </div>
 
-     <!-- Club 4 -->
+    <!-- Club 4 -->
     <div class="club-card">
       <div class="club-image">
-        <img src="assets/images/i5_club.png" alt="i5" />
+        <img src="assets/images/clubs/i5_club.png" alt="i5" />
       </div>
       <div class="club-info">
         <div class="club-header">
@@ -152,18 +152,21 @@
           <button class="dropdown-btn">▼</button>
         </div>
         <div class="club-details">
-          <p><strong>Mission:</strong> If you’re curious about Space, Cyber, or Intel, i5 is the place to be. We bring cadets together to lead, collaborate, and innovate while developing real-world skills that make an impact.</p>
+          <p><strong>Mission:</strong> If you’re curious about Space, Cyber, or Intel, i5 is the place to be. We bring
+            cadets together to lead, collaborate, and innovate while developing real-world skills that make an impact.
+          </p>
           <p><strong>Candidacy:</strong> Reach out for more info.</p>
           <p><strong>Meeting Times:</strong> Wednesdays at 1600-1700</p>
-          <p><strong>Benefits:</strong> You can get a ribbon, a cord, and opportunities for an all expense paid visit to national i5 events!</p>
+          <p><strong>Benefits:</strong> You can get a ribbon, a cord, and opportunities for an all expense paid visit to
+            national i5 events!</p>
         </div>
       </div>
     </div>
 
-       <!-- Club 5 -->
+    <!-- Club 5 -->
     <div class="club-card">
       <div class="club-image">
-        <img src="assets/images/boosterclub_club.png" alt="Booster Club" />
+        <img src="assets/images/clubs/boosterclub_club.png" alt="Booster Club" />
       </div>
       <div class="club-info">
         <div class="club-header">
@@ -182,9 +185,9 @@
     </div>
 
     <!-- Club 6 -->
-<div class="club-card">
+    <div class="club-card">
       <div class="club-image">
-        <img src="assets/images/silverwings_club.png" alt="Silver Wings" />
+        <img src="assets/images/clubs/silverwings_club.png" alt="Silver Wings" />
       </div>
       <div class="club-info">
         <div class="club-header">
@@ -195,7 +198,8 @@
           <button class="dropdown-btn">▼</button>
         </div>
         <div class="club-details">
-          <p><strong>Mission:</strong> Silver Wings is a civilian-led organization that fosters civic leadership, community service, and business professionals. </p>
+          <p><strong>Mission:</strong> Silver Wings is a civilian-led organization that fosters civic leadership,
+            community service, and business professionals. </p>
           <p><strong>Candidacy:</strong> Fall and Spring semesters</p>
           <p><strong>Meeting Times:</strong> Tuesdays - 1600</p>
           <p><strong>Benefits:</strong> Community Service and Business Trips (RCON, NATCON, USAA)</p>
@@ -206,9 +210,11 @@
 
   </section>
 
-  <footer> <p>© 2025 Detachment 842 | University of Texas at San Antonio</p> </footer>
+  <footer>
+    <p>© 2025 Detachment 842 | University of Texas at San Antonio</p>
+  </footer>
 
- <!-- JS -->
+  <!-- JS -->
   <script>
     const dropdownButtons = document.querySelectorAll('.dropdown-btn');
 
@@ -243,33 +249,7 @@
     });
 
   </script>
-<!-- dropdown script -->
-<script>
-const pocButton = document.getElementById('poc-button');
-const pocMenu = document.getElementById('poc-submenu');
-const ResourcesButton = document.getElementById('Resources-button');
-const ResourcesMenu = document.getElementById('Resources-submenu');
-
-// Toggle visibility for each dropdown
-pocButton.addEventListener('click', () => {
-  pocMenu.style.display = pocMenu.style.display === 'block' ? 'none' : 'block';
-  ResourcesMenu.style.display = 'none'; // close other menu if open
-});
-
-ResourcesButton.addEventListener('click', () => {
-  ResourcesMenu.style.display = ResourcesMenu.style.display === 'block' ? 'none' : 'block';
-  pocMenu.style.display = 'none'; // close other menu if open
-});
-
-// Close both menus if clicking outside
-document.addEventListener('click', (e) => {
-  if (!document.getElementById('poc-access').contains(e.target) &&
-      !document.getElementById('Resources-access').contains(e.target)) {
-    pocMenu.style.display = 'none';
-    ResourcesMenu.style.display = 'none';
-  }
-});
-</script>
 
 </body>
+
 </html>
