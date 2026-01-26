@@ -1,3 +1,5 @@
+<?php session_start(); ?>
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -39,15 +41,15 @@
             <ul class="dropdown-menu dropdown-menu-lg-end">
               <li><a class="dropdown-item" href="materials.php">Materials</a></li>
               <li><a class="dropdown-item" href="dc_videos.php">D&C Videos</a></li>
-              <li><a class="dropdown-item" href="poc_afscs.php">POC AFSCs</a></li>
+              <li><a class="dropdown-item" href="afscs.php">POC AFSCs</a></li>
               <li><a class="dropdown-item" href="clubs.php">Extracurriculars</a></li>
             </ul>
           </li>
           <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
               aria-expanded="false">POC Access</a>
             <ul class="dropdown-menu dropdown-menu-lg-end">
-              <li><a class="dropdown-item" href="poc_login.php?target=pdt.php">PDT Continuity</a></li>
-              <li><a class="dropdown-item" href="poc_login.php?target=pocjob.php">POC Job Continuity</a></li>
+              <li><a class="dropdown-item" href="poc_login.php?target=poc_pdt.php">PDT Continuity</a></li>
+              <li><a class="dropdown-item" href="poc_login.php?target=poc_job.php">POC Job Continuity</a></li>
               <li><a class="dropdown-item" href="poc_login.php?target=poc_resources.php">POC Resources</a></li>
               <li>
                 <hr class="dropdown-divider">
@@ -55,6 +57,11 @@
               <li><a class="dropdown-item" href="#">Command Staff Log-In</a></li>
             </ul>
           </li>
+          <?php
+          if (isset($_SESSION['is_logged_in'])) {
+            echo '<li class="nav-item"> <a class="nav-link" href="logout.php">Log Out</a> </li>';
+          }
+          ?>
         </ul>
       </div>
     </div>

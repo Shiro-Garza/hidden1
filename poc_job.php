@@ -1,4 +1,8 @@
-<?php require('header.php'); ?>
+<?php
+session_start();
+require('header.php');
+?>
+
 <link rel="stylesheet" href="assets/css/pocjob.css">
 
   <!-- ================= SEMESTER TABS ================= -->

@@ -1,4 +1,7 @@
-<?php require('header.php'); ?>
+<?php
+session_start();
+require('header.php');
+?>
 
 <section class="det-news text-uppercase">
   <h2 class="header mb-4">POC Resources</h2>
