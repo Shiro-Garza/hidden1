@@ -147,7 +147,8 @@
             <li>Wing Commander</li>
             <li>Deputy Wing Commander</li>
             <li>Inspector General</li>
-            <li>Operations Analysis Flight</li>
+            <li>Maintenance Group Commander</li>
+            <li>Mission Support Group Commander</li>
             <li>Teal Rope Officers</li>
           </ul>
         </div>
