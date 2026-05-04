@@ -172,20 +172,8 @@
         <table class="table table-borderless events-table" style="font-family: 'Roboto', sans-serif">
           <tbody>
             <tr>
-              <td>FIRST DAY OF SPRING SEMESTER</td>
-              <td>20 JAN</td>
-            </tr>
-            <tr>
-              <td>LRCs</td>
-              <td>28 FEB</td>
-            </tr>
-            <tr>
-              <td>BATTLE OF THE BOMB</td>
-              <td>7 MAR</td>
-            </tr>
-            <tr>
-              <td>WARRIOR CHALLENGE</td>
-              <td>21 MAR</td>
+              <td>COMMISSIONING CEREMONY</td>
+              <td>22 MAY</td>
             </tr>
           </tbody>
         </table>
