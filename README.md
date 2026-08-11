@@ -1,4 +1,4 @@
-# UTSADet842
+# The University of Texas San Antonio Detachment 842
   Commanders intent is for the website to be an updated and accessible resource for all cadets to learn more about the det/become more involved with the det
   
 ## Current Taskers
