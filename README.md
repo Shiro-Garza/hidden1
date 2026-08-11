@@ -3,9 +3,11 @@
   
 ## Current Taskers
 * Confirm everyone on knowledge ops is familiar with updating the website.
+* Updating the website removing old photos, links, and wing goals. Add the Det 842 mission/vision and add/update conitnuity for opts/pdts. Update trackers/documents tab with new forms removing old
+* 
 * Remove the Fall 2025 Continuity tab from the POC job continuity section
 * **Develop an information hub side:** (advertising volunteer opportunities, updated AF doctrine, organization hubs)
-* **Highlight reel side:** (PWO leadership boards, cycled photos, etc.) 
+* **Highlight reel side:** (PWO leadership boards, cycled photos, etc.)
 * **Superales has worked on the following so far:**
     * Updating POC AFSC
     * Adding more D&C videos
@@ -15,9 +17,10 @@
 
 ## Innovation Parking Lot
 * **Create a "Contact" Page:** Creating a contact page where people can learn more about the program if interested
-* **Create a "News" Page:** Creating a news page to work with PA for news letters
+* **Create a "News" Page:** Creating a news page to work with PA for news letters and more (sent up to Battle)
 * **Create a "About" Page:** Creating a page where cadets can learn more about the program/AFROTC etc.
 * **Implement true authentication:** Implement PHP/MYSQL
+* **Draw the cadet wing in weekly:** Have a lot if not all of the social type announcements on the website(Cadet of the Week, PWO) add scores from the flight sim. Possibly add games to the website and the winner each month wins a prize/reconission
  
 **ROUTINE UPDATE**
 
