@@ -31,9 +31,9 @@ The following changes to the website have been made and pushed to GitHub:
 - Removed the IG Submission Form
 - Updated the upcoming events tab
  
-8 **Changes Applied:** 05/03/2026 1217 UTC-6
-8 **Breaking Changes:** NONE
-8 **Website Status:** ✅
+* **Changes Applied:** 05/03/2026 1217 UTC-6
+* **Breaking Changes:** NONE
+* **Website Status:** ✅
 
 ## Update Template
 
