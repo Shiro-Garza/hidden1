@@ -4,7 +4,6 @@
 ## Current Taskers
 * Confirm everyone on knowledge ops is familiar with updating the website.
 * Updating the website removing old photos, links, and wing goals. Add the Det 842 mission/vision and add/update conitnuity for opts/pdts. Update trackers/documents tab with new forms removing old
-* 
 * Remove the Fall 2025 Continuity tab from the POC job continuity section
 * **Develop an information hub side:** (advertising volunteer opportunities, updated AF doctrine, organization hubs)
 * **Highlight reel side:** (PWO leadership boards, cycled photos, etc.)
@@ -12,7 +11,7 @@
     * Updating POC AFSC
     * Adding more D&C videos
     * Updating club leaders
-  **Create and deliver a plan:** regularly scheduled updates and any new/fresh ideas we can implement to the Det website
+* **Create and deliver a plan:** regularly scheduled updates and any new/fresh ideas we can implement to the Det website
     *Devise mockups for the front page of the detachment website
 
 ## Innovation Parking Lot
