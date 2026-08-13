@@ -1,4 +1,5 @@
 <?php require('header.php'); ?>
+<link rel="stylesheet" href="assets/css/main.css">
 
 <section class="det-news text-uppercase">
   <h2 class="header mb-4">manuals</h2>
