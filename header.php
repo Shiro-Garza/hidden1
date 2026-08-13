@@ -31,9 +31,9 @@
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="navbar-collapse collapse" id="navbar" style="">
-        <a class="nav-title me-auto d-none d-lg-block" href="/">UT SAN ANTONIO DETACHMENT 842</a>
+        <a class="nav-title me-auto d-none d-lg-block" href="index.php">UT SAN ANTONIO DETACHMENT 842</a>
         <ul class="navbar-nav mb-2 mb-lg-0">
-          <li class="nav-item"> <a class="nav-link" href="/">Home</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="index.php">Home</a> </li>
           <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
               aria-expanded="false">opportunities</a>
             <ul class="dropdown-menu dropdown-menu-lg-end">
@@ -56,10 +56,6 @@
               <li><a class="dropdown-item" href="poc_login.php?target=pdt.php">PDT Continuity</a></li>
               <li><a class="dropdown-item" href="poc_login.php?target=pocjob.php">POC Job Continuity</a></li>
               <li><a class="dropdown-item" href="poc_login.php?target=poc_resources.php">POC Resources</a></li>
-              <li>
-                <hr class="dropdown-divider">
-              </li>
-              <li><a class="dropdown-item" href="#">Command Staff Log-In</a></li>
             </ul>
           </li>
         </ul>

@@ -791,41 +791,6 @@
 
             </a>
 
-
-            <!-- Silver Wings Instagram -->
-
-            <a
-                href="https://www.instagram.com/silverwings.utsa/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-card"
-            >
-
-                <img
-                    src="assets/images/Instagram.webp"
-                    alt="Instagram"
-                    class="social-icon"
-                >
-
-                <div class="social-info">
-
-                    <span>
-                        SILVER WINGS
-                    </span>
-
-                    <strong>
-                        @SILVERWINGS.UTSA
-                    </strong>
-
-                </div>
-
-                <span class="social-arrow">
-                    →
-                </span>
-
-            </a>
-
-
             <!-- YouTube -->
 
             <a
