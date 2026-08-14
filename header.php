@@ -35,12 +35,19 @@
         <ul class="navbar-nav mb-2 mb-lg-0">
           <li class="nav-item"> <a class="nav-link" href="/">Home</a> </li>
           <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
+              aria-expanded="false">opportunities</a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <!-- <li><a class="dropdown-item" href="volunteer.php">Volunteer</a></li> -->
+              <li><a class="dropdown-item" href="odts.php">Officer Development Training (ODTs)</a></li>
+              <li><a class="dropdown-item" href="clubs.php">Clubs</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
               aria-expanded="false">Resources</a>
             <ul class="dropdown-menu dropdown-menu-lg-end">
               <li><a class="dropdown-item" href="materials.php">Materials</a></li>
               <li><a class="dropdown-item" href="dc_videos.php">D&C Videos</a></li>
               <li><a class="dropdown-item" href="poc_afscs.php">POC AFSCs</a></li>
-              <li><a class="dropdown-item" href="clubs.php">Extracurriculars</a></li>
             </ul>
           </li>
           <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
@@ -50,9 +57,9 @@
               <li><a class="dropdown-item" href="poc_login.php?target=pocjob.php">POC Job Continuity</a></li>
               <li><a class="dropdown-item" href="poc_login.php?target=poc_resources.php">POC Resources</a></li>
               <li>
-                <hr class="dropdown-divider">
+                <!-- <hr class="dropdown-divider">
               </li>
-              <li><a class="dropdown-item" href="#">Command Staff Log-In</a></li>
+              <li><a class="dropdown-item" href="#">Command Staff Log-In</a></li> -->
             </ul>
           </li>
         </ul>
