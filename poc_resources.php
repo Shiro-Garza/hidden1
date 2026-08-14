@@ -1,62 +1,63 @@
+<?php require('poc_guard.php'); ?>
 <?php require('header.php'); ?>
 
-    <section class="det-news text-uppercase">
-        <h2 class="header mb-4">POC Resources</h2>
-        <div class="container text-center mb-5">
-            <div class="row">
-                <div class="col-6 col-md-3">
-                    <a href="\assets\resources\F26 Cadet Duty Descriptions.pdf"
-                       target="_blank" class="news-link">
-                        <div class="card mb-3">
-                            <img src="assets/images/poc_resources/s26dutydesc.jpg" alt="F26 Cadet Duty Descriptions">
-                            <div class="card-img-overlay">
-                                <div class="card-text">
-                                    <p>Cadet Duty Descriptions</p>
-                                </div>
-                            </div>
+    <link rel="stylesheet" href="assets/css/poc_resources.css">
+
+    <title>POC Resources | Detachment 842</title>
+
+<?php
+
+$pocResources = [
+        [
+                "title" => "Cadet Duty Descriptions",
+                "link"  => "/assets/resources/F26 Cadet Duty Descriptions.pdf",
+                "image" => "/assets/images/poc_resources/s26dutydesc.jpg",
+        ],
+        [
+                "title" => "Fall 26 OPLAN",
+                "link"  => "https://docs.google.com/document/d/1Rc9JD_drbFJhHtvKU9kGXIjh9Hj7NQ5k-eQI-_Kceuo/edit?tab=t.0",
+                "image" => "/assets/images/poc_resources/s26oplan.jpg",
+        ],
+        [
+                "title" => "Feedback Form",
+                "link"  => "/assets/resources/Fall 26 Feedback Form.pdf",
+                "image" => "/assets/images/poc_resources/s26feedback.JPG",
+        ],
+        [
+                "title" => "USAF Form 724",
+                "link"  => "https://static.e-publishing.af.mil/production/1/af_a1/form/af724/af724.pdf",
+                "image" => "/assets/images/materials/career-day.JPG",
+        ],
+];
+
+?>
+
+    <!-- ================= INTRODUCTION ================= -->
+    <section class="poc-resources-introduction">
+        <div class="container">
+            <div class="section-heading centered">
+                <p class="section-label">DETACHMENT 842</p>
+                <h2>POC <span>Resources</span></h2>
+                <p>Duty descriptions, the current OPLAN, feedback forms, and other reference documents for POC staff.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= RESOURCES ================= -->
+    <section class="poc-resources-section">
+        <div class="container">
+            <div class="resource-grid">
+                <?php foreach ($pocResources as $item): ?>
+                    <a class="resource-card" href="<?php echo htmlspecialchars($item['link']); ?>" target="_blank" rel="noopener noreferrer">
+                        <div class="resource-thumb">
+                            <img src="<?php echo htmlspecialchars($item['image']); ?>" alt="<?php echo htmlspecialchars($item['title']); ?>">
                         </div>
-                    </a>
-                </div>
-                <div class="col-6 col-md-3">
-                    <a href="https://docs.google.com/document/d/1Rc9JD_drbFJhHtvKU9kGXIjh9Hj7NQ5k-eQI-_Kceuo/edit?tab=t.0"
-                       target="_blank" class="news-link">
-                        <div class="card mb-3">
-                            <img src="assets/images/poc_resources/s26oplan.jpg" alt="F26 OPLAN">
-                            <div class="card-img-overlay">
-                                <div class="card-text">
-                                    <p>Fall 26 OPLAN</p>
-                                </div>
-                            </div>
+                        <div class="resource-info">
+                            <h3><?php echo htmlspecialchars($item['title']); ?></h3>
                         </div>
+                        <span class="resource-arrow">→</span>
                     </a>
-                </div>
-                <div class="col-6 col-md-3">
-                    <a href="\assets\resources\Fall 26 Feedback Form.pdf" target="_blank"
-                       class="news-link">
-                        <div class="card mb-3">
-                            <img src="assets/images/poc_resources/s26feedback.JPG" alt="S26 Feedback Form"
-                                 style="transform: scale(1.15); object-position: 50% center">
-                            <div class="card-img-overlay">
-                                <div class="card-text">
-                                    <p>Feedback Form</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-6 col-md-3 ">
-                    <a href="https://static.e-publishing.af.mil/production/1/af_a1/form/af724/af724.pdf" target="_blank"
-                       class="news-link">
-                        <div class="card mb-3">
-                            <img src="assets/images/materials/career-day.JPG" alt="Pass In Review">
-                            <div class="card-img-overlay">
-                                <div class="card-text">
-                                    <p>usaf form 724</p>
-                                </div>
-                            </div>
-                        </div>
-                    </a>
-                </div>
+                <?php endforeach; ?>
             </div>
         </div>
     </section>
