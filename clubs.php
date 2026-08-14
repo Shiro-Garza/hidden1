@@ -140,63 +140,77 @@ $clubs = [
 
                 <?php foreach ($clubs as $club): ?>
 
-                    <div class="club-card">
+                    <button class="club-card" type="button">
 
-                        <div class="club-image">
-                            <img
-                                    src="<?php echo htmlspecialchars($club['image']); ?>"
-                                    alt="<?php echo htmlspecialchars($club['name']); ?>"
-                            >
-                        </div>
+                        <div class="club-card-inner">
 
-                        <div class="club-info">
+                            <!-- FRONT OF CARD -->
+                            <div class="club-card-front">
 
-                            <div class="club-header">
+                                <div class="club-image">
+                                    <img
+                                            src="<?php echo htmlspecialchars($club['image']); ?>"
+                                            alt="<?php echo htmlspecialchars($club['name']); ?>"
+                                    >
+                                </div>
 
-                                <div>
+                                <div class="club-header">
                                     <h3><?php echo htmlspecialchars(strtoupper($club['name'])); ?></h3>
                                     <p class="contact">
                                         Contact(s): <span><?php echo htmlspecialchars($club['contact']); ?></span>
                                     </p>
                                 </div>
 
-                                <button class="dropdown-btn" aria-label="Toggle club details">
-                                    ▼
-                                </button>
+                                <span class="flip-hint">Click to view details ➔</span>
 
                             </div>
 
-                            <div class="club-details">
 
-                                <div class="club-detail-item">
-                                    <h4>Mission</h4>
-                                    <p><?php echo htmlspecialchars($club['mission']); ?></p>
+                            <!-- BACK OF CARD -->
+                            <div class="club-card-back">
+
+                                <div class="club-header">
+                                    <h3><?php echo htmlspecialchars(strtoupper($club['name'])); ?></h3>
+                                    <p class="contact">
+                                        Contact(s): <span><?php echo htmlspecialchars($club['contact']); ?></span>
+                                    </p>
                                 </div>
 
-                                <div class="club-detail-item">
-                                    <h4>Candidacy</h4>
-                                    <p><?php echo htmlspecialchars($club['candidacy']); ?></p>
-                                </div>
-
-                                <div class="club-detail-item">
-                                    <h4>Meeting Times</h4>
-                                    <p><?php echo htmlspecialchars($club['meetings']); ?></p>
-                                </div>
-
-                                <?php if (!empty($club['benefits'])): ?>
+                                <div class="club-details">
 
                                     <div class="club-detail-item">
-                                        <h4>Benefits</h4>
-                                        <p><?php echo htmlspecialchars($club['benefits']); ?></p>
+                                        <h4>Mission</h4>
+                                        <p><?php echo htmlspecialchars($club['mission']); ?></p>
                                     </div>
 
-                                <?php endif; ?>
+                                    <div class="club-detail-item">
+                                        <h4>Candidacy</h4>
+                                        <p><?php echo htmlspecialchars($club['candidacy']); ?></p>
+                                    </div>
+
+                                    <div class="club-detail-item">
+                                        <h4>Meeting Times</h4>
+                                        <p><?php echo htmlspecialchars($club['meetings']); ?></p>
+                                    </div>
+
+                                    <?php if (!empty($club['benefits'])): ?>
+
+                                        <div class="club-detail-item">
+                                            <h4>Benefits</h4>
+                                            <p><?php echo htmlspecialchars($club['benefits']); ?></p>
+                                        </div>
+
+                                    <?php endif; ?>
+
+                                </div>
+
+                                <span class="flip-hint">← Click to flip back</span>
 
                             </div>
 
                         </div>
 
-                    </div>
+                    </button>
 
                 <?php endforeach; ?>
 
@@ -209,35 +223,9 @@ $clubs = [
 
     <!-- JS -->
     <script>
-        const dropdownButtons = document.querySelectorAll('.dropdown-btn');
-
-        dropdownButtons.forEach(button => {
-            button.addEventListener('click', () => {
-                const card = button.closest('.club-card');
-                const details = card.querySelector('.club-details');
-                const isOpen = card.classList.contains('open');
-
-                // Close all other cards first
-                document.querySelectorAll('.club-card.open').forEach(openCard => {
-                    if (openCard !== card) {
-                        openCard.classList.remove('open');
-                        const openDetails = openCard.querySelector('.club-details');
-                        openDetails.style.maxHeight = '0';
-                        openDetails.style.opacity = '0';
-                    }
-                });
-
-                if (isOpen) {
-                    // Close this one
-                    card.classList.remove('open');
-                    details.style.maxHeight = '0';
-                    details.style.opacity = '0';
-                } else {
-                    // Open this one
-                    card.classList.add('open');
-                    details.style.maxHeight = details.scrollHeight + 'px';
-                    details.style.opacity = '1';
-                }
+        document.querySelectorAll('.club-card').forEach(card => {
+            card.addEventListener('click', () => {
+                card.classList.toggle('flipped');
             });
         });
     </script>
