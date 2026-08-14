@@ -39,7 +39,7 @@ $materialCategories = [
                 [
                         "title"       => "Cadet Handbook",
                         "description" => "Policies and expectations for all cadets.",
-                        "link"        => "https://drive.google.com/file/d/1ZoVTH5FquTxbPX4ODn_9cVIMbuhSqUbN/view?usp=drive_link",
+                        "link"        => "assets/resources/F26handbook.pdf",
                         "image"       => "assets/images/materials/nsop-f25.JPG",
                 ],
                 [

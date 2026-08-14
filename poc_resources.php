@@ -10,17 +10,17 @@
 $pocResources = [
         [
                 "title" => "Cadet Duty Descriptions",
-                "link"  => "/assets/resources/F26 Cadet Duty Descriptions.pdf",
+                "link"  => "assets/resources/F26duty.pdf",
                 "image" => "/assets/images/poc_resources/s26dutydesc.jpg",
         ],
         [
                 "title" => "Fall 26 OPLAN",
-                "link"  => "https://docs.google.com/document/d/1Rc9JD_drbFJhHtvKU9kGXIjh9Hj7NQ5k-eQI-_Kceuo/edit?tab=t.0",
+                "link"  => "assets/resources/F26oplan.pdf",
                 "image" => "/assets/images/poc_resources/s26oplan.jpg",
         ],
         [
                 "title" => "Feedback Form",
-                "link"  => "/assets/resources/Fall 26 Feedback Form.pdf",
+                "link"  => "assets/resources/Fall 26 Feedback Form.pdf",
                 "image" => "/assets/images/poc_resources/s26feedback.JPG",
         ],
         [
