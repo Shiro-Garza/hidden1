@@ -58,7 +58,7 @@ $clubs = [
                 "image"     => "assets/images/clubs/boosterclub_club.png",
                 "contact"   => "Ops Commander - C/Trevino, B.",
                 "mission"   => "To support cadet life through vital acquisitions and morale events.",
-                "candidacy" => null,
+                "candidacy" => "Contact CC for more info.",
                 "meetings"  => "As needed.",
                 "benefits"  => null,
         ],
@@ -77,7 +77,7 @@ $clubs = [
                 "image"     => "assets/images/clubs/spec_war_club.png",
                 "contact"   => "Commander - C/Sneed",
                 "mission"   => "To train and develop Air Force Special Warfare Competencies.",
-                "candidacy" => Null,
+                "candidacy" => "Contact CC for more info.",
                 "meetings"  => "Pool sessions Tuesday/Thursday immediately following PT. Academic sessions TBD.",
                 "benefits"  => "Access to experienced AFSPECWAR community members 
                                 and cadets who have attended AFSPECWAR ODTs. Information/help on applying to AFSPECWAR ODTs and Immersion Weekends. 
