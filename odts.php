@@ -1,49 +1,100 @@
 <?php
 require('header.php');
 
+/*
+|--------------------------------------------------------------------------
+| MANUAL ODT STATISTICS
+|--------------------------------------------------------------------------
+| Change these numbers manually whenever you want.
+| They are NOT connected to the number of ODT cards or cadets listed below.
+*/
+
+$odtStats = [
+    "odts" => "10 +",
+    "cadets" => "30 +"
+];
+
+
 $odts = [
     [
-        "name" => "ODT NAME",
-        "term" => "FALL 2026",
-        "image" => "assets/images/odts/odt-placeholder.jpg",
-        "description" => "Add a short description of this Officer Development Training experience. Describe what cadets participated in, what they learned, and how the experience contributed to their development.",
+        "name" => "Azimuth",
+        "term" => "SUMMER 2026",
+        "image" => "assets/images/odts/azimuth.jpg",
+        "description" => "Summer immersive program for selected Space Force cadets. Combines academic instruction,
+        military and industry visits, neutral-buoyancy and zero-gravity training, 
+        and rocket design and launch activities.",
         "cadets" => [
-            "Fall 2026" => [
-                "Cadet Name",
-                "Cadet Name",
-                "Cadet Name"
+            "Summer 2026" => [
+                "C/Osborne Mahiques",
+                "C/Solis",
+                "C/Talamantez",
+                "C/Martinez, R.",
+                "C/Rivera, Y.",
+                "C/Valadez"
             ]
         ],
         "photos_link" => "#"
     ],
 
     [
-        "name" => "ANOTHER ODT",
-        "term" => "SPRING 2026",
-        "image" => "assets/images/odts/odt-placeholder.jpg",
-        "description" => "Describe this training experience and the leadership, teamwork, and professional development opportunities provided to participating cadets.",
+        "name" => "Clarkson Aerospace Internship",
+        "term" => "Summer 2026",
+        "image" => "assets/images/odts/clarkson.jpg",
+        "description" => "Provides cadets with professional experience in the aerospace industry, allowing them to 
+        apply technical and academic skills in a real-world environment.",
         "cadets" => [
-            "Spring 2026" => [
-                "Cadet Name",
-                "Cadet Name"
+            "Summer 2026" => [
+                "C/Loftus",
+                "C/Campos",
+                "C/Berrones",
+                "C/Hoover"
+            ],
+
+            "Summer 2025" => [
+                "C/Superales"
             ]
-        ],
-        "photos_link" => "#"
+        ]
+    ],
+
+     [
+        "name" => "USAFA BMT",
+        "term" => "Summer 2026",
+        "image" => "assets/images/odts/usafabmt.jpg",
+        "description" => "Allows cadets to serve in or observe Basic Military Training for the U.S. Air Force Academy Preparatory School. 
+        Cadets can develop leadership and training-management skills while helping prepare incoming cadet candidates for life in a military 
+        environment.",
+        "cadets" => [
+            "Summer 2026" => [
+                "C/Roskamp",
+                "C/Nguyen"
+            ]
+        ]
+    ],
+
+    [
+        "name" => "Freefall",
+        "term" => "Summer 2026",
+        "image" => "assets/images/odts/freefall.jpg",
+        "description" => "The Air Force Academy Freefall program is a 12-day parachute training program at the U.S. Air Force Academy. 
+        Cadets complete physical conditioning, ground training, and five freefall jumps from approximately 4,500 feet; successful 
+        completion earns the Basic Parachutist Badge.",
+        "cadets" => [
+            "Summer 2026" => [
+                "C/Gussman"
+            ],
+
+            "Summer 2025" => [
+                "C/Molloy",
+                "C/Davis, A."
+            ],
+
+            "Summer 2024" => [
+                "C/Glasser",
+                "C/Davis, W."
+            ]
+        ]
     ]
 ];
-
-$totalOdts = count($odts);
-
-$totalCadets = 0;
-
-$trainingAreas = [];
-
-foreach ($odts as $odt) {
-
-    foreach ($odt["cadets"] as $classCadets) {
-        $totalCadets += count($classCadets);
-    }
-}
 ?>
 
 <link rel="stylesheet" href="assets/css/odts.css">
@@ -101,7 +152,7 @@ foreach ($odts as $odt) {
                     <div class="inline-stat">
 
                         <strong>
-                            <?php echo $totalOdts; ?>
+                            <?php echo $odtStats["odts"]; ?>
                         </strong>
 
                         <span>
@@ -114,24 +165,11 @@ foreach ($odts as $odt) {
                     <div class="inline-stat">
 
                         <strong>
-                            <?php echo $totalCadets; ?>
+                            <?php echo $odtStats["cadets"]; ?>
                         </strong>
 
                         <span>
                             Cadets
-                        </span>
-
-                    </div>
-
-
-                    <div class="inline-stat">
-
-                        <strong>
-                            <?php echo count($trainingAreas); ?>
-                        </strong>
-
-                        <span>
-                            Training Areas
                         </span>
 
                     </div>
@@ -146,280 +184,9 @@ foreach ($odts as $odt) {
 
 </section>
 
-<!-- =========================================================
-     TRAINING AREAS
-========================================================= -->
-
-<section class="odt-training-areas">
-
-    <div class="odt-container">
-
-        <div class="section-heading centered">
-
-            <p class="section-label">
-                DEVELOPMENT OPPORTUNITIES
-            </p>
-
-            <h2>
-                Training <span>Areas</span>
-            </h2>
-
-            <p>
-                Explore the different areas of development
-                cadets experience through ODT.
-            </p>
-
-        </div>
-
-
-        <div class="training-area-grid">
-
-
-            <!-- CARD 1 -->
-
-            <button class="training-card" type="button">
-
-                <div class="training-card-inner">
-
-                    <div class="training-card-front">
-
-                        <span class="training-card-number">
-                            01
-                        </span>
-
-                        <h3>
-                            Leadership
-                        </h3>
-
-                        <span class="flip-hint">
-                            Click to learn more
-                        </span>
-
-                    </div>
-
-
-                    <div class="training-card-back">
-
-                        <span class="training-card-number">
-                            01
-                        </span>
-
-                        <p>
-                            Develop leadership skills through
-                            hands-on situations that challenge
-                            cadets to make decisions, communicate
-                            effectively, and lead others.
-                        </p>
-
-                        <span class="flip-hint">
-                            Click to flip back
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </button>
-
-
-
-            <!-- CARD 2 -->
-
-            <button class="training-card" type="button">
-
-                <div class="training-card-inner">
-
-                    <div class="training-card-front">
-
-                        <span class="training-card-number">
-                            02
-                        </span>
-
-                        <h3>
-                            Teamwork
-                        </h3>
-
-                        <span class="flip-hint">
-                            Click to learn more
-                        </span>
-
-                    </div>
-
-
-                    <div class="training-card-back">
-
-                        <span class="training-card-number">
-                            02
-                        </span>
-
-                        <p>
-                            Work alongside fellow cadets to
-                            accomplish objectives, solve problems,
-                            and build trust within a team.
-                        </p>
-
-                        <span class="flip-hint">
-                            Click to flip back
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </button>
-
-
-
-            <!-- CARD 3 -->
-
-            <button class="training-card" type="button">
-
-                <div class="training-card-inner">
-
-                    <div class="training-card-front">
-
-                        <span class="training-card-number">
-                            03
-                        </span>
-
-                        <h3>
-                            Professional Development
-                        </h3>
-
-                        <span class="flip-hint">
-                            Click to learn more
-                        </span>
-
-                    </div>
-
-
-                    <div class="training-card-back">
-
-                        <span class="training-card-number">
-                            03
-                        </span>
-
-                        <p>
-                            Build professional skills and gain
-                            exposure to experiences that prepare
-                            cadets for future military and
-                            professional responsibilities.
-                        </p>
-
-                        <span class="flip-hint">
-                            Click to flip back
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </button>
-
-
-
-            <!-- CARD 4 -->
-
-            <button class="training-card" type="button">
-
-                <div class="training-card-inner">
-
-                    <div class="training-card-front">
-
-                        <span class="training-card-number">
-                            04
-                        </span>
-
-                        <h3>
-                            Problem Solving
-                        </h3>
-
-                        <span class="flip-hint">
-                            Click to learn more
-                        </span>
-
-                    </div>
-
-
-                    <div class="training-card-back">
-
-                        <span class="training-card-number">
-                            04
-                        </span>
-
-                        <p>
-                            Face unfamiliar situations and
-                            develop the ability to assess problems,
-                            adapt quickly, and make effective
-                            decisions.
-                        </p>
-
-                        <span class="flip-hint">
-                            Click to flip back
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </button>
-
-
-
-            <!-- CARD 5 -->
-
-            <button class="training-card" type="button">
-
-                <div class="training-card-inner">
-
-                    <div class="training-card-front">
-
-                        <span class="training-card-number">
-                            05
-                        </span>
-
-                        <h3>
-                            Resilience
-                        </h3>
-
-                        <span class="flip-hint">
-                            Click to learn more
-                        </span>
-
-                    </div>
-
-
-                    <div class="training-card-back">
-
-                        <span class="training-card-number">
-                            05
-                        </span>
-
-                        <p>
-                            Develop confidence and resilience
-                            by working through challenging
-                            environments and experiences.
-                        </p>
-
-                        <span class="flip-hint">
-                            Click to flip back
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </button>
-
-
-        </div>
-
-    </div>
-
-</section>
 
 <!-- =========================================================
-     ODT EXPERIENCES
+     ODT Cards
 ========================================================= -->
 
 <section class="odt-experiences">
@@ -429,17 +196,17 @@ foreach ($odts as $odt) {
 
         <!-- SECTION HEADING -->
 
-        <div class="section-heading centered">
+        <!-- <div class="section-heading centered">
 
             <p class="section-label">
                 TRAINING EXPERIENCES
             </p>
 
             <h2>
-                ODT <span>Experiences</span>
+                Explore <span>More!</span>
             </h2>
 
-        </div>
+        </div> -->
 
 
 
@@ -564,32 +331,6 @@ foreach ($odts as $odt) {
 
                                 </button>
 
-
-
-                                <!-- VIEW PHOTOS -->
-
-                                <a
-                                    class="view-photos-button"
-                                    href="<?php echo htmlspecialchars($odt["photos_link"]); ?>"
-                                >
-
-                                    <span>
-                                        View Photos
-                                    </span>
-
-                                    <span class="button-icon">
-                                        →
-                                    </span>
-
-                                </a>
-
-
-                            </div>
-
-                        </div>
-
-
-
                         <!-- =================================================
                              CADET LIST
                         ================================================== -->
@@ -656,35 +397,6 @@ foreach ($odts as $odt) {
 
 
 <!-- =========================================================
-     CLOSING
-========================================================= -->
-
-<section class="odt-closing">
-
-    <div class="odt-container">
-
-        <p class="section-label">
-            DETACHMENT 842
-        </p>
-
-        <h2>
-            BEST.
-            <span>IN.</span>
-            BLUE.
-        </h2>
-
-        <p>
-            Every training experience is an opportunity
-            to become a stronger leader.
-        </p>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================================================
      JAVASCRIPT
 ========================================================= -->
 
@@ -736,3 +448,5 @@ document.querySelectorAll(".training-card").forEach(card => {
 
 </body>
 </html>
+
+<?php require('footer.php'); ?>
