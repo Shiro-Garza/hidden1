@@ -264,7 +264,7 @@
             <div class="carousel-item">
 
                 <img
-                    src="assets/images/home-carousel/sq3.JPG"
+                    src="assets/images/home-carousel/bclllab.JPG"
                     alt="Leadership Laboratory">
 
                 <div class="hero-overlay"></div>
@@ -360,16 +360,14 @@
             </h2>
 
             <p class="mission-lead">
-                Welcome to Air Force ROTC Detachment 842
+                Welcome Roadrunners to Air Force ROTC Detachment 842
                 at The University of Texas at San Antonio.
             </p>
 
             <p>
-                Our cadets are challenged to develop the
-                leadership, discipline, character, and
-                professional skills necessary to serve
-                as officers in the United States Air Force
-                and United States Space Force.
+                Our vision is to be known throughout the Air and Space Forces as a detachment that forges warrior leaders.
+                Our mission is to forge warrior leaders dedicated to service with excellence, integrity, courage and commitment.
+
             </p>
 
         </div>
@@ -404,7 +402,8 @@
                         </span>
 
                         <strong>
-                            01
+                            13 &
+                            14
                         </strong>
 
                     </div>
@@ -412,16 +411,15 @@
                     <div class="event-info">
 
                         <span class="event-type">
-                            TRAINING
+                            Detchment
                         </span>
 
                         <h3>
-                            UPCOMING TRAINING EVENT
+                            NSOP
                         </h3>
 
                         <p>
-                            Details and schedule information
-                            will be posted here.
+                            UTSA Campus 0700-1500
                         </p>
 
                     </div>
@@ -439,7 +437,7 @@
                         </span>
 
                         <strong>
-                            08
+                            20
                         </strong>
 
                     </div>
@@ -451,39 +449,11 @@
                         </span>
 
                         <h3>
-                            UPCOMING DETACHMENT EVENT
+                            FIRST PT SESSION
                         </h3>
 
                         <p>
-                            Check back for event details,
-                            times, and locations.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Announcement -->
-                <div class="event-item announcement-item">
-
-                    <div class="announcement-date">
-                        !
-                    </div>
-
-                    <div class="event-info">
-
-                        <span class="event-type">
-                            ANNOUNCEMENT
-                        </span>
-
-                        <h3>
-                            DETACHMENT ANNOUNCEMENTS
-                        </h3>
-
-                        <p>
-                            Important announcements and
-                            updates will appear here.
+                            Rec Fields 0600-0700
                         </p>
 
                     </div>
@@ -792,40 +762,6 @@
             </a>
 
 
-            <!-- Silver Wings Instagram -->
-
-            <a
-                href="https://www.instagram.com/silverwings.utsa/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-card"
-            >
-
-                <img
-                    src="assets/images/Instagram.webp"
-                    alt="Instagram"
-                    class="social-icon"
-                >
-
-                <div class="social-info">
-
-                    <span>
-                        SILVER WINGS
-                    </span>
-
-                    <strong>
-                        @SILVERWINGS.UTSA
-                    </strong>
-
-                </div>
-
-                <span class="social-arrow">
-                    →
-                </span>
-
-            </a>
-
-
             <!-- YouTube -->
 
             <a
@@ -859,37 +795,6 @@
 
             </a>
 
-
-            <!-- Contact -->
-
-            <a
-                href="mailto:YOUR_DETACHMENT_EMAIL@example.com"
-                class="social-card"
-            >
-
-                <img
-                    src="assets/images/ibarraandsim.JPG"
-                    alt="Email"
-                    class="social-icon"
-                >
-
-                <div class="social-info">
-
-                    <span>
-                        CONTACT
-                    </span>
-
-                    <strong>
-                        CONTACT DET 842
-                    </strong>
-
-                </div>
-
-                <span class="social-arrow">
-                    →
-                </span>
-
-            </a>
 
         </div>
 

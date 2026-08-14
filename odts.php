@@ -89,7 +89,8 @@ $odts = [
             ],
 
             "Summer 2024" => [
-                "C/Glasser"
+                "C/Glasser",
+                "C/Davis, W."
             ]
         ]
     ]
@@ -447,3 +448,5 @@ document.querySelectorAll(".training-card").forEach(card => {
 
 </body>
 </html>
+
+<?php require('footer.php'); ?>

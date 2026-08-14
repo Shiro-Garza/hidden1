@@ -152,7 +152,29 @@
     </div>
   </div>
 
-  <!-- Club 7 -->
+  <!-- Club 8 -->
+  <div class="club-card">
+    <div class="club-image">
+      <img src="assets/images/clubs/tealrope.jpeg" alt="Teal Rope" />
+    </div>
+    <div class="club-info">
+      <div class="club-header">
+        <div>
+          <h3>TEAL ROPE</h3>
+          <p class="contact">Contact: <span> C/Maxey, K. (Commander), C/Battle, J. (Deputy Commander)</span></p>
+        </div>
+        <button class="dropdown-btn">▼</button>
+      </div>
+      <div class="club-details">
+        <p><strong>Mission:</strong> Dedicated to fostering a community where every individual feels safe, respected, and supported.</p>
+        <p><strong>Candidacy:</strong> Contact CCs for more info. </p>
+        <p><strong>Meeting Times:</strong> As needed. </p>
+        <!-- <p><strong>Benefits:</strong> Community Service and Business Trips (RCON, NATCON, USAA).</p> -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Club 8 -->
   <div class="club-card">
     <div class="club-image">
       <img src="assets/images/clubs/silverwings_club.png" alt="Silver Wings" />
