@@ -11,25 +11,34 @@ $clubs = [
                 "name"      => "Valor",
                 "image"     => "assets/images/clubs/valor_club.png",
                 "contact"   => "Commander - C/Sanchez",
-                "mission"   => "Valor aims to aid others in growing a relationship with God and how to apply it while serving in the military. Valor is open to everyone, and all cadets, regardless of background or faith, are welcomed.",
+                "mission"   => "To explore the relationship 
+                                between living a life of faith and while having a career in the military.",
                 "candidacy" => "N/A, Join anytime!",
-                "meetings"  => "Every Thursday after LLAB, 1900–2000",
-                "benefits"  => null,
+                "meetings"  => "Every Thursday after LLAB, 1900",
+                "benefits"  => "You get to explore what faith is and 
+                                hear other perspectives while building community with peers. Great way to 
+                                connect with cadets in other AS levels. Anyone is welcome to join.",
         ],
         [
                 "name"      => "Arnold Air Society",
                 "image"     => "assets/images/clubs/aaslogo.png",
                 "contact"   => "Squadron Commander - C/Ver Hoef",
-                "mission"   => "Join to be a part of a squadron defined by professionalism, respect, and servant leadership. Develop as a cadet through meaningful service and contribute to a supportive community that upholds the highest standards embodying the ideals of Arnold Air Society and the US Air and Space Forces.",
+                "mission"   => "Join to be a part of a squadron defined by professionalism, respect, and servant
+                                leadership. Develop as a cadet through
+                                meaningful service and contribute to a supportive community that upholds the highest standards embodying the
+                                ideals of Arnold Air Society and the US Air and Space Forces.",
                 "candidacy" => "Fall Semester Only",
                 "meetings"  => "Candidacy: Tuesdays, 1600–1800 | Actives: Biweekly Thursdays, 1825–1855",
-                "benefits"  => "Arnold Air Society offers cadets opportunities for leadership development, professional growth through guest speakers and events, community service, access to national scholarships, and participation in conferences like RCON and NATCON.",
+                "benefits"  => "Arnold Air Society offers cadets opportunities for leadership development,
+                                professional growth through guest speakers and events, community service, access to national scholarships, and participation in 
+                                conferences like RCON and NATCON.",
         ],
         [
                 "name"      => "Honor Guard",
                 "image"     => "assets/images/clubs/honorguardlogo.png",
                 "contact"   => "Commander - C/Palanca",
-                "mission"   => "Ensure the preservation of Air Force & Space Force heritage through training, adherence to standards, and promotion of traditions.",
+                "mission"   => " Ensure the preservation of Air Force & Space Force heritage through training,
+                                 adherence to standards, and promotion of traditions. ",
                 "candidacy" => "Come to practice, take the test, and be a part of Honor Guard!",
                 "meetings"  => "Monday and Wednesday 1430–1530, Friday 1300–1400",
                 "benefits"  => null,
@@ -38,17 +47,18 @@ $clubs = [
                 "name"      => "i5",
                 "image"     => "assets/images/clubs/i5_club.png",
                 "contact"   => "Squadron Commander - C/Wegner",
-                "mission"   => "If you're curious about Space, Cyber, or Intel, i5 is the place to be. We bring cadets together to lead, collaborate, and innovate while developing real-world skills that make an impact.",
+                "mission"   => "The premier undergraduate space education and training club!",
                 "candidacy" => "Reach out for more info.",
                 "meetings"  => "Wednesdays at 1600–1700",
-                "benefits"  => "You can get a ribbon, a cord, and opportunities for an all expense paid visit to national i5 events!",
+                "benefits"  => "You can get a ribbon, a cord, and opportunities for an all expense paid visit to
+                                national i5 events!",
         ],
         [
                 "name"      => "Booster Club",
                 "image"     => "assets/images/clubs/boosterclub_club.png",
                 "contact"   => "Ops Commander - C/Trevino, B.",
                 "mission"   => "To support cadet life through vital acquisitions and morale events.",
-                "candidacy" => "N/A",
+                "candidacy" => null,
                 "meetings"  => "As needed.",
                 "benefits"  => null,
         ],
@@ -56,7 +66,8 @@ $clubs = [
                 "name"      => "Silver Wings",
                 "image"     => "assets/images/clubs/silver_club.png",
                 "contact"   => "Chapter President - C/Jungman",
-                "mission"   => "Silver Wings is a civilian-led organization that fosters civic leadership, community service, and business professionals.",
+                "mission"   => " Silver Wings is a civilian-led organization that fosters civic leadership,
+                                community service, and business professionals.",
                 "candidacy" => "Fall and Spring semesters",
                 "meetings"  => "Tuesdays - 1600",
                 "benefits"  => "Community Service and Business Trips (RCON, NATCON, USAA)",
@@ -65,19 +76,21 @@ $clubs = [
                 "name"      => "Special Warfare",
                 "image"     => "assets/images/clubs/spec_war_club.png",
                 "contact"   => "Commander - C/Sneed",
-                "mission"   => "TBD",
-                "candidacy" => "TBD",
-                "meetings"  => "TBD",
-                "benefits"  => "TBD",
+                "mission"   => "To train and develop Air Force Special Warfare Competencies.",
+                "candidacy" => Null,
+                "meetings"  => "Pool sessions Tuesday/Thursday immediately following PT. Academic sessions TBD.",
+                "benefits"  => "Access to experienced AFSPECWAR community members 
+                                and cadets who have attended AFSPECWAR ODTs. Information/help on applying to AFSPECWAR ODTs and Immersion Weekends. 
+                                If you become an active member you will have access to gear that can be rented out, such as dive masks, snorkels, fins, and rucks.",
         ],
         [
                 "name"      => "Teal Rope",
                 "image"     => "assets/images/clubs/teal_rope.png",
                 "contact"   => "Commander - C/Maxey",
-                "mission"   => "TBD",
-                "candidacy" => "TBD",
-                "meetings"  => "TBD",
-                "benefits"  => null,
+                "mission"   => "Dedicated to fostering a community where every individual feels safe, respected, and supported.",
+                "candidacy" => "Contact CCs for more info.",
+                "meetings"  => "As needed.",
+                "benefits"  => "Community Service and Business Trips (RCON, NATCON, USAA).",
         ],
 ];
 
