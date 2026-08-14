@@ -9,7 +9,7 @@
         <a href="https://www.178wing.ang.af.mil/Portals/69/documents/afh33-337.pdf"
           target="_blank" class="news-link">
           <div class="card mb-3">
-            <img src="assets/images/materials/nsop-cadets.JPG" alt="Air Force Public Affairs">
+            <img src="assets/images/magandi.JPG" alt="Air Force Public Affairs">
             <div class="card-img-overlay">
               <div class="card-text">
                 <p>tongue and quill</p>
