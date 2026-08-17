@@ -43,7 +43,7 @@
             <div class="afsc-content">
                 <div class="afsc-flex">
                     <div class="afsc-img-container">
-                        <img src="assets/images/ibarraandsim.JPG" alt="Pilot Cadets" class="afsc-image"> <br>
+                        <img src="assets/images/afsc/pilot.webp" alt="Pilot Cadets" class="afsc-image"> <br>
                         <!-- <p class="afsc-img-caption">“We like planes.”</p> -->
                     </div>
 
@@ -89,7 +89,7 @@
             <button class="afsc-header">11UX – Remotely Piloted Aircraft Pilot <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="RPA Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/rpa.webp" alt="RPA Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadets:</h3>
@@ -119,7 +119,7 @@
             <button class="afsc-header">12X – Combat System Officer <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="CSO Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/cso.webp" alt="CSO Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadet:</h3>
@@ -148,7 +148,7 @@
             <button class="afsc-header">13BX – Air Battle Manager <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="ABM Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/abm.webp" alt="ABM Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadet:</h3>
@@ -176,7 +176,7 @@
             <button class="afsc-header">14NX – Intelligence Officer <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Intel Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/intel.webp" alt="Intel Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadet:</h3>
@@ -204,7 +204,7 @@
             <button class="afsc-header">15AX – Operations Analyst <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="OA Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/opsa.webp" alt="OA Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadets:</h3>
@@ -233,7 +233,7 @@
             <button class="afsc-header">15WX – Weather and Environmental Sciences Officer <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Weather Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/weather.webp" alt="Weather Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadets:</h3>
@@ -262,7 +262,7 @@
             <button class="afsc-header">17X – Cyberspace Operations Officer <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Cyber Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/cyber.webp" alt="Cyber Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadets:</h3>
@@ -305,7 +305,7 @@
             <button class="afsc-header">21RX – Logistics Readiness Officer <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Logi Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/logi.webp" alt="Logi Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadet:</h3>
@@ -333,7 +333,7 @@
             <button class="afsc-header">31PX – Security Forces Officer <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="SF Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/secfo.webp" alt="SF Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadet:</h3>
@@ -361,7 +361,7 @@
             <button class="afsc-header">32EX – Civil Engineering <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Engineering Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/civil.webp" alt="Engineering Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadet:</h3>
@@ -390,7 +390,7 @@
             <button class="afsc-header">35PX – Public Affairs Officer<span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="PA Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/pa.webp" alt="PA Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadets:</h3>
@@ -420,7 +420,7 @@
             <button class="afsc-header">38PX – Force Support Officer<span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Force Support Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/fs.webp" alt="Force Support Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadets:</h3>
@@ -450,7 +450,7 @@
             <button class="afsc-header">46NX – Nursing <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Nursing Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/nurse.webp" alt="Nursing Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadets:</h3>
@@ -481,7 +481,7 @@
             <button class="afsc-header">62EX – Developmental Engineer <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Engineering Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/dev.webp" alt="Engineering Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadet:</h3>
@@ -510,7 +510,7 @@
             <button class="afsc-header">63AX – Aquisition Manager <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Aquisitions Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/aquire.webp" alt="Aquisitions Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadet:</h3>
@@ -538,7 +538,7 @@
             <button class="afsc-header">Space Force Cadets <span>+</span></button>
             <div class="afsc-content">
                 <div class="afsc-flex">
-                    <img src="assets/images/ibarraandsim.JPG" alt="Space Force Cadets" class="afsc-image">
+                    <img src="assets/images/afsc/space.webp" alt="Space Force Cadets" class="afsc-image">
 
                     <div class="cadet-list">
                         <h3>Cadets:</h3>
