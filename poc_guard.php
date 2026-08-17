@@ -5,6 +5,8 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
+define('POC_GUARD_ACTIVE', true); // Marks this page as protected, so footer.php knows to enforce login
+
 // Safely ignore asset files completely
 $requested_path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 $extension = strtolower(pathinfo($requested_path, PATHINFO_EXTENSION));

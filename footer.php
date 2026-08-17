@@ -3,6 +3,8 @@
 </footer>
 
 <script>
+    const POC_PAGE_PROTECTED = <?php echo defined('POC_GUARD_ACTIVE') ? 'true' : 'false'; ?>;
+
     (function() {
         const urlParams = new URLSearchParams(window.location.search);
         let token = urlParams.get('poc_token');
@@ -75,7 +77,8 @@
         // 3. Execution flow: token exists vs token missing
         if (token) {
             document.addEventListener('DOMContentLoaded', () => initTabAuth(token));
-        } else if (!window.location.pathname.includes('poc_login.php')) {
+        } else if (POC_PAGE_PROTECTED && !window.location.pathname.includes('poc_login.php')) {
+            // Only force the login redirect on pages actually guarded by poc_guard.php
             let tokenReceived = false;
 
             // If no token exists in this tab, query existing tabs across the browser
