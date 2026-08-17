@@ -58,6 +58,7 @@
                         <li><a class="dropdown-item" href="poc_resources.php">POC Resources</a></li>
                     </ul>
                 </li>
+                <li class="nav-item"> <a class="nav-link" href="about.php">About</a> </li>
             </ul>
         </div>
     </div>
