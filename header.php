@@ -37,7 +37,7 @@
                 <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
                                                   aria-expanded="false">opportunities</a>
                     <ul class="dropdown-menu dropdown-menu-lg-end">
-                        <!--<li><a class="dropdown-item" href="volunteer.php">Volunteer</a></li> -->
+                        <li><a class="dropdown-item" href="volunteer.php">Volunteer</a></li>
                         <li><a class="dropdown-item" href="odts.php">Officer Development Training (ODTs)</a></li>
                         <li><a class="dropdown-item" href="clubs.php">Extracurriculars</a></li>
                     </ul>
