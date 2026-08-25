@@ -13,6 +13,8 @@
     * Updating club leaders
 * **Create and deliver a plan:** regularly scheduled updates and any new/fresh ideas we can implement to the Det website
     *Devise mockups for the front page of the detachment website
+* Utilize a form for the rest of POC to send updates so we are not tracking down data to update it
+* Utilize the front page scroll wheel to announce cadet of the week and PWO
 
 ## Innovation Parking Lot
 * **Create a "Contact" Page:** Creating a contact page where people can learn more about the program if interested
