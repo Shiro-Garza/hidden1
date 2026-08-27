@@ -487,6 +487,7 @@
                         <h3>Cadet:</h3>
                         <ul>
                             <li>C/Loftus</li>
+                            <li>C/Ortegon</li>
                         </ul>
                         <p class="afsc-note">Lead strategic communications by advising leaders, managing
                             media relations, developing communication strategies, and promoting public understanding
