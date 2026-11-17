@@ -127,6 +127,19 @@ a {
     color: white;
 }
 
+.det-navbar .dropdown-header {
+    color: #dfe7f5;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.8px;
+    padding: 0.7rem 1rem;
+}
+
+.det-navbar .dropdown-header:hover {
+    background: var(--air-force-blue);
+    color: white;
+}
+
 .navbar-toggler {
     border: 1px solid rgba(255,255,255,0.3);
 }

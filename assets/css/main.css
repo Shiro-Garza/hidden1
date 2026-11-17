@@ -1,3 +1,29 @@
+/* =========================================================
+   MAIN — SHARED SITE STYLES
+   DETACHMENT 842
+========================================================= */
+
+
+/* =========================================================
+   COLOR SYSTEM
+   (matches index.css)
+========================================================= */
+
+:root {
+  --navy: #00308F;
+  --deep-blue: #00205B;
+  --dark-navy: #071A33;
+
+  --air-force-blue: #00308F;
+  --utsa-orange: #F15A24;
+
+  --text: #172033;
+  --muted: #667085;
+  --border: #D9E0EA;
+  --light-bg: #F4F7FA;
+}
+
+
 /* General Site Settings */
 * {
   margin: 0;
@@ -5,10 +31,14 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background-color: white;
-  color: #00308F;
-  font-family: 'Orbitron', sans-serif;
+  background-color: #ffffff;
+  color: var(--text);
+  font-family: 'Roboto', sans-serif;
 }
 
 /* start page container */
@@ -38,14 +68,15 @@ body {
 
 /* end page container */
 
-/* Navigation Bar */
+/* Navigation Bar (same look as the Home page navbar) */
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 10px 20px;
-  background-color: white !important;
-  border-bottom: 1px solid #00308F;
+  background-color: var(--dark-navy) !important;
+  border-bottom: 3px solid var(--air-force-blue);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
 }
 
 .navbar img {
@@ -57,7 +88,7 @@ body {
 .navbar .nav-title {
   font-family: 'Orbitron', sans-serif;
   font-size: 1.5rem;
-  color: #00308F !important;
+  color: #ffffff !important;
   font-weight: bold;
   text-decoration: none !important;
 }
@@ -65,7 +96,7 @@ body {
 .navbar .nav-title-sm {
   font-family: 'Orbitron', sans-serif;
   font-size: 1rem;
-  color: #00308F !important;
+  color: #ffffff !important;
   font-weight: bold;
   text-decoration: none !important;
 }
@@ -74,14 +105,49 @@ body {
   font-family: 'Orbitron', sans-serif;
   font-weight: 700;
   letter-spacing: 1px;
-  color: #00308F;
+  color: #dfe7f5;
   text-transform: uppercase;
   text-decoration: none;
-  transition: color 0.3s ease;
+  transition: color 0.25s ease, background 0.25s ease;
 }
 
 .navbar a:hover {
-  color: #E27D3C;
+  color: #ffffff;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.navbar .dropdown-menu {
+  background: var(--dark-navy);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0;
+  padding: 0.5rem;
+}
+
+.navbar .dropdown-item,
+.navbar .dropdown-header {
+  color: #dfe7f5;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.8px;
+  padding: 0.7rem 1rem;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+  background: var(--air-force-blue);
+  color: #ffffff;
+}
+
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
 }
 
 /* Overlay */
@@ -98,11 +164,11 @@ body {
 }
 
 .hero h1 {
-  color: #E27D3C;
+  color: var(--utsa-orange);
 }
 
 .hero h2 {
-  color: #00308F;
+  color: var(--air-force-blue);
 }
 
 /* Divider */
@@ -115,7 +181,7 @@ body {
 }
 
 .divider .fa {
-  color: #00308F;
+  color: var(--air-force-blue);
   font-size: 60px;
   margin-bottom: 10px;
 }
@@ -147,9 +213,9 @@ body {
   left: 50%;
   transform: translateX(-50%);
   color: white;
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color: rgba(7, 26, 51, 0.8);
+  border-left: 3px solid var(--utsa-orange);
   padding: 10px 20px;
-  border-radius: 5px;
   font-family: 'Roboto', sans-serif;
   /* font-size: 1.5rem; */
   text-align: center;
@@ -168,30 +234,32 @@ body {
 }
 
 .det-news .header {
+  font-family: 'Orbitron', sans-serif;
   font-size: 2rem;
   margin-bottom: 50px;
+  color: var(--navy);
 }
 
 .card {
   overflow: hidden;
   border-style: none;
-  border-radius: 12px;
+  border-radius: 0;
   width: auto;
   max-width: 400px;
   aspect-ratio: 4/3;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .card:hover {
-  transform: translateY(-5px);
-  box-shadow: 4px 4px 12px #00308F;
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0, 48, 143, 0.16);
 }
 
 .card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 12px;
+  border-radius: 0;
   display: block;
   transform: scale(1.05);
 }
@@ -201,11 +269,10 @@ body {
   position: absolute;
   bottom: 0;
   width: 100%;
-  background: rgba(0, 0, 0, 0.75);
+  background: rgba(7, 26, 51, 0.85);
+  border-top: 3px solid var(--utsa-orange);
   padding-top: 12px;
   padding-bottom: 12px;
-  border-bottom-left-radius: 12px;
-  border-bottom-right-radius: 12px;
 }
 
 .card-text p {
@@ -238,7 +305,7 @@ body {
 .info-header {
   font-family: 'Orbitron', sans-serif;
   /* font-size: 1.5rem; */
-  color: #00308F;
+  color: var(--navy);
   position: relative;
   display: inline-block;
   margin-bottom: 20px;
@@ -249,7 +316,7 @@ body {
   display: block;
   width: 100%;
   height: 3px;
-  background-color: #00308F;
+  background-color: var(--utsa-orange);
   margin: 8px auto 0;
 }
 
@@ -259,7 +326,7 @@ body {
   margin: 0;
   font-family: 'Roboto', sans-serif;
   font-size: 1rem;
-  color: #00308F;
+  color: var(--text);
 }
 
 .info-list li {
@@ -268,13 +335,12 @@ body {
 
 /* CONNECT SECTION */
 .connect-section {
-  background-color: #00308F;
-  /* light gray */
+  background-color: var(--air-force-blue);
   padding: 50px 10%;
   display: flex;
   justify-content: center;
   align-items: center;
-  border-top: 3px solid #ffffff;
+  border-top: 3px solid var(--utsa-orange);
 }
 
 .connect-content {
@@ -315,11 +381,11 @@ body {
   font-family: 'Roboto', sans-serif;
   font-size: 1rem;
   color: #ffffff;
-  transition: color 0.3s ease;
+  transition: color 0.25s ease;
 }
 
 .social-links a:hover {
-  color: #007FFF;
+  color: #9EBCE8;
   font-weight: bold;
 }
 
@@ -333,8 +399,8 @@ body {
 .connect-right img {
   width: 250px;
   height: auto;
-  border-radius: 12px;
-  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 0;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
 }
 
 .social-links a {
@@ -352,11 +418,13 @@ body {
 
 /* Footer */
 footer {
-  background-color: #00308F;
-  color: white;
+  background-color: var(--dark-navy);
+  border-top: 3px solid var(--air-force-blue);
+  color: #B8C6D9;
   font-family: 'Roboto', sans-serif;
+  font-size: 0.82rem;
   text-align: center;
-  padding: 1rem 0;
+  padding: 1.1rem 0;
 }
 
 footer p {
@@ -369,7 +437,7 @@ footer p {
 }
 
 .events-table td {
-  color: #00308F;
+  color: var(--text);
   padding-top: 0;
   padding-bottom: 10px;
 }

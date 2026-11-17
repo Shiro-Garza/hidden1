@@ -577,13 +577,15 @@ body {
 ========================================================= */
 
 footer {
-  background-color: var(--navy);
+  background-color: var(--dark-navy);
 
-  color: #ffffff;
+  border-top: 3px solid var(--air-force-blue);
+
+  color: #B8C6D9;
 
   text-align: center;
 
-  padding: 1rem 0;
+  padding: 1.1rem 0;
 }
 
 

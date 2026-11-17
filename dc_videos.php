@@ -1,3 +1,7 @@
+<?php
+$poc_required_level = 1;   // optional, 1 is the default
+require_once __DIR__ . '/poc_guard.php';
+?>
 <?php require('header.php'); ?>
     <link rel="stylesheet" href="assets/css/dc_videos.css">
 

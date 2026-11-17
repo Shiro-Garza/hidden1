@@ -174,7 +174,7 @@ require('header.php');
     <div class="login-container">
         <div class="form_area">
             <p class="section-label">DETACHMENT 842</p>
-            <h1>POC Access</h1>
+            <h1>Cadet Access</h1>
 
             <form id="poc-login-form">
                 <input type="hidden" name="target" id="target" value="<?php echo htmlspecialchars($target); ?>">

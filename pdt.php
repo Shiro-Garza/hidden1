@@ -1,4 +1,7 @@
-<?php require('poc_guard.php'); ?>
+<?php
+$poc_required_level = 2;   // optional, 1 is the default
+require_once __DIR__ . '/poc_guard.php';
+?>
 <?php require('header.php'); ?>
 
     <link rel="stylesheet" href="assets/css/pdt.css">

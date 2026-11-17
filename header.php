@@ -23,7 +23,7 @@
 <nav class="navbar navbar-expand-lg sticky-top" aria-label="Fifth navbar example">
     <div class="container-fluid">
         <a class="navbar-brand" href="index.php">
-            <img src="assets/images/detlogo.png" class="header-logo">
+            <img src="assets/images/detlogo.png" class="header-logo" alt="Detachment 842 Logo">
         </a>
         <a class="nav-title-sm d-lg-none" href="index.php">DETACHMENT 842</a>
         <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbar"
@@ -33,32 +33,41 @@
         <div class="navbar-collapse collapse" id="navbar">
             <a class="nav-title me-auto d-none d-lg-block" href="index.php">UT SAN ANTONIO DETACHMENT 842</a>
             <ul class="navbar-nav mb-2 mb-lg-0">
-                <li class="nav-item"> <a class="nav-link" href="index.php">Home</a> </li>
-                <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
-                                                  aria-expanded="false">opportunities</a>
+                <li class="nav-item">
+                    <a class="nav-link" href="index.php">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.php">About</a>
+                </li>
+
+                <!-- COMBINED CADET RESOURCES DROPDOWN -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">
+                        Cadet Resources
+                    </a>
                     <ul class="dropdown-menu dropdown-menu-lg-end">
+                        <li><h6 class="dropdown-header">Opportunities</h6></li>
                         <li><a class="dropdown-item" href="volunteer.php">Volunteer</a></li>
                         <li><a class="dropdown-item" href="odts.php">Officer Development Training (ODTs)</a></li>
                         <li><a class="dropdown-item" href="clubs.php">Extracurriculars</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
-                                                  aria-expanded="false">Resources</a>
-                    <ul class="dropdown-menu dropdown-menu-lg-end">
+                        <li><hr class="dropdown-divider"></li>
+                        <li><h6 class="dropdown-header">Resources</h6></li>
                         <li><a class="dropdown-item" href="materials.php">Materials</a></li>
-                        <li><a class="dropdown-item" href="dc_videos.php">D&C Videos</a></li>
+                        <li><a class="dropdown-item" href="dc_videos.php">D&amp;C Videos</a></li>
                         <li><a class="dropdown-item" href="poc_afscs.php">POC AFSCs</a></li>
                     </ul>
                 </li>
-                <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
-                                                  aria-expanded="false">POC Access</a>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">
+                        POC Access
+                    </a>
                     <ul class="dropdown-menu dropdown-menu-lg-end">
                         <li><a class="dropdown-item" href="pdt.php">PDT Continuity</a></li>
                         <li><a class="dropdown-item" href="pocjob.php">POC Job Continuity</a></li>
                         <li><a class="dropdown-item" href="poc_resources.php">POC Resources</a></li>
                     </ul>
                 </li>
-                <li class="nav-item"> <a class="nav-link" href="about.php">About</a> </li>
             </ul>
         </div>
     </div>

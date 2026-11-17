@@ -4,44 +4,63 @@
 
 <script>
     const POC_PAGE_PROTECTED = <?php echo defined('POC_GUARD_ACTIVE') ? 'true' : 'false'; ?>;
+    const GMC_PAGE_PROTECTED = <?php echo defined('GMC_GUARD_ACTIVE') ? 'true' : 'false'; ?>;
 
     (function() {
         const urlParams = new URLSearchParams(window.location.search);
-        let token = urlParams.get('poc_token');
-
-        // 1. Sync URL token to sessionStorage if present
-        if (token) {
-            sessionStorage.setItem('poc_tab_token', token);
+        
+        // --- 1. POC Token Handling ---
+        let pocToken = urlParams.get('poc_token');
+        if (pocToken) {
+            sessionStorage.setItem('poc_tab_token', pocToken);
         } else {
-            token = sessionStorage.getItem('poc_tab_token');
+            pocToken = sessionStorage.getItem('poc_tab_token');
         }
 
-        // 2. Set up cross-tab synchronization channel
+        // --- 2. GMC Token Handling ---
+        let gmcToken = urlParams.get('gmc_token');
+        if (gmcToken) {
+            sessionStorage.setItem('gmc_tab_token', gmcToken);
+        } else {
+            gmcToken = sessionStorage.getItem('gmc_tab_token');
+        }
+
         const hasBroadcastChannel = typeof BroadcastChannel !== 'undefined';
-        let authChannel = null;
+        
+        // --- 3. Broadcast Channels Setup ---
+        let pocAuthChannel = null;
+        let gmcAuthChannel = null;
 
         if (hasBroadcastChannel) {
-            authChannel = new BroadcastChannel('poc_auth_channel');
+            // POC Channel
+            pocAuthChannel = new BroadcastChannel('poc_auth_channel');
+            pocAuthChannel.onmessage = (event) => {
+                if (event.data && event.data.type === 'REQUEST_TOKEN' && pocToken) {
+                    pocAuthChannel.postMessage({ type: 'PROVIDE_TOKEN', token: pocToken });
+                }
+            };
 
-            // Respond to other tabs requesting an active token
-            authChannel.onmessage = (event) => {
-                if (event.data && event.data.type === 'REQUEST_TOKEN' && token) {
-                    authChannel.postMessage({ type: 'PROVIDE_TOKEN', token: token });
+            // GMC Channel
+            gmcAuthChannel = new BroadcastChannel('gmc_auth_channel');
+            gmcAuthChannel.onmessage = (event) => {
+                if (event.data && event.data.type === 'REQUEST_TOKEN' && gmcToken) {
+                    gmcAuthChannel.postMessage({ type: 'PROVIDE_TOKEN', token: gmcToken });
                 }
             };
         }
 
-        // Function to initialize link listeners and page exit handlers
-        function initTabAuth(activeToken) {
+        // --- 4. Initialization for Links, Forms, and Tab Exit ---
+        function initTabAuth(activePocToken, activeGmcToken) {
             let isNavigatingInternally = false;
 
-            // Attach token to all internal links dynamically
+            // Attach both tokens dynamically to internal links
             document.querySelectorAll('a[href]').forEach(link => {
                 const href = link.getAttribute('href');
                 if (href && !href.startsWith('#') && !href.startsWith('javascript:') && !href.startsWith('http://') && !href.startsWith('https://')) {
                     try {
                         const url = new URL(link.href);
-                        url.searchParams.set('poc_token', activeToken);
+                        if (activePocToken) url.searchParams.set('poc_token', activePocToken);
+                        if (activeGmcToken) url.searchParams.set('gmc_token', activeGmcToken);
                         link.setAttribute('href', url.pathname + url.search + url.hash);
 
                         link.addEventListener('click', () => {
@@ -66,43 +85,71 @@
                     return;
                 }
 
-                if (activeToken) {
-                    const data = new FormData();
-                    data.append('revoke_token', activeToken);
-                    navigator.sendBeacon('poc_logout.php', data);
+                if (activePocToken) {
+                    const pocData = new FormData();
+                    pocData.append('revoke_token', activePocToken);
+                    navigator.sendBeacon('poc_logout.php', pocData);
+                }
+
+                if (activeGmcToken) {
+                    const gmcData = new FormData();
+                    gmcData.append('revoke_token', activeGmcToken);
+                    navigator.sendBeacon('gmc_logout.php', gmcData);
                 }
             });
         }
 
-        // 3. Execution flow: token exists vs token missing
-        if (token) {
-            document.addEventListener('DOMContentLoaded', () => initTabAuth(token));
-        } else if (POC_PAGE_PROTECTED && !window.location.pathname.includes('poc_login.php')) {
-            // Only force the login redirect on pages actually guarded by poc_guard.php
-            let tokenReceived = false;
+        // If at least one token is present, initialize handlers
+        if (pocToken || gmcToken) {
+            document.addEventListener('DOMContentLoaded', () => initTabAuth(pocToken, gmcToken));
+        }
 
-            // If no token exists in this tab, query existing tabs across the browser
-            if (hasBroadcastChannel && authChannel) {
-                authChannel.addEventListener('message', (event) => {
+        // --- 5. Guard Redirection Logic ---
+        const isCurrentPagePocLogin = window.location.pathname.includes('poc_login.php');
+        const isCurrentPageGmcLogin = window.location.pathname.includes('gmc_login.php');
+
+        // Check POC Guard
+        if (POC_PAGE_PROTECTED && !pocToken && !isCurrentPagePocLogin) {
+            let pocReceived = false;
+            if (hasBroadcastChannel && pocAuthChannel) {
+                pocAuthChannel.addEventListener('message', (event) => {
                     if (event.data && event.data.type === 'PROVIDE_TOKEN' && event.data.token) {
-                        tokenReceived = true;
-                        token = event.data.token;
-                        sessionStorage.setItem('poc_tab_token', token);
-
-                        // Refresh page with token in URL parameter to satisfy PHP poc_guard.php
+                        pocReceived = true;
+                        sessionStorage.setItem('poc_tab_token', event.data.token);
                         const currentUrl = new URL(window.location.href);
-                        currentUrl.searchParams.set('poc_token', token);
+                        currentUrl.searchParams.set('poc_token', event.data.token);
                         window.location.href = currentUrl.toString();
                     }
                 });
-
-                authChannel.postMessage({ type: 'REQUEST_TOKEN' });
+                pocAuthChannel.postMessage({ type: 'REQUEST_TOKEN' });
             }
 
-            // Wait 250ms for open tabs to respond before assuming unauthenticated
             setTimeout(() => {
-                if (!tokenReceived && !sessionStorage.getItem('poc_tab_token')) {
+                if (!pocReceived && !sessionStorage.getItem('poc_tab_token')) {
                     window.location.href = 'poc_login.php';
+                }
+            }, 250);
+        }
+
+        // Check GMC Guard
+        if (GMC_PAGE_PROTECTED && !gmcToken && !isCurrentPageGmcLogin) {
+            let gmcReceived = false;
+            if (hasBroadcastChannel && gmcAuthChannel) {
+                gmcAuthChannel.addEventListener('message', (event) => {
+                    if (event.data && event.data.type === 'PROVIDE_TOKEN' && event.data.token) {
+                        gmcReceived = true;
+                        sessionStorage.setItem('gmc_tab_token', event.data.token);
+                        const currentUrl = new URL(window.location.href);
+                        currentUrl.searchParams.set('gmc_token', event.data.token);
+                        window.location.href = currentUrl.toString();
+                    }
+                });
+                gmcAuthChannel.postMessage({ type: 'REQUEST_TOKEN' });
+            }
+
+            setTimeout(() => {
+                if (!gmcReceived && !sessionStorage.getItem('gmc_tab_token')) {
+                    window.location.href = 'gmc_login.php';
                 }
             }, 250);
         }

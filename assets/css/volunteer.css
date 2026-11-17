@@ -11,6 +11,26 @@
 
 
 /* =========================================================
+   COLOR SYSTEM
+   (matches index.css)
+========================================================= */
+
+:root {
+    --navy: #00308F;
+    --deep-blue: #00205B;
+    --dark-navy: #071A33;
+
+    --air-force-blue: #00308F;
+    --utsa-orange: #F15A24;
+
+    --text: #172033;
+    --muted: #667085;
+    --border: #D9E0EA;
+    --light-bg: #F4F7FA;
+}
+
+
+/* =========================================================
    BASE
 ========================================================= */
 
@@ -37,23 +57,40 @@
 }
 
 .section-label {
-    margin: 0 0 16px;
+    display: inline-block;
+
+    margin: 0 0 12px;
 
     font-family: "Orbitron", sans-serif;
-    font-size: 0.72rem;
+    font-size: 0.68rem;
     font-weight: 700;
-    letter-spacing: 0.2em;
+    letter-spacing: 2.5px;
 
     color: var(--air-force-blue, #00308f);
+}
+
+.section-label::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 24px;
+    height: 3px;
+
+    margin-right: 9px;
+
+    vertical-align: middle;
+
+    background: var(--utsa-orange, #f15a24);
 }
 
 .section-heading h2 {
     margin: 0;
 
     font-family: "Orbitron", sans-serif;
-    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-size: clamp(1.8rem, 3.4vw, 2.75rem);
     font-weight: 700;
-    line-height: 1.1;
+    line-height: 1.15;
 
     color: var(--navy, #00308f);
 }
@@ -114,8 +151,9 @@
     background: #ffffff;
 
     border: 1px solid var(--border, #d9e0ea);
+    border-left: 3px solid var(--air-force-blue, #00308f);
 
-    box-shadow: 0 12px 35px rgba(0, 32, 91, 0.06);
+    box-shadow: 0 8px 22px rgba(0, 48, 143, 0.06);
 
     transition:
         transform 0.25s ease,
@@ -126,9 +164,9 @@
 .vol-card:hover {
     transform: translateY(-4px);
 
-    border-color: var(--air-force-blue, #00308f);
+    border-left-color: var(--utsa-orange, #f15a24);
 
-    box-shadow: 0 16px 40px rgba(0, 32, 91, 0.1);
+    box-shadow: 0 14px 30px rgba(0, 48, 143, 0.12);
 }
 
 
@@ -274,8 +312,8 @@
 .vol-signup-button:hover {
     color: #ffffff;
 
-    background: var(--deep-blue, #001f5c);
-    border-color: var(--deep-blue, #001f5c);
+    background: var(--utsa-orange, #f15a24);
+    border-color: var(--utsa-orange, #f15a24);
 
     transform: translateY(-2px);
 }
