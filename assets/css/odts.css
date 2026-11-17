@@ -46,6 +46,7 @@
     margin-top: 0;
 }
 
+
 /* =========================================================
    SECTION HEADINGS
 ========================================================= */
@@ -122,12 +123,15 @@
 
 .odt-introduction {
     padding: 110px 0;
+
     background: #ffffff;
 }
 
 .odt-intro-grid {
     display: grid;
+
     grid-template-columns: 0.9fr 1.1fr;
+
     gap: 100px;
 
     align-items: center;
@@ -158,6 +162,7 @@
 
 .odt-inline-stats {
     display: flex;
+
     justify-content: center;
     align-items: stretch;
 
@@ -171,7 +176,9 @@
 
 .inline-stat {
     display: flex;
+
     flex-direction: column;
+
     align-items: center;
     justify-content: center;
 
@@ -281,6 +288,7 @@
     inset: 0;
 
     display: flex;
+
     flex-direction: column;
 
     padding: 28px;
@@ -320,6 +328,7 @@
     font-family: "Orbitron", sans-serif;
     font-size: 0.65rem;
     font-weight: 700;
+
     letter-spacing: 0.12em;
 
     color: var(--utsa-orange);
@@ -394,7 +403,7 @@
 
 
 /* =========================================================
-   TABLET
+   TRAINING AREAS — TABLET
 ========================================================= */
 
 @media (max-width: 1000px) {
@@ -407,87 +416,26 @@
 
 
 /* =========================================================
-   MOBILE
-========================================================= */
-
-@media (max-width: 650px) {
-
-    .odt-inline-stats {
-        display: grid;
-
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-    .inline-stat {
-        min-width: 0;
-
-        padding: 18px 12px;
-
-        border-right: 1px solid var(--border);
-    }
-
-    .inline-stat:first-child {
-        padding-left: 12px;
-    }
-
-    .inline-stat strong {
-        font-size: 1.35rem;
-    }
-
-    .inline-stat span {
-        font-size: 0.55rem;
-    }
-
-
-    .odt-training-areas {
-        padding: 80px 0;
-    }
-
-    .training-area-grid {
-        grid-template-columns: repeat(2, 1fr);
-
-        gap: 12px;
-    }
-
-    .training-card {
-        height: 250px;
-    }
-
-    .training-card-front,
-    .training-card-back {
-        padding: 22px;
-    }
-
-}
-
-
-@media (max-width: 430px) {
-
-    .training-area-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .training-card {
-        height: 220px;
-    }
-
-}
-
-
-/* =========================================================
-   ODT EXPERIENCES SECTION
+   ODT EXPERIENCES
 ========================================================= */
 
 .odt-experiences {
     padding: 120px 0;
 
-    background: var(--light-bg);
+    background: #f4f7fa;
 }
 
+
+/* =========================================================
+   ODT EXPERIENCE GRID
+========================================================= */
+
 .odt-list {
-    display: flex;
-    flex-direction: column;
-    gap: 55px;
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
 }
 
 
@@ -496,6 +444,8 @@
 ========================================================= */
 
 .odt-experience-card {
+    width: 100%;
+
     overflow: hidden;
 
     background: #ffffff;
@@ -508,12 +458,13 @@
 
 
 /* =========================================================
-   LARGE ODT IMAGE
+   ODT IMAGE
 ========================================================= */
 
 .odt-experience-image {
     width: 100%;
-    height: 520px;
+
+    height: 230px;
 
     overflow: hidden;
 
@@ -541,28 +492,35 @@
 ========================================================= */
 
 .odt-experience-content {
-    padding: 45px 55px 50px;
+    padding: 25px 28px 30px;
 }
+
+
+/* =========================================================
+   ODT HEADING
+========================================================= */
 
 .odt-experience-heading {
     display: flex;
+
     justify-content: space-between;
     align-items: flex-start;
 
-    gap: 40px;
+    gap: 20px;
 
-    padding-bottom: 25px;
+    padding-bottom: 20px;
 
     border-bottom: 1px solid var(--border);
 }
 
 .odt-card-label {
-    margin: 0 0 10px;
+    margin: 0 0 8px;
 
     font-family: "Orbitron", sans-serif;
-    font-size: 0.65rem;
+    font-size: 0.58rem;
     font-weight: 700;
-    letter-spacing: 0.16em;
+
+    letter-spacing: 0.14em;
 
     color: var(--utsa-orange);
 }
@@ -571,8 +529,9 @@
     margin: 0;
 
     font-family: "Orbitron", sans-serif;
-    font-size: clamp(1.6rem, 3vw, 2.5rem);
+    font-size: clamp(1.2rem, 2vw, 1.7rem);
     font-weight: 700;
+
     line-height: 1.2;
 
     color: var(--navy);
@@ -581,12 +540,13 @@
 .odt-term {
     flex-shrink: 0;
 
-    padding: 9px 15px;
+    padding: 7px 11px;
 
     font-family: "Orbitron", sans-serif;
-    font-size: 0.65rem;
+    font-size: 0.55rem;
     font-weight: 700;
-    letter-spacing: 0.1em;
+
+    letter-spacing: 0.08em;
 
     color: var(--air-force-blue);
 
@@ -601,13 +561,13 @@
 ========================================================= */
 
 .odt-description {
-    max-width: 850px;
+    max-width: 100%;
 
-    margin: 28px 0 35px;
+    margin: 20px 0 25px;
 
     font-family: "Roboto", sans-serif;
-    font-size: 1rem;
-    line-height: 1.8;
+    font-size: 0.88rem;
+    line-height: 1.65;
 
     color: var(--muted);
 }
@@ -619,12 +579,13 @@
 
 .odt-experience-footer {
     display: flex;
+
     justify-content: space-between;
     align-items: center;
 
-    gap: 30px;
+    gap: 20px;
 
-    padding-top: 10px;
+    padding-top: 5px;
 }
 
 
@@ -634,14 +595,15 @@
 
 .cadet-count {
     display: flex;
+
     align-items: center;
 
-    gap: 14px;
+    gap: 10px;
 }
 
 .cadet-count strong {
     font-family: "Orbitron", sans-serif;
-    font-size: 1.8rem;
+    font-size: 1.35rem;
     font-weight: 700;
 
     color: var(--navy);
@@ -649,10 +611,11 @@
 
 .cadet-count span {
     font-family: "Roboto", sans-serif;
-    font-size: 0.8rem;
+    font-size: 0.65rem;
     font-weight: 700;
+
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
 
     color: var(--muted);
 }
@@ -664,27 +627,30 @@
 
 .odt-actions {
     display: flex;
+
     align-items: center;
 
-    gap: 12px;
+    gap: 8px;
 }
 
 .view-cadets-button,
 .view-photos-button {
-    min-height: 46px;
+    min-height: 40px;
 
     display: inline-flex;
+
     align-items: center;
     justify-content: center;
 
-    gap: 15px;
+    gap: 9px;
 
-    padding: 0 20px;
+    padding: 0 14px;
 
     font-family: "Orbitron", sans-serif;
-    font-size: 0.68rem;
+    font-size: 0.55rem;
     font-weight: 700;
-    letter-spacing: 0.08em;
+
+    letter-spacing: 0.06em;
     text-transform: uppercase;
 
     text-decoration: none;
@@ -707,8 +673,9 @@
 }
 
 .view-cadets-button:hover {
-    background: var(--utsa-orange);
-    border-color: var(--utsa-orange);
+    background: #102f50;
+
+    border-color: #102f50;
 
     transform: translateY(-2px);
 }
@@ -732,7 +699,8 @@
 }
 
 .button-icon {
-    font-size: 1rem;
+    font-size: 0.9rem;
+
     line-height: 1;
 }
 
@@ -762,7 +730,7 @@
 .cadet-list.show {
     max-height: 1000px;
 
-    margin-top: 40px;
+    margin-top: 30px;
 
     border-top-width: 1px;
 
@@ -770,30 +738,32 @@
 }
 
 .cadet-list-header {
-    padding: 25px 0 20px;
+    padding: 20px 0 15px;
 
     font-family: "Orbitron", sans-serif;
-    font-size: 0.75rem;
+    font-size: 0.65rem;
     font-weight: 700;
-    letter-spacing: 0.12em;
+
+    letter-spacing: 0.1em;
     text-transform: uppercase;
 
     color: var(--navy);
 }
 
 .cadet-group {
-    padding: 20px 0;
+    padding: 16px 0;
 
     border-top: 1px solid var(--border);
 }
 
 .cadet-group h4 {
-    margin: 0 0 15px;
+    margin: 0 0 12px;
 
     font-family: "Orbitron", sans-serif;
-    font-size: 0.72rem;
+    font-size: 0.65rem;
     font-weight: 700;
-    letter-spacing: 0.1em;
+
+    letter-spacing: 0.08em;
     text-transform: uppercase;
 
     color: var(--utsa-orange);
@@ -801,15 +771,17 @@
 
 .cadet-names {
     display: grid;
+
     grid-template-columns: repeat(3, 1fr);
-    gap: 8px 30px;
+
+    gap: 6px 20px;
 }
 
 .cadet-names p {
     margin: 0;
 
     font-family: "Roboto", sans-serif;
-    font-size: 0.9rem;
+    font-size: 0.8rem;
 
     color: var(--muted);
 }
@@ -839,6 +811,7 @@
     font-family: "Orbitron", sans-serif;
     font-size: clamp(2.5rem, 6vw, 5rem);
     font-weight: 700;
+
     line-height: 1;
 
     letter-spacing: -0.03em;
@@ -862,49 +835,67 @@
 
 
 /* =========================================================
-   RESPONSIVE — TABLET
+   TABLET
 ========================================================= */
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
 
-    .odt-hero {
-        min-height: 470px;
+    .training-area-grid {
+        grid-template-columns: repeat(3, 1fr);
     }
+
 
     .odt-intro-grid {
         grid-template-columns: 1fr;
-        gap: 40px;
+
+        gap: 50px;
     }
 
-    .odt-stat {
-        min-height: 160px;
+
+    .odt-intro-text {
+        max-width: 100%;
     }
 
-    .odt-experience-image {
-        height: 430px;
-    }
 
-    .odt-experience-content {
-        padding: 40px;
-    }
+    .odt-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
 
-    .odt-experience-heading {
         gap: 25px;
     }
 
+
+    .odt-experience-image {
+        height: 210px;
+    }
+
+
+    .odt-experience-content {
+        padding: 23px;
+    }
+
+
+    .odt-experience-heading {
+        gap: 15px;
+    }
+
+
     .odt-experience-footer {
         align-items: flex-start;
+
         flex-direction: column;
     }
+
 
     .odt-actions {
         width: 100%;
     }
 
+
     .view-cadets-button,
     .view-photos-button {
         flex: 1;
     }
+
 
     .cadet-names {
         grid-template-columns: repeat(2, 1fr);
@@ -914,77 +905,41 @@
 
 
 /* =========================================================
-   RESPONSIVE — MOBILE
+   MOBILE — 650px
 ========================================================= */
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
 
-    .odt-container {
-        width: 88%;
+    .odt-inline-stats {
+        display: grid;
+
+        grid-template-columns: repeat(2, 1fr);
     }
 
+    .inline-stat {
+        min-width: 0;
 
-    /* HERO */
+        padding: 18px 12px;
 
-    .odt-hero {
-        min-height: 430px;
+        border-right: 1px solid #dbe3eb;
     }
 
-    .odt-hero-content {
-        padding: 70px 0;
+    .inline-stat:first-child {
+        padding-left: 12px;
     }
 
-    .odt-eyebrow {
-        font-size: 0.65rem;
-    }
-
-    .odt-hero h1 {
-        font-size: clamp(2.5rem, 12vw, 4rem);
-    }
-
-    .odt-hero-description {
-        margin-top: 25px;
-
-        font-size: 0.95rem;
-        line-height: 1.7;
-    }
-
-
-    /* INTRODUCTION */
-
-    .odt-introduction {
-        padding: 75px 0;
-    }
-
-    .section-heading h2 {
-        font-size: 2rem;
-    }
-
-    .odt-intro-text p {
-        font-size: 0.95rem;
-    }
-
-
-    /* STATISTICS */
-
-    .odt-statistics {
-        padding-bottom: 75px;
-    }
-
-    .odt-stat-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .odt-stat {
-        min-height: 140px;
-
+    .inline-stat:last-child {
         border-right: none;
-        border-bottom: 1px solid var(--border);
     }
 
-    .odt-stat:last-child {
-        border-bottom: none;
+    .inline-stat strong {
+        font-size: 1.35rem;
     }
+
+    .inline-stat span {
+        font-size: 0.55rem;
+    }
+
 
 
     /* EXPERIENCES */
@@ -997,27 +952,28 @@
         margin-bottom: 45px;
     }
 
+
     .odt-list {
-        gap: 35px;
+        grid-template-columns: 1fr;
+
+        gap: 30px;
     }
 
-
-    /* IMAGE */
 
     .odt-experience-image {
         height: 280px;
     }
 
 
-    /* CONTENT */
-
     .odt-experience-content {
         padding: 30px 25px 35px;
     }
 
+
     .odt-experience-heading {
         display: block;
     }
+
 
     .odt-term {
         display: inline-block;
@@ -1025,36 +981,13 @@
         margin-top: 18px;
     }
 
+
     .odt-description {
         font-size: 0.92rem;
+
         line-height: 1.7;
     }
 
-
-    /* FOOTER */
-
-    .cadet-count {
-        gap: 10px;
-    }
-
-    .cadet-count strong {
-        font-size: 1.5rem;
-    }
-
-    .cadet-count span {
-        font-size: 0.65rem;
-    }
-
-    .odt-actions {
-        flex-direction: column;
-        width: 100%;
-    }
-
-    .view-cadets-button,
-    .view-photos-button {
-        width: 100%;
-        flex: none;
-    }
 
 
     /* CADET LIST */
@@ -1072,6 +1005,48 @@
 
     .odt-closing h2 {
         font-size: 2.5rem;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE — 430px
+========================================================= */
+
+@media (max-width: 430px) {
+
+    .training-area-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .training-card {
+        height: 220px;
+    }
+
+
+    .odt-experience-image {
+        height: 230px;
+    }
+
+
+    .odt-experience-content {
+        padding: 25px 20px 30px;
+    }
+
+
+    .odt-experience-heading h3 {
+        font-size: 1.25rem;
+    }
+
+
+    .odt-description {
+        font-size: 0.88rem;
+    }
+
+
+    .odt-inline-stats {
+        grid-template-columns: repeat(2, 1fr);
     }
 
 }

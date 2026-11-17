@@ -135,24 +135,46 @@
     margin-bottom: 34px;
 }
 
-.pocjob-section .tab-btn {
-    background-color: #ffffff;
-    color: var(--navy);
+.sub-dropdown {
+  box-shadow: none;
+  border-radius: 0px;
+  padding: 0;
+}
 
-    font-family: 'Orbitron', sans-serif;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.7px;
+.sub-dropdown .trigger {
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0rem 0;
+  font-size: 0.95rem;
+}
 
-    border: 1px solid var(--border);
-    padding: 11px 22px;
+.sub-dropdown .trigger::after {
+  font-size: 1rem; 
+}
 
-    cursor: pointer;
+.sub-dropdown .nested-section {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  background-color: rgb(255, 255, 255);
+  border-top: none;
+}
 
-    transition:
-            background 0.25s ease,
-            color 0.25s ease,
-            border-color 0.25s ease;
+.sub-dropdown input:checked + .trigger + .nested-section {
+  max-height: 600px;
+  padding: 0.5rem 0.7rem;
+}
+
+
+/* --------- NESTED CONTENT (Drive Link + Jobs) --------- */
+.nested-section {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  background-color: white;
+  border-top: 1px solid #b0c4de;
+  padding-left: 1.2rem;
 }
 
 .pocjob-section .tab-btn:hover,
@@ -170,15 +192,10 @@
     display: block;
 }
 
-.pocjob-section .empty-note {
-    padding: 40px 0;
-
-    font-family: 'Roboto', sans-serif;
-    font-style: italic;
-    font-size: 0.95rem;
-
-    color: var(--muted);
-    text-align: center;
+/* Job list */
+.list {
+  margin: 0;
+  padding-left: 0rem;
 }
 
 
