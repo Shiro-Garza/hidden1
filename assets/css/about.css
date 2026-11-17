@@ -1,0 +1,591 @@
+/* =========================================================
+   ABOUT / MEET OUR CADRE & REQUIREMENTS
+   DETACHMENT 842
+========================================================= */
+
+:root {
+    --navy: #00308F;
+    --deep-blue: #00205B;
+    --dark-navy: #071A33;
+    --air-force-blue: #00308F;
+    --utsa-orange: #F15A24;
+    --text: #172033;
+    --muted: #667085;
+    --border: #D9E0EA;
+    --light-bg: #F4F7FA;
+}
+
+/* =========================================================
+   SECTION LABEL
+========================================================= */
+
+.section-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--air-force-blue);
+}
+
+.section-label::before {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 3px;
+    margin-right: 9px;
+    vertical-align: middle;
+    background: var(--utsa-orange);
+}
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.section-heading {
+    max-width: 620px;
+    margin-bottom: 40px;
+}
+
+.section-heading.centered {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.8rem, 3.4vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--navy);
+}
+
+.section-heading h2 span {
+    color: var(--utsa-orange);
+}
+
+.section-heading.centered p {
+    max-width: 600px;
+    margin: 20px auto 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+.section-heading.centered h2::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 4px;
+    margin: 18px auto 0;
+    background: var(--utsa-orange);
+}
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.about-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* =========================================================
+   MISSION & WHY JOIN
+========================================================= */
+
+.about-mission {
+    padding: 90px 0 70px;
+    background: #ffffff;
+}
+
+.about-why {
+    padding: 90px 0;
+    background: var(--light-bg);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+/* Panel styled like the Upcoming Events card on Home */
+.about-mission .mission-statement,
+.about-why .mission-statement {
+    position: relative;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 36px 42px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--air-force-blue);
+    box-shadow: 0 12px 35px rgba(0, 32, 91, 0.08);
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: center;
+    color: var(--text);
+}
+
+.about-mission .mission-statement::before,
+.about-why .mission-statement::before {
+    content: "";
+    position: absolute;
+    top: -4px;
+    left: 0;
+    width: 55px;
+    height: 4px;
+    background: var(--utsa-orange);
+}
+
+/* =========================================================
+   HIGHLIGHTS GRID (auto-numbered cards)
+========================================================= */
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 50px;
+    counter-reset: highlight;
+}
+
+.highlight-item {
+    position: relative;
+    counter-increment: highlight;
+    padding: 32px 30px 30px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--air-force-blue);
+    box-shadow: 0 8px 22px rgba(0, 48, 143, 0.05);
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.highlight-item::before {
+    content: counter(highlight, decimal-leading-zero);
+    display: block;
+    margin-bottom: 14px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--utsa-orange);
+}
+
+.highlight-item:hover {
+    border-left-color: var(--utsa-orange);
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0, 48, 143, 0.12);
+}
+
+.highlight-item h3 {
+    margin: 0 0 10px 0;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    line-height: 1.35;
+    color: var(--navy);
+}
+
+.highlight-item p {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+/* =========================================================
+   CADRE SECTION (dark panel, like the Wing Goals / footer on Home)
+========================================================= */
+
+.about-cadre {
+    padding: 90px 0 100px;
+    background:
+        radial-gradient(circle at 12% 0%, rgba(0, 48, 143, 0.55), transparent 55%),
+        var(--dark-navy);
+    border-top: 3px solid var(--air-force-blue);
+}
+
+.about-cadre .section-label {
+    color: #9EBCE8;
+}
+
+.about-cadre .section-heading h2 {
+    color: #ffffff;
+}
+
+.about-cadre .section-heading.centered p {
+    color: #D4E0F0;
+}
+
+.cadre-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.cadre-card {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: var(--dark-navy);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-left: 3px solid var(--air-force-blue);
+    transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cadre-card:hover {
+    border-left-color: var(--utsa-orange);
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.4);
+}
+
+.cadre-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 20%;
+    transition: transform 0.5s ease;
+}
+
+.cadre-card:hover img {
+    transform: scale(1.05);
+}
+
+.cadre-overlay {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 36px 16px 16px;
+    background: linear-gradient(to top, rgba(7, 26, 51, 0.96) 0%, rgba(7, 26, 51, 0.6) 55%, rgba(7, 26, 51, 0) 100%);
+}
+
+.cadre-overlay .cadre-name {
+    margin: 0 0 4px 0;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.cadre-overlay .cadre-role {
+    display: block;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--utsa-orange);
+}
+
+/* =========================================================
+   ENTRANCE ANIMATION (skipped if the visitor prefers reduced motion)
+========================================================= */
+
+@keyframes aboutRise {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .mission-statement,
+    .highlight-item,
+    .cadre-card {
+        animation: aboutRise 0.6s ease backwards;
+    }
+
+    .highlight-item:nth-child(2),
+    .cadre-card:nth-child(2) { animation-delay: 0.08s; }
+
+    .highlight-item:nth-child(3),
+    .cadre-card:nth-child(3) { animation-delay: 0.16s; }
+
+    .highlight-item:nth-child(4),
+    .cadre-card:nth-child(4) { animation-delay: 0.24s; }
+
+    .cadre-card:nth-child(n+5) { animation-delay: 0.3s; }
+}
+
+/* =========================================================
+   REQUIREMENTS - FLIP CARDS (REBUILT 3-COLUMN SIDE-BY-SIDE)
+========================================================= */
+
+.dreq-section {
+    padding: 90px 0 100px;
+    background: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Grid layout strictly forcing 3 equal columns */
+.dreq-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 24px !important;
+    width: 100% !important;
+    max-width: 1140px !important;
+    margin: 40px auto 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* Individual Card Container */
+.dreq-card {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 480px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    color: inherit !important;
+    font: inherit !important;
+    text-align: left !important;
+    cursor: pointer !important;
+    perspective: 1000px !important;
+    box-sizing: border-box !important;
+}
+
+.dreq-card:focus-visible {
+    outline: 3px solid var(--utsa-orange);
+    outline-offset: 4px;
+}
+
+/* Inner 3D Flip Shell */
+.dreq-card-inner {
+    position: absolute !important;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d;
+}
+
+.dreq-card.flipped .dreq-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Front & Back Common Styles */
+.dreq-card-front,
+.dreq-card-back {
+    position: absolute !important;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    padding: 1.5rem !important;
+    background: #ffffff !important;
+    border: 1px solid var(--border) !important;
+    border-left: 3px solid var(--air-force-blue) !important;
+    border-radius: 0 !important;
+    box-shadow: 0 8px 22px rgba(0, 48, 143, 0.06);
+    backface-visibility: hidden !important;
+    -webkit-backface-visibility: hidden !important;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+}
+
+.dreq-card:not(.flipped):hover .dreq-card-front {
+    border-left-color: var(--utsa-orange) !important;
+    box-shadow: 0 14px 30px rgba(0, 48, 143, 0.12);
+    transform: translateY(-4px);
+}
+
+.dreq-card.flipped:hover .dreq-card-back {
+    border-left-color: var(--utsa-orange) !important;
+    box-shadow: 0 14px 30px rgba(0, 48, 143, 0.12);
+}
+
+/* Card Front Content */
+.dreq-card-front {
+    align-items: center !important;
+    text-align: center !important;
+}
+
+.dreq-image {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 200px !important;
+    flex-shrink: 0 !important;
+    margin-bottom: 1rem !important;
+    padding: 1rem !important;
+    background: var(--light-bg) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 0 !important;
+    box-sizing: border-box !important;
+}
+
+.dreq-image img {
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.05));
+}
+
+.dreq-icon {
+    font-size: 4.5rem;
+    line-height: 1;
+}
+
+.dreq-header {
+    width: 100% !important;
+}
+
+.dreq-header h3 {
+    margin: 0 0 0.4rem !important;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--navy);
+}
+
+/* Card Back Content */
+/* Back face shares the front's white face and blue left border (orange on hover) */
+.dreq-card-back {
+    transform: rotateY(180deg);
+    text-align: left !important;
+}
+
+.dreq-card-back .dreq-header {
+    margin-bottom: 1rem !important;
+    padding-bottom: 0.75rem !important;
+    border-bottom: 2px solid var(--light-bg);
+}
+
+.dreq-card-back .dreq-header h3 {
+    color: var(--navy);
+}
+
+.dreq-details {
+    flex-grow: 1 !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    padding-right: 0.5rem !important;
+    box-sizing: border-box !important;
+}
+
+.dreq-details::-webkit-scrollbar {
+    width: 4px;
+}
+
+.dreq-details::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.dreq-detail-item {
+    margin-bottom: 1.1rem;
+}
+
+.dreq-detail-item:last-child {
+    margin-bottom: 0;
+}
+
+.dreq-detail-item p {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.55;
+    color: var(--air-force-blue);
+}
+
+.dreq-detail-item strong {
+    color: var(--deep-blue);
+}
+
+/* Flip Hint Footer */
+.flip-hint {
+    display: block !important;
+    width: 100% !important;
+    margin-top: 1rem !important;
+    padding-top: 0.75rem !important;
+    border-top: 1px dashed var(--border);
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+    color: var(--air-force-blue);
+    transition: color 0.2s ease;
+    box-sizing: border-box !important;
+}
+
+.dreq-card:hover .flip-hint {
+    color: var(--utsa-orange);
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS
+========================================================= */
+
+@media (max-width: 1024px) {
+    .cadre-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .dreq-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+@media (max-width: 700px) {
+    .cadre-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .about-mission,
+    .about-why,
+    .about-cadre,
+    .dreq-section {
+        padding: 60px 0;
+    }
+
+    .about-mission .mission-statement,
+    .about-why .mission-statement {
+        padding: 26px 22px;
+        font-size: 0.98rem;
+    }
+
+    .cadre-grid,
+    .highlights-grid {
+        margin-top: 36px;
+    }
+
+    .dreq-grid {
+        grid-template-columns: 1fr !important;
+        max-width: 420px !important;
+    }
+
+    .dreq-card {
+        width: 100% !important;
+        height: 460px !important;
+    }
+}

@@ -1,151 +1,433 @@
-body {
-  margin: 0;
-  background-color: #ffffff;
-  font-family: 'Orbitron', sans-serif;
-  color: #00308F;
+/* =========================================================
+   CLUBS & ORGANIZATIONS
+   DETACHMENT 842
+========================================================= */
+
+
+/* =========================================================
+   COLOR SYSTEM
+   (matches index.css)
+========================================================= */
+
+:root {
+    --navy: #00308F;
+    --deep-blue: #00205B;
+    --dark-navy: #071A33;
+
+    --air-force-blue: #00308F;
+    --utsa-orange: #F15A24;
+
+    --text: #172033;
+    --muted: #667085;
+    --border: #D9E0EA;
+    --light-bg: #F4F7FA;
 }
 
-/* ==========================
- Header
-========================== */
-.main-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 40px;
-    background-color: white;
-    border-bottom: 2px solid #00308F;
+
+/* =========================================================
+   SECTION LABEL
+========================================================= */
+
+.section-label {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 0.68rem;
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+    text-transform: none;
+
+    color: var(--air-force-blue);
 }
 
-/* Logos */
-.header-logo {
-    height: 90px;
-    width: auto;
-    max-width: 100%;
+.section-label::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 24px;
+    height: 3px;
+
+    margin-right: 9px;
+
+    vertical-align: middle;
+
+    background: var(--utsa-orange);
 }
 
-/* Header text */
-.logo-text {
-  font-family: 'Orbitron', sans-serif;
-  font-size: 1.5rem;
-  color: #00308F;
-  font-weight: bold;
-  margin: 0 auto; /* centers horizontally */
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.section-heading.centered {
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    text-align: center;
 }
 
-/* Club Cards */
+.section-heading h2 {
+    margin: 0;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.8rem, 3.4vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.15;
+
+    color: var(--navy);
+}
+
+.section-heading h2 span {
+    color: var(--utsa-orange);
+}
+
+.section-heading.centered > p:not(.section-label) {
+    max-width: 600px;
+
+    margin: 20px auto 0;
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   INTRODUCTION
+========================================================= */
+
+.clubs-introduction {
+    padding: 90px 0 60px;
+
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   CLUBS GRID
+========================================================= */
+
 .clubs-section {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr); /* ← exactly 3 per row */
-  gap: 40px;
-  padding: 60px;
-  max-width: 1400px;
-  margin: auto;
+    padding: 0 0 100px;
+
+    background: #ffffff;
 }
 
-@media (max-width: 1000px) {
-  .clubs-section {
-    grid-template-columns: repeat(2, 1fr);
-  }
+.club-list {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+
+    gap: 24px;
 }
 
-@media (max-width: 700px) {
-  .clubs-section {
-    grid-template-columns: 1fr;
-  }
-}
 
+/* =========================================================
+   FLIP CARD STRUCTURE
+========================================================= */
 
 .club-card {
-  background-color: #f8f9fc;
-  border: 2px solid #d0d4e0;
-  border-radius: 16px;
-  box-shadow: 0 4px 10px rgba(0, 48, 143, 0.15);
-  overflow: hidden;
-  transition: transform 0.3s ease;
+    width: 100%;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+    color: inherit;
+    font-family: inherit;
+    text-align: left;
+
+    cursor: pointer;
+
+    perspective: 1000px;
 }
 
-.club-card:hover {
-  transform: translateY(-5px);
+.club-card:focus-visible {
+    outline: 3px solid var(--utsa-orange);
+    outline-offset: 4px;
 }
 
-/* Image */
+.club-card-inner {
+    position: relative;
+
+    width: 100%;
+    height: 480px;
+
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+
+    transform-style: preserve-3d;
+}
+
+.club-card.flipped .club-card-inner {
+    transform: rotateY(180deg);
+}
+
+
+/* =========================================================
+   CARD SIDES
+========================================================= */
+
+.club-card-front,
+.club-card-back {
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 1.75rem;
+
+    border: 1px solid var(--border);
+
+    box-shadow: 0 8px 22px rgba(0, 48, 143, 0.06);
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   FRONT
+========================================================= */
+
+.club-card-front {
+    align-items: center;
+
+    background: #ffffff;
+
+    border-left: 3px solid var(--air-force-blue);
+
+    text-align: center;
+
+    transition:
+            border-left-color 0.25s ease,
+            box-shadow 0.25s ease,
+            transform 0.25s ease;
+}
+
+.club-card:not(.flipped):hover .club-card-front {
+    border-left-color: var(--utsa-orange);
+
+    box-shadow: 0 14px 30px rgba(0, 48, 143, 0.12);
+
+    transform: translateY(-4px);
+}
+
+.club-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 220px;
+
+    margin-bottom: 1rem;
+    padding: 1rem;
+
+    background: var(--light-bg);
+
+    border: 1px solid var(--border);
+
+    box-sizing: border-box;
+}
+
 .club-image img {
-  width: 100%;
-  height: 250px;
-  object-fit: cover;
-}
+    max-width: 100%;
+    max-height: 100%;
 
-/* Info */
-.club-info {
-  padding: 20px 25px;
+    object-fit: contain;
 }
 
 .club-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    width: 100%;
 }
 
 .club-header h3 {
-  font-family: 'Orbitron', sans-serif;
-  font-weight: 700;
-  margin: 0;
-  letter-spacing: 1px;
+    margin: 0 0 0.4rem;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    line-height: 1.3;
+
+    color: var(--navy);
 }
 
-.contact {
-  font-family: Arial, sans-serif;
-  font-size: 0.9rem;
-  font-weight: 400;
-  color: #222;
-  margin-top: 5px;
+.club-header .contact {
+    margin: 0;
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.45;
+
+    color: var(--muted);
 }
 
-/* Dropdown Button */
-.dropdown-btn {
-  background: none;
-  border: none;
-  font-size: 1.5rem;
-  color: #00308F;
-  cursor: pointer;
-  transition: transform 0.3s ease;
+.club-header .contact span {
+    font-weight: 600;
+
+    color: var(--text);
 }
 
-.club-card.open .dropdown-btn {
-  transform: rotate(180deg);
+
+/* =========================================================
+   BACK
+   (same blue gradient as the Wing Goals panel on Home)
+========================================================= */
+
+.club-card-back {
+    background: linear-gradient(135deg, #00308F 0%, #00245F 100%);
+
+    border-color: var(--deep-blue);
+    border-left: 3px solid var(--utsa-orange);
+
+    transform: rotateY(180deg);
+
+    text-align: left;
 }
 
-/* Dropdown Content */
+.club-card-back .club-header {
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.club-card-back .club-header h3 {
+    color: #ffffff;
+}
+
+.club-card-back .club-header .contact {
+    color: #D4E0F0;
+}
+
+.club-card-back .club-header .contact span {
+    color: #ffffff;
+}
+
 .club-details {
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  transition: max-height 0.4s ease, opacity 0.3s ease;
-  font-family: Arial, sans-serif;
-  font-size: 0.95rem;
-  color: #333;
-  line-height: 1.4;
-  margin-top: 10px;
+    flex-grow: 1;
+
+    min-height: 0;
+
+    overflow-y: auto;
+
+    padding-right: 0.5rem;
 }
 
-.club-details p {
-  margin: 10px 0;
+.club-details::-webkit-scrollbar {
+    width: 4px;
 }
 
-/* Club details start hidden */
-.club-details {
-  max-height: 0;
-  opacity: 0;
-  overflow: hidden;
+.club-details::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.35);
 
-  /* Smooth animation */
-  transition: max-height 0.35s ease, opacity 0.25s ease;
+    border-radius: 4px;
 }
 
-/* When card is open */
-.club-card.open .club-details {
-  opacity: 1;
+.club-detail-item {
+    margin-bottom: 1rem;
+}
+
+.club-detail-item:last-child {
+    margin-bottom: 0;
+}
+
+.club-detail-item h4 {
+    margin: 0 0 0.3rem;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    color: #9EBCE8;
+}
+
+.club-detail-item p {
+    margin: 0;
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.55;
+
+    color: rgba(255, 255, 255, 0.9);
 }
 
 
+/* =========================================================
+   FLIP HINT FOOTER
+========================================================= */
+
+.flip-hint {
+    display: block;
+
+    width: 100%;
+
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+
+    border-top: 1px dashed var(--border);
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+
+    color: var(--air-force-blue);
+
+    transition: color 0.2s ease;
+
+    box-sizing: border-box;
+}
+
+.club-card:hover .flip-hint {
+    color: var(--utsa-orange);
+}
+
+.club-card-back .flip-hint {
+    border-top-color: rgba(255, 255, 255, 0.2);
+
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.club-card:hover .club-card-back .flip-hint {
+    color: #ffb385;
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .clubs-introduction {
+        padding: 55px 0 40px;
+    }
+
+    .clubs-section {
+        padding: 0 0 70px;
+    }
+
+    .club-list {
+        gap: 18px;
+    }
+
+}

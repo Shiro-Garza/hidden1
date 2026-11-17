@@ -1,87 +1,138 @@
-/* --------- TABS --------- */
-.semester-tabs {
-  max-width: 700px;
-  margin: 2rem auto;
-  text-align: center;
+/* =========================================================
+   POC JOB BOARD
+   DETACHMENT 842
+========================================================= */
+
+/* Scoped Utility — Prevents global body/container overrides */
+.pocjob-introduction .container,
+.pocjob-section .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
-.tab-buttons {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
-  margin-bottom: 2rem;
+.pocjob-section .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
-.tab-btn {
-  padding: 0.7rem 1.4rem;
-  font-family: 'Orbitron', sans-serif;
-  background-color: white;
-  border: 1px solid #b0c4de;
-  border-radius: 10px;
-  cursor: pointer;
-  font-size: 1rem;
-  color: #004aad;
-  transition: 0.3s;
-  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+
+/* =========================================================
+   COLOR SYSTEM
+========================================================= */
+
+:root {
+    --navy: #00308F;
+    --deep-blue: #00205B;
+    --dark-navy: #071A33;
+
+    --air-force-blue: #00308F;
+    --utsa-orange: #F15A24;
+
+    --text: #172033;
+    --muted: #667085;
+    --border: #D9E0EA;
+    --light-bg: #F4F7FA;
 }
 
-.tab-btn:hover {
-  background-color: #eaf3ff;
+
+/* =========================================================
+   SECTION LABEL
+========================================================= */
+
+.pocjob-introduction .section-label {
+    display: inline-block;
+    margin-bottom: 12px;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+
+    color: var(--air-force-blue);
 }
 
-.tab-btn.active {
-  background-color: #004aad;
-  color: white;
-  border-color: #003b8e;
+.pocjob-introduction .section-label::before {
+    content: "";
+    display: inline-block;
+
+    width: 24px;
+    height: 3px;
+
+    margin-right: 9px;
+    vertical-align: middle;
+
+    background: var(--utsa-orange);
 }
 
-/* --------- TAB CONTENT --------- */
-.tab-content {
-  display: none;
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.pocjob-introduction .section-heading.centered {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
 }
 
-.tab-content.active {
-  display: block;
+.pocjob-introduction .section-heading h2 {
+    margin: 0;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.8rem, 3.4vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.15;
+
+    color: var(--navy);
 }
 
-/* --------- DROPDOWN BOX --------- */
-.tab-content .dropdown {
-  border: 1px solid #b0c4de;
-  border-radius: 12px;
-  background-color: white;
-  overflow: hidden;
-  margin-bottom: 1.5rem;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+.pocjob-introduction .section-heading h2 span {
+    color: var(--utsa-orange);
 }
 
-/* --------- TRIGGER TITLE --------- */
-.trigger {
-  cursor: pointer;
-  font-family: 'Orbitron', sans-serif;
-  color: #004aad;
-  font-size: 1.1rem;
-  font-weight: 600;
-  padding: 1rem 1.5rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  transition: background 0.3s ease;
+.pocjob-introduction .section-heading.centered p {
+    max-width: 600px;
+    margin: 20px auto 0;
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+
+    color: var(--muted);
 }
 
-.trigger:hover {
-  background-color: #eaf3ff;
+
+/* =========================================================
+   INTRODUCTION & SECTIONS
+========================================================= */
+
+.pocjob-introduction {
+    padding: 90px 0 55px;
+    background: #ffffff;
 }
 
-/* Arrow */
-.trigger::after {
-  content: "▾";
-  font-size: 1.2rem;
-  color: #004aad;
-  transition: transform 0.3s ease;
+.pocjob-section {
+    padding: 0 0 100px;
 }
 
-input:checked + .trigger::after {
-  transform: rotate(-180deg);
+
+/* =========================================================
+   SEMESTER TABS
+========================================================= */
+
+.pocjob-section .tab-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 34px;
 }
 
 .sub-dropdown {
@@ -126,25 +177,19 @@ input:checked + .trigger::after {
   padding-left: 1.2rem;
 }
 
-input:checked + .trigger + .nested-section {
-  max-height: 600px;
-  padding: 1rem 1.2rem;
+.pocjob-section .tab-btn:hover,
+.pocjob-section .tab-btn.active {
+    color: #ffffff;
+    background-color: var(--air-force-blue);
+    border-color: var(--air-force-blue);
 }
 
-/* Google Drive Link */
-.nested-section a {
-  color: #004aad;
-  text-decoration: underline;
-  font-family: 'Roboto', sans-serif;
-  font-weight: 500;
-  font-size: 0.95rem;
-  margin-bottom: 0.8rem;
-  display: inline-block;
-  transition: color 0.2s;
+.pocjob-section .tab-content {
+    display: none;
 }
 
-.nested-section a:hover {
-  color: #001f5b;
+.pocjob-section .tab-content.active {
+    display: block;
 }
 
 /* Job list */
@@ -153,28 +198,167 @@ input:checked + .trigger + .nested-section {
   padding-left: 0rem;
 }
 
-.list li {
-  list-style: none;
-  padding: 0.5rem 0;
-  font-size: 0.95rem;
-  border-bottom: 1px solid #e6e6e6;
+
+/* =========================================================
+   DROPDOWN / ACCORDION
+========================================================= */
+
+.pocjob-section .dropdown {
+    background: #ffffff;
+
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--air-force-blue);
+
+    box-shadow: 0 8px 22px rgba(0, 48, 143, 0.05);
+
+    margin-bottom: 12px;
+    overflow: hidden;
+
+    transition:
+            border-left-color 0.25s ease,
+            box-shadow 0.25s ease;
 }
 
-.list li:last-child {
-  border-bottom: none;
+.pocjob-section .dropdown:hover {
+    border-left-color: var(--utsa-orange);
+    box-shadow: 0 12px 28px rgba(0, 48, 143, 0.09);
 }
 
-/* Hidden checkbox */
-.sr-only {
-  position: absolute;
-  opacity: 0;
-  pointer-events: none;
+
+/* =========================================================
+   TRIGGER
+========================================================= */
+
+.pocjob-section .trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px 22px;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+
+    color: var(--navy);
+
+    cursor: pointer;
+    user-select: none;
 }
 
-/* Coming soon */
-.coming-soon {
-  text-align: center;
-  color: #444;
-  margin-top: 1rem;
-  font-style: italic;
+.pocjob-section .trigger-arrow {
+    flex-shrink: 0;
+    margin-left: 12px;
+
+    font-size: 0.7rem;
+    color: var(--utsa-orange);
+
+    transition: transform 0.3s ease;
+}
+
+/* Arrow Rotation on Checked */
+.pocjob-section .dropdown input[type="checkbox"]:checked ~ .trigger .trigger-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================================
+   NESTED SECTION (ACCORDION BODY)
+========================================================= */
+
+.pocjob-section .nested-section {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 22px;
+    opacity: 0;
+
+    transition:
+            max-height 0.4s ease,
+            opacity 0.3s ease,
+            padding 0.4s ease;
+}
+
+/* Open Accordion State */
+.pocjob-section .dropdown input[type="checkbox"]:checked ~ .nested-section {
+    max-height: 1000px;
+    padding: 18px 22px 22px;
+    opacity: 1;
+
+    border-top: 1px solid var(--border);
+}
+
+
+/* =========================================================
+   DRIVE LINK
+========================================================= */
+
+.pocjob-section .drive-link {
+    display: inline-block;
+    margin-bottom: 14px;
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    color: var(--utsa-orange);
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.pocjob-section .drive-link:hover {
+    color: var(--air-force-blue);
+}
+
+
+/* =========================================================
+   POSITION LIST
+========================================================= */
+
+.pocjob-section .list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.pocjob-section .list li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+
+    color: var(--text);
+}
+
+.pocjob-section .list li:last-child {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .pocjob-introduction {
+        padding: 55px 0 40px;
+    }
+
+    .pocjob-section {
+        padding: 0 0 70px;
+    }
+
+    .pocjob-section .trigger {
+        padding: 15px 18px;
+        font-size: 0.74rem;
+    }
+
+    .pocjob-section .dropdown input[type="checkbox"]:checked ~ .nested-section {
+        padding: 18px 18px 18px;
+    }
+
 }

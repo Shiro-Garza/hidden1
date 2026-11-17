@@ -1,9 +1,242 @@
+
+<section class="vol-introduction">
+
+    <div class="vol-container">
+
+        <div class="section-heading centered">
+
+            <p class="section-label">
+                COMMUNITY SERVICE
+            </p>
+
+            <h2>
+                Volunteer <span>Opportunities</span>
+            </h2>
+
+            <p>
+                Sign up for upcoming service events, add them straight to
+                your calendar, and help the detachment give back to the
+                San Antonio community.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     OPPORTUNITIES GRID
+
+<section class="vol-opportunities">
+
+    <div class="vol-container">
+
+        <?php if (isset($_GET["vol_debug"])): ?>
+            <pre style="background:#F4F7FA;border:1px solid #D9E0EA;padding:12px;margin:0 0 24px;white-space:pre-wrap;">Source: <?php echo htmlspecialchars($vol_source); ?>
+
+Events shown: <?php echo count($volunteers); ?>
+
+Error: <?php echo htmlspecialchars($vol_err !== "" ? $vol_err : "none"); ?>
+
+Sign Up links: <?php
+    if ($vol_script_url === "")      echo "off (no Apps Script URL set in \$vol_script_url)";
+    elseif ($vol_via_script)         echo "on (Apps Script is working)";
+    else                             echo "OFF - Apps Script problem: " . htmlspecialchars($vol_script_err !== "" ? $vol_script_err : "unknown");
+?>
+
+Events completed: <?php echo $vol_events_ok ? (int)$volunteerStats["events_completed"] . " (counted from the sheet)" : "not loaded by server"; ?>
+
+Service hours: <?php echo $vol_goals_ok ? vol_fmt_num($volunteerStats["hours_completed"]) . " / " . vol_fmt_num($volunteerStats["hours_goal"]) . " (from Goals tab)" : "not loaded by server - " . htmlspecialchars($vol_goals_err); ?>
+
+URL: <?php echo htmlspecialchars($vol_csv_url); ?></pre>
+            <pre id="vol-js-status" style="background:#F4F7FA;border:1px solid #D9E0EA;padding:12px;margin:0 0 24px;white-space:pre-wrap;">Browser loader: <?php echo $vol_source === "Google Sheet" ? "not needed (server loaded the sheet)" : "running..."; ?>
+
+</pre>
+        <?php endif; ?>
+
+        <p id="vol-empty" class="vol-card-description" style="text-align:center;<?php echo empty($volunteers) ? '' : 'display:none;'; ?>">
+            No upcoming events right now. Check back soon!
+        </p>
+
+        <div class="vol-grid" id="vol-grid">
+
+            <?php foreach ($volunteers as $index => $event): ?>
+
+                <?php
+                $hasSpots = !empty($event["spots_total"]);
+                $spotsPct = $hasSpots ? vol_percent($event["spots_filled"] ?? 0, $event["spots_total"]) : 0;
+                $isFull   = $hasSpots && ($event["spots_filled"] ?? 0) >= $event["spots_total"];
+
+                $metaParts = [];
+                if (!empty($event["start_time"])) {
+                    $metaParts[] = vol_format_time_range($event["start_time"], $event["end_time"] ?? "");
+                }
+                if (!empty($event["location"])) {
+                    $metaParts[] = htmlspecialchars($event["location"]);
+                }
+                if (!$metaParts && !empty($event["org"])) {
+                    $metaParts[] = htmlspecialchars($event["org"]);
+                }
+                ?>
+
+                <article class="vol-card">
+
+                    <div class="vol-card-header">
+
+                        <span class="vol-card-date">
+                            <?php echo $event["date"] !== "" ? vol_format_date($event["date"]) : "Date TBD"; ?>
+                        </span>
+
+                        <h3>
+                            <?php echo htmlspecialchars($event["name"]); ?>
+                        </h3>
+
+                        <?php if ($metaParts): ?>
+                            <p class="vol-card-meta">
+                                <?php echo implode("&nbsp;·&nbsp;", $metaParts); ?>
+                            </p>
+                        <?php endif; ?>
+
+                    </div>
+
+
+                    <?php if (!empty($event["description"])): ?>
+                        <p class="vol-card-description">
+                            <?php echo htmlspecialchars($event["description"]); ?>
+                        </p>
+                    <?php endif; ?>
+
+
+                    <?php if ($hasSpots): ?>
+                        <div class="vol-spots">
+
+                            <div class="vol-spots-bar">
+                                <div class="vol-spots-fill" style="width: <?php echo $spotsPct; ?>%;"></div>
+                            </div>
+
+                            <span class="vol-spots-label">
+                                <?php echo (int)($event["spots_filled"] ?? 0); ?> / <?php echo (int)$event["spots_total"]; ?> spots filled
+                            </span>
+
+                        </div>
+                    <?php endif; ?>
+
+
+                    <div class="vol-card-footer">
+
+                        <?php if (!empty($event["signup_link"]) && empty($event["is_past"])): ?>
+                            <a
+                                class="vol-signup-button <?php echo $isFull ? 'is-full' : ''; ?>"
+                                href="<?php echo htmlspecialchars($event["signup_link"]); ?>"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                <?php echo $isFull ? "Waitlist" : "Sign Up"; ?>
+                            </a>
+                        <?php endif; ?>
+
+                        <?php if ($event["date"] !== "" && empty($event["is_past"])): ?>
+                            <details class="vol-calendar-dropdown">
+
+                                <summary>
+                                    + Add to Calendar
+                                </summary>
+
+                                <div class="vol-calendar-menu">
+
+                                    <a
+                                        href="<?php echo htmlspecialchars(vol_build_google_link($event, $vol_timezone)); ?>"
+                                        target="_blank"
+                                        rel="noopener"
+                                    >
+                                        Google Calendar
+                                    </a>
+
+                                    <a
+                                        href="<?php echo vol_build_ics_href($event, $vol_timezone); ?>"
+                                        download="<?php echo preg_replace('/[^a-z0-9]+/i', '-', $event["name"]); ?>.ics"
+                                    >
+                                        Apple / Outlook (.ics)
+                                    </a>
+
+                                </div>
+
+                            </details>
+                        <?php endif; ?>
+
+                    </div>
+
+                </article>
+
+            <?php endforeach; ?>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SEMESTER PROGRESS (bottom of page)
+
+<section class="vol-progress">
+
+    <div class="vol-container">
+
+        <div class="section-heading centered">
+
+            <p class="section-label">
+                <?php echo htmlspecialchars($volunteerStats["semester_label"]); ?> SO FAR
+            </p>
+
+            <h2>
+                Our <span>Impact</span>
+            </h2>
+
+        </div>
+
+
+        <div class="vol-progress-grid">
+
+            <div class="vol-progress-item">
+
+                <div class="vol-progress-numbers">
+                    <strong id="vol-events-done"><?php echo vol_fmt_num($volunteerStats["events_completed"]); ?></strong>
+                    <span>/ <span id="vol-events-goal"><?php echo vol_fmt_num($volunteerStats["events_goal"]); ?></span> events</span>
+                </div>
+
+                <div class="vol-progress-bar">
+                    <div
+                        id="vol-events-fill"
+                        class="vol-progress-fill"
+                        style="width: <?php echo vol_percent($volunteerStats["events_completed"], $volunteerStats["events_goal"]); ?>%;"
+                    ></div>
+                </div>
+
+            </div>
+
+
+            <div class="vol-progress-item">
+
+                <div class="vol-progress-numbers">
+                    <strong id="vol-hours-done"><?php echo vol_fmt_num($volunteerStats["hours_completed"]); ?></strong>
+                    <span>/ <span id="vol-hours-goal"><?php echo vol_fmt_num($volunteerStats["hours_goal"]); ?></span> hours</span>
+                </div>
+
+                <div class="vol-progress-bar">
+                    <div
+                        id="vol-hours-fill"
+                        class="vol-progress-fill"
+                        style="width: <?php echo vol_percent($volunteerStats["hours_completed"], $volunteerStats["hours_goal"]); ?>%;"
+                    ></div>
 <?php require('header.php'); ?>
 <link rel="stylesheet" href="assets/css/volunteer.css">
 
 <!-- =========================================================
      WHY VOLUNTEER
-========================================================= -->
 
 <section class="volunteer-why">
 

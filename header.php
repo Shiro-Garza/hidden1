@@ -2,25 +2,25 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UT San Antonio Detachment 842</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UT San Antonio Detachment 842</title>
 
-  <!-- Orbitron font -->
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Orbitron font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
 
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/css/bootstrap-grid.min.css">
-  <link rel="stylesheet" href="assets/css/main.css">
+    <!-- Stylesheets (Relative paths) -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
 
-  <!-- Javascript -->
-  <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!-- Javascript -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
 </head>
 
 <body>
-  <!-- ================= NAV BAR ================= -->
-  <nav class="navbar navbar-expand-lg sticky-top" aria-label="Fifth navbar example">
+<!-- ================= NAV BAR ================= -->
+<nav class="navbar navbar-expand-lg sticky-top" aria-label="Fifth navbar example">
     <div class="container-fluid">
       <a class="navbar-brand" href="/">
         <img src="assets/images/detlogo.png" class="header-logo">
@@ -61,8 +61,6 @@
               </li>
               <li><a class="dropdown-item" href="#">Command Staff Log-In</a></li> -->
             </ul>
-          </li>
-        </ul>
-      </div>
+        </div>
     </div>
-  </nav>
+</nav>

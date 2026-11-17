@@ -1,0 +1,258 @@
+/* =========================================================
+   POC RESOURCES
+   DETACHMENT 842
+========================================================= */
+
+
+/* =========================================================
+   COLOR SYSTEM
+   (matches index.css)
+========================================================= */
+
+:root {
+    --navy: #00308F;
+    --deep-blue: #00205B;
+    --dark-navy: #071A33;
+
+    --air-force-blue: #00308F;
+    --utsa-orange: #F15A24;
+
+    --text: #172033;
+    --muted: #667085;
+    --border: #D9E0EA;
+    --light-bg: #F4F7FA;
+}
+
+
+/* =========================================================
+   SECTION LABEL
+========================================================= */
+
+.section-label {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 0.68rem;
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+
+    color: var(--air-force-blue);
+}
+
+.section-label::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 24px;
+    height: 3px;
+
+    margin-right: 9px;
+
+    vertical-align: middle;
+
+    background: var(--utsa-orange);
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.section-heading.centered {
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin: 0;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(1.8rem, 3.4vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.15;
+
+    color: var(--navy);
+}
+
+.section-heading h2 span {
+    color: var(--utsa-orange);
+}
+
+.section-heading.centered p {
+    max-width: 600px;
+
+    margin: 20px auto 0;
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   INTRODUCTION
+========================================================= */
+
+.poc-resources-introduction {
+    padding: 90px 0 60px;
+
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+.poc-resources-section {
+    padding: 0 0 100px;
+
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   RESOURCE GRID
+========================================================= */
+
+.resource-grid {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+
+    gap: 14px;
+}
+
+
+/* =========================================================
+   RESOURCE CARD
+========================================================= */
+
+.resource-card {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 14px 18px;
+
+    background: #F7F9FC;
+
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--air-force-blue);
+
+    color: var(--text);
+    text-decoration: none;
+
+    transition: 0.25s ease;
+}
+
+.resource-card:hover {
+    color: var(--text);
+
+    background: #ffffff;
+
+    border-left-color: var(--utsa-orange);
+
+    transform: translateX(4px);
+
+    box-shadow: 0 5px 15px rgba(0, 48, 143, 0.08);
+}
+
+
+/* =========================================================
+   THUMBNAIL
+========================================================= */
+
+.resource-thumb {
+    flex-shrink: 0;
+
+    width: 56px;
+    height: 56px;
+
+    overflow: hidden;
+
+    background: var(--light-bg);
+
+    border: 1px solid var(--border);
+}
+
+.resource-thumb img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   INFO
+========================================================= */
+
+.resource-info {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.resource-info h3 {
+    margin: 0;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.7px;
+
+    color: var(--navy);
+}
+
+
+/* =========================================================
+   ARROW
+========================================================= */
+
+.resource-arrow {
+    flex-shrink: 0;
+
+    color: var(--utsa-orange);
+
+    font-size: 1.1rem;
+
+    transition: transform 0.2s ease;
+}
+
+.resource-card:hover .resource-arrow {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .poc-resources-introduction {
+        padding: 55px 0 40px;
+    }
+
+    .poc-resources-section {
+        padding: 0 0 60px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

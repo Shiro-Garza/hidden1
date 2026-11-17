@@ -1,3 +1,7 @@
+<?php
+$poc_required_level = 1;   // optional, 1 is the default
+require_once __DIR__ . '/poc_guard.php';
+?>
 <?php require('header.php'); ?>
 <link rel="stylesheet" href="assets/css/main.css">
 
@@ -196,40 +200,79 @@
                 <p>flight rankings</p>
               </div>
             </div>
-          </div>
-        </a>
-      </div>
-    </div>
-  </div>
-  <h2 class="header mb-4">other</h2>
-  <div class="container text-center mb-5">
-    <div class="row justify-content-center align-items-center">
-      <div class="col-6 col-md-3">
-        <a href="https://docs.google.com/document/d/1gCW1pfp_ax7Q7-QH17Vdci_Kql_HHfL9UNANJTPw1HU/edit?usp=sharing"
-          target="_blank" class="news-link">
-          <div class="card mb-3">
-            <img src="assets/images/materials/pastpaalbums.jpg" alt="Air Force Public Affairs">
-            <div class="card-img-overlay">
-              <div class="card-text">
-                <p>Past PA Albums</p>
-              </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         MATERIAL CATEGORIES
+    ========================================================= -->
+
+<?php foreach ($materialCategories as $categoryName => $items): ?>
+
+    <section class="materials-category <?php echo ($categoryIndex % 2 === 1) ? 'alt-bg' : ''; ?>">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <p class="section-label">
+                    <?php echo htmlspecialchars(strtoupper($categoryName)); ?>
+                </p>
+
+                <h2>
+                    <?php echo htmlspecialchars($categoryName); ?>
+                </h2>
+
             </div>
-          </div>
-        </a>
-      </div>
-      <div class="col-6 col-md-3">
-        <a href="https://wings.holmcenter.com/" target="_blank" class="news-link">
-          <div class="card mb-3">
-            <img src="assets/images/materials/bmtmanual.JPG" alt="BMT Graduation">
-            <div class="card-img-overlay">
-              <div class="card-text">
-                <p>WINGS</p>
-              </div>
+
+            <div class="resource-grid">
+
+                <?php foreach ($items as $item): ?>
+
+                    <a
+                            class="resource-card"
+                            href="<?php echo htmlspecialchars($item['link']); ?>"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                    >
+
+                        <div class="resource-thumb">
+                            <img
+                                    src="<?php echo htmlspecialchars($item['image']); ?>"
+                                    alt="<?php echo htmlspecialchars($item['title']); ?>"
+                            >
+                        </div>
+
+                        <div class="resource-info">
+                            <h3>
+                                <?php echo htmlspecialchars($item['title']); ?>
+                            </h3>
+
+                            <p>
+                                <?php echo htmlspecialchars($item['description']); ?>
+                            </p>
+                        </div>
+
+                        <span class="resource-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+                <?php endforeach; ?>
+
             </div>
-          </div>
-        </a>
-      </div>
-    </div>
-</section>
+
+        </div>
+
+    </section>
+
+    <?php $categoryIndex++; ?>
+
+<?php endforeach; ?>
+
 
 <?php require('footer.php'); ?>
