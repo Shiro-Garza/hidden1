@@ -20,6 +20,13 @@ if (in_array($extension, $asset_extensions)) {
     return;
 }
 
+// URL path of the folder this guard lives in (the site root), so redirects to the login
+// page work from any subfolder (for example /lrs-store/) and can't loop.
+$poc_docroot   = str_replace('\\', '/', (string) realpath($_SERVER['DOCUMENT_ROOT'] ?? ''));
+$poc_here      = str_replace('\\', '/', __DIR__);
+$poc_root      = ($poc_docroot !== '' && strpos($poc_here, $poc_docroot) === 0) ? substr($poc_here, strlen($poc_docroot)) : '';
+$poc_login_url = rtrim($poc_root, '/') . '/poc_login.php';
+
 $required_level = isset($poc_required_level) ? (int) $poc_required_level : POC_LEVEL_STANDARD;
 $current_level  = poc_current_level();
 
@@ -42,7 +49,7 @@ if ($current_level === 0) {
     }
 
     $target = urlencode($_SERVER['REQUEST_URI']);
-    header('Location: poc_login.php?target=' . $target);
+    header('Location: ' . $poc_login_url . '?target=' . $target);
     exit;
 }
 
@@ -77,7 +84,7 @@ if ($current_level < $required_level) {
         <div class="box">
             <h2>Access Denied</h2>
             <p>Your password doesn't grant access to this page.</p>
-            <p><a href="poc_login.php?target=<?php echo $target; ?>">Log in with a different password</a></p>
+            <p><a href="<?php echo htmlspecialchars($poc_login_url, ENT_QUOTES); ?>?target=<?php echo $target; ?>">Log in with a different password</a></p>
         </div>
     </body>
     </html>

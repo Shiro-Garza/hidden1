@@ -73,7 +73,8 @@ require_once __DIR__ . '/poc_guard.php';
    output has begun).
 */
 
-require('header.php');
+$page_title = 'Volunteer | Detachment 842';
+  require('header.php');
 
 
 
@@ -612,7 +613,7 @@ if ($vol_events === null) {
 
 // ---- Text for the ?vol_debug=1 boxes ----
 $vol_debug = [];
-if (isset($_GET["vol_debug"])) {
+if (isset($_GET["vol_debug"]) && poc_has_level(POC_LEVEL_ADMIN)) {
 
     if ($vol_browser_needs_events) {
         $vol_debug[] = "Events:        NOT loaded by the server - " . ($vol_events_error !== "" ? $vol_events_error : "unknown reason") . " (the browser backup will try)";
@@ -645,7 +646,6 @@ $vol_debug_style = "background:#F4F7FA;border:1px solid #D9E0EA;padding:12px;mar
 
 <link rel="stylesheet" href="assets/css/volunteer.css">
 
-<title>Volunteer | Detachment 842</title>
 
 
 <!-- =========================================================

@@ -1,0 +1,13 @@
+# Secrets, never commit these
+poc_secrets.php
+.env
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime / cache files
+*.cache
+*.log

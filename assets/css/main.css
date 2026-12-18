@@ -441,3 +441,28 @@ footer p {
   padding-top: 0;
   padding-bottom: 10px;
 }
+/* ---------- Accessibility helpers ---------- */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 3000;
+  padding: 0.75rem 1rem;
+  background: var(--air-force-blue);
+  color: #fff;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--utsa-orange);
+  outline-offset: 2px;
+}
+
+footer .footer-links a {
+  color: #fff;
+  text-decoration: underline;
+}

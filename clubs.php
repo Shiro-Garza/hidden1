@@ -2,7 +2,8 @@
 $poc_required_level = 1;   // optional, 1 is the default
 require_once __DIR__ . '/poc_guard.php';
 ?>
-<?php require('header.php'); ?>
+<?php $page_title = 'Clubs | Detachment 842';
+  require('header.php'); ?>
 <link rel="stylesheet" href="assets/css/clubs.css">
 
 <!-- Main Club Section -->
@@ -181,7 +182,7 @@ require_once __DIR__ . '/poc_guard.php';
   <!-- Club 8 -->
   <div class="club-card">
     <div class="club-image">
-      <img src="assets/images/clubs/silverwings_club.png" alt="Silver Wings" />
+      <img src="assets/images/clubs/silver_club.png" alt="Silver Wings" />
     </div>
     <div class="club-info">
       <div class="club-header">

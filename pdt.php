@@ -2,11 +2,11 @@
 $poc_required_level = 2;   // optional, 1 is the default
 require_once __DIR__ . '/poc_guard.php';
 ?>
-<?php require('header.php'); ?>
+<?php $page_title = 'PDT Photos | Detachment 842';
+  require('header.php'); ?>
 
     <link rel="stylesheet" href="assets/css/pdt.css">
 
-    <title>PDT Photos | Detachment 842</title>
 
 <?php
 

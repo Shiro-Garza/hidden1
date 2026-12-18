@@ -3,7 +3,8 @@ $poc_required_level = 1;   // optional, 1 is the default
 require_once __DIR__ . '/poc_guard.php';
 ?>
 <?php
-require('header.php');
+$page_title = 'Officer Development Training | Detachment 842';
+  require('header.php');
 
 /*
 |--------------------------------------------------------------------------
@@ -103,7 +104,6 @@ $odts = [
 
 <link rel="stylesheet" href="assets/css/odts.css">
 
-<title>Officer Development Training | Detachment 842</title>
 
 
 <!-- =========================================================

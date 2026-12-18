@@ -2,10 +2,10 @@
 $poc_required_level = 1;   // optional, 1 is the default
 require_once __DIR__ . '/poc_guard.php';
 ?>
-<?php require('header.php'); ?>
+<?php $page_title = 'Drill & Ceremonies Videos | Detachment 842';
+  require('header.php'); ?>
     <link rel="stylesheet" href="assets/css/dc_videos.css">
 
-    <title>Drill &amp; Ceremonies Videos | Detachment 842</title>
 
     <!-- ================= Container ================= -->
     <!-- Videos -->
@@ -39,8 +39,8 @@ require_once __DIR__ . '/poc_guard.php';
                 <div class="video-container">
                     <div class="video-frame">
                         <iframe
-                                src="https://www.youtube.com/embed/FS9ZLccuQIk?si=VqNul5k_Tg6q5TBD&controls=0"
-                                title="YouTube video player"
+                                src="https://www.youtube.com/embed/FS9ZLccuQIk?si=VqNul5k_Tg6q5TBD"
+                                title="Attention and Parade Rest - Demonstration"
                                 frameborder="0"
                                 referrerpolicy="strict-origin-when-cross-origin"
                                 allowfullscreen>
@@ -54,8 +54,8 @@ require_once __DIR__ . '/poc_guard.php';
                 <div class="video-container">
                     <div class="video-frame">
                         <iframe
-                                src="https://www.youtube.com/embed/cIoox_1OBqE?si=zFdpQPJL_23qjFdc&controls=0"
-                                title="YouTube video player"
+                                src="https://www.youtube.com/embed/cIoox_1OBqE?si=zFdpQPJL_23qjFdc"
+                                title="Left, Right, and About Face - Demonstration"
                                 frameborder="0"
                                 referrerpolicy="strict-origin-when-cross-origin"
                                 allowfullscreen>
@@ -92,7 +92,7 @@ require_once __DIR__ . '/poc_guard.php';
                     <div class="video-frame">
                         <iframe
                                 src="https://www.youtube.com/embed/sVuQmAUTgak?si=6Ou_102gfAOcnC3K"
-                                title="YouTube video player"
+                                title="Flight Drill Evaluation (FDE) - Guidance"
                                 frameborder="0"
                                 referrerpolicy="strict-origin-when-cross-origin"
                                 allowfullscreen>
@@ -107,7 +107,7 @@ require_once __DIR__ . '/poc_guard.php';
                     <div class="video-frame">
                         <iframe
                                 src="https://www.youtube.com/embed/NQOAYAvwaCY?si=3xWQWzX9H75EPIng"
-                                title="YouTube video player"
+                                title="Open Ranks Inspection (ORI) - Instructional Video"
                                 frameborder="0"
                                 referrerpolicy="strict-origin-when-cross-origin"
                                 allowfullscreen>
@@ -121,8 +121,8 @@ require_once __DIR__ . '/poc_guard.php';
                 <div class="video-container">
                     <div class="video-frame">
                         <iframe
-                                src="https://www.youtube.com/embed/Sg47nXiIfG0?si=0mu_oISQOcQfqp4W&controls=0"
-                                title="YouTube video player"
+                                src="https://www.youtube.com/embed/Sg47nXiIfG0?si=0mu_oISQOcQfqp4W"
+                                title="Dress, Cover, Interval, and Distance (DCID) - Instructional Video"
                                 frameborder="0"
                                 referrerpolicy="strict-origin-when-cross-origin"
                                 allowfullscreen>
@@ -153,7 +153,7 @@ require_once __DIR__ . '/poc_guard.php';
                     <div class="video-frame">
                         <iframe
                                 src="https://www.youtube.com/embed/ZvogzasGvQs?si=aLVdpzDut29Szx02"
-                                title="YouTube video player"
+                                title="Coach Pupil (BMT Method) - Instructional Video"
                                 frameborder="0"
                                 referrerpolicy="strict-origin-when-cross-origin"
                                 allowfullscreen>
@@ -168,7 +168,7 @@ require_once __DIR__ . '/poc_guard.php';
                     <div class="video-frame">
                         <iframe
                                 src="https://www.youtube.com/embed/wf9yCmg5a48?si=5u6xbZbpebj2vpXm"
-                                title="YouTube video player"
+                                title="By The Numbers (BTN) - Instructional Video"
                                 frameborder="0"
                                 referrerpolicy="strict-origin-when-cross-origin"
                                 allowfullscreen>

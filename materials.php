@@ -2,7 +2,8 @@
 $poc_required_level = 1;   // optional, 1 is the default
 require_once __DIR__ . '/poc_guard.php';
 ?>
-<?php require('header.php'); ?>
+<?php $page_title = 'Materials | Detachment 842';
+  require('header.php'); ?>
 <link rel="stylesheet" href="assets/css/main.css">
 
 <section class="det-news text-uppercase">
@@ -11,9 +12,9 @@ require_once __DIR__ . '/poc_guard.php';
     <div class="row">
       <div class="col-6 col-md-3">
         <a href="https://www.178wing.ang.af.mil/Portals/69/documents/afh33-337.pdf"
-          target="_blank" class="news-link">
+          target="_blank" rel="noopener noreferrer" class="news-link">
           <div class="card mb-3">
-            <img src="assets/images/magandi.JPG" alt="Air Force Public Affairs">
+            <img src="assets/images/materials/pastpaalbums.jpg" alt="Air Force Public Affairs">
             <div class="card-img-overlay">
               <div class="card-text">
                 <p>tongue and quill</p>
@@ -23,7 +24,7 @@ require_once __DIR__ . '/poc_guard.php';
         </a>
       </div>
       <div class="col-6 col-md-3">
-        <a href="https://drive.google.com/file/d/100AjqdQjNLNnUnklSw7198M9qPBhUpPT/view?usp=sharing" target="_blank"
+        <a href="https://drive.google.com/file/d/100AjqdQjNLNnUnklSw7198M9qPBhUpPT/view?usp=sharing" target="_blank" rel="noopener noreferrer"
           class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/mti.jpg" alt="BMT Graduation">
@@ -37,7 +38,7 @@ require_once __DIR__ . '/poc_guard.php';
       </div>
       <div class="col-6 col-md-3">
         <a href="https://static.e-publishing.af.mil/production/1/af_a1/publication/dafi36-2903/dafi36-2903.pdf"
-          target="_blank" class="news-link">
+          target="_blank" rel="noopener noreferrer" class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/mti-inspection.JPG" alt="Dress and Appearance"
               style="transform: scale(1.15); object-position: 50% center">
@@ -51,7 +52,7 @@ require_once __DIR__ . '/poc_guard.php';
       </div>
       <div class="col-6 col-md-3 ">
         <a href="https://static.e-publishing.af.mil/production/1/af_a1/publication/dafpam34-1203/dafpam34-1203.pdf"
-          target="_blank" class="news-link">
+          target="_blank" rel="noopener noreferrer" class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/dafpam.JPG" alt="Pass In Review">
             <div class="card-img-overlay">
@@ -68,7 +69,7 @@ require_once __DIR__ . '/poc_guard.php';
   <div class="container text-center mb-5">
     <div class="row justify-content-center align-items-center">
       <div class="col-6 col-md-3">
-        <a href="https://drive.google.com/file/d/1ZoVTH5FquTxbPX4ODn_9cVIMbuhSqUbN/view?usp=drive_link" target="_blank"
+        <a href="https://drive.google.com/file/d/1ZoVTH5FquTxbPX4ODn_9cVIMbuhSqUbN/view?usp=drive_link" target="_blank" rel="noopener noreferrer"
           class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/nsop-f25.JPG" alt="Air Force Public Affairs">
@@ -81,7 +82,7 @@ require_once __DIR__ . '/poc_guard.php';
         </a>
       </div>
       <div class="col-6 col-md-3">
-        <a href="https://drive.google.com/file/d/1Yy3I09t5h0ktfkBo6JTNdyIlHrZ3YrLM/view?usp=drive_link" target="_blank"
+        <a href="https://drive.google.com/file/d/1Yy3I09t5h0ktfkBo6JTNdyIlHrZ3YrLM/view?usp=drive_link" target="_blank" rel="noopener noreferrer"
           class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/change-of-command.JPG" alt="BMT Graduation">
@@ -94,7 +95,7 @@ require_once __DIR__ . '/poc_guard.php';
         </a>
       </div>
       <div class="col-6 col-md-3">
-        <a href="https://drive.google.com/file/d/1qmK8g_n3cw7FuCjmOV3HbBQtHOAsOrXQ/view?usp=sharing" target="_blank"
+        <a href="https://drive.google.com/file/d/1qmK8g_n3cw7FuCjmOV3HbBQtHOAsOrXQ/view?usp=sharing" target="_blank" rel="noopener noreferrer"
           class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/log-pt.JPG" alt="Pass In Review" style="transform: scale(1.2);">
@@ -108,7 +109,7 @@ require_once __DIR__ . '/poc_guard.php';
       </div>
       <div class="col-6 col-md-3">
         <a href="https://docs.google.com/presentation/d/1q8JqKH_S3DquAiKdHp2AUGq6_s1AVJRX_OEEXQfeVSg/edit?usp=sharing"
-          target="_blank" class="news-link">
+          target="_blank" rel="noopener noreferrer" class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/warrior-knowledge.JPG" alt="Dress and Appearance">
             <div class="card-img-overlay">
@@ -120,7 +121,7 @@ require_once __DIR__ . '/poc_guard.php';
         </a>
       </div>
       <div class="col-6 col-md-3">
-        <a href="https://drive.google.com/file/d/1cfLp1soYvIzkgndN9Eot9Rny3E2pqoXU/view?usp=sharin" target="_blank"
+        <a href="https://drive.google.com/file/d/1cfLp1soYvIzkgndN9Eot9Rny3E2pqoXU/view?usp=sharin" target="_blank" rel="noopener noreferrer"
           class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/glasser-hero.JPG" alt="Pass In Review" style="transform: scale(1.2);">
@@ -133,7 +134,7 @@ require_once __DIR__ . '/poc_guard.php';
         </a>
       </div>
       <div class="col-6 col-md-3 ">
-        <a href="https://drive.google.com/file/d/1h2btAdgZBV_xmu2O8GNHz_zHIOqnLqI0/view?usp=sharing" target="_blank"
+        <a href="https://drive.google.com/file/d/1h2btAdgZBV_xmu2O8GNHz_zHIOqnLqI0/view?usp=sharing" target="_blank" rel="noopener noreferrer"
           class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/honor-guard.JPG" alt="Pass In Review">
@@ -147,7 +148,7 @@ require_once __DIR__ . '/poc_guard.php';
       </div>
       <div class="col-6 col-md-3">
         <a href="https://docs.google.com/document/d/10e144jED8t1q-PBqj7wUy2A_aH4YCcsFMYC8okrypKQ/edit?usp=sharing"
-          target="_blank" class="news-link">
+          target="_blank" rel="noopener noreferrer" class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/mti-1.JPG" alt="Pass In Review" style="object-position: 60% center;">
             <div class="card-img-overlay">
@@ -164,8 +165,8 @@ require_once __DIR__ . '/poc_guard.php';
   <div class="container text-center mb-5">
     <div class="row justify-content-center align-items-center">
       <div class="col-6 col-md-3">
-        <a href="https://docs.google.com/document/d/1Jhlqjud2BrKhGCEbPxmEwlnqe2itHFZk/edit?usp=sharing&ouid=109263377781552805610&rtpof=true&sd=true"
-          target="_blank" class="news-link">
+        <a href="https://docs.google.com/document/d/1Jhlqjud2BrKhGCEbPxmEwlnqe2itHFZk/edit?usp=sharing"
+          target="_blank" rel="noopener noreferrer" class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/cstaff-takeover.JPG" alt="Air Force Public Affairs"
               style="object-position: 100% 100%;">
@@ -178,8 +179,8 @@ require_once __DIR__ . '/poc_guard.php';
         </a>
       </div>
       <div class="col-6 col-md-3">
-        <a href="https://docs.google.com/presentation/d/1nqc0TabF6_baWVnYobqyd2tNra4q7RvR/edit?usp=sharing&ouid=109263377781552805610&rtpof=true&sd=true"
-          target="_blank" class="news-link">
+        <a href="https://docs.google.com/presentation/d/1nqc0TabF6_baWVnYobqyd2tNra4q7RvR/edit?usp=sharing"
+          target="_blank" rel="noopener noreferrer" class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/auditorium.JPG" alt="BMT Graduation">
             <div class="card-img-overlay">
@@ -191,8 +192,8 @@ require_once __DIR__ . '/poc_guard.php';
         </a>
       </div>
       <div class="col-6 col-md-3">
-        <a href="https://docs.google.com/document/d/1dv_wETftru9E-O4RH7Cc6K50he0J0rQ9/edit?usp=sharing&ouid=101999497999038349968&rtpof=true&sd=true"
-          target="_blank" class="news-link">
+        <a href="https://docs.google.com/document/d/1dv_wETftru9E-O4RH7Cc6K50he0J0rQ9/edit?usp=sharing"
+          target="_blank" rel="noopener noreferrer" class="news-link">
           <div class="card mb-3">
             <img src="assets/images/materials/zoe-pose.JPG" alt="Dress and Appearance">
             <div class="card-img-overlay">
@@ -210,6 +211,12 @@ require_once __DIR__ . '/poc_guard.php';
          MATERIAL CATEGORIES
     ========================================================= -->
 
+<?php
+// The cards above are still hard-coded. This loop is the data-driven version: fill $materialCategories
+// as ['Category name' => [['title'=>..., 'description'=>..., 'link'=>..., 'image'=>...], ...]] to use it.
+$materialCategories = $materialCategories ?? [];
+$categoryIndex = 0;
+?>
 <?php foreach ($materialCategories as $categoryName => $items): ?>
 
     <section class="materials-category <?php echo ($categoryIndex % 2 === 1) ? 'alt-bg' : ''; ?>">

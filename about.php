@@ -1,7 +1,7 @@
-<?php require('header.php'); ?>
+<?php $page_title = 'About | Detachment 842';
+  require('header.php'); ?>
 
 <link rel="stylesheet" href="assets/css/about.css?v=6">
-<title>About | Detachment 842</title>
 
 <style>
 /* =========================================================

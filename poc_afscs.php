@@ -2,10 +2,10 @@
 $poc_required_level = 1;   // optional, 1 is the default
 require_once __DIR__ . '/poc_guard.php';
 ?>
-<?php require('header.php'); ?>
+<?php $page_title = 'POC AFSCs | Detachment 842';
+  require('header.php'); ?>
     <link rel="stylesheet" href="assets/css/poc_afscs.css">
 
-    <title>POC AFSCs | Detachment 842</title>
 
     <!-- Begin Page Content -->
 
@@ -78,7 +78,7 @@ require_once __DIR__ . '/poc_guard.php';
                         <div class="faq-answer">Aircraft selection is based on performance and availability during training.</div>
                     </div>
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/aviation-and-flight/pilot/pilot" target="_blank" class="learn-more-btn">
+                        <a href="https://www.airforce.com/careers/aviation-and-flight/pilot/pilot" target="_blank" rel="noopener noreferrer" class="learn-more-btn">
                             Learn More About 11X Pilot
                         </a>
                     </div>
@@ -110,7 +110,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/aviation-and-flight/pilot/remotely-piloted-aircraft-pilot" target="_blank"
+                        <a href="https://www.airforce.com/careers/aviation-and-flight/pilot/remotely-piloted-aircraft-pilot" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 11UX RPA</a>
                     </div>
                 </div>
@@ -138,7 +138,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/aviation-and-flight/combat-systems-officer" target="_blank"
+                        <a href="https://www.airforce.com/careers/aviation-and-flight/combat-systems-officer" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 12X CSO</a>
                     </div>
                 </div>
@@ -167,7 +167,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/aviation-and-flight/air-battle-manager" target="_blank"
+                        <a href="https://www.airforce.com/careers/aviation-and-flight/air-battle-manager" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 13BX ABM</a>
                     </div>
                 </div>
@@ -195,7 +195,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/science-and-technology/intelligence-officer" target="_blank"
+                        <a href="https://www.airforce.com/careers/science-and-technology/intelligence-officer" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 14NX Intel</a>
                     </div>
                 </div>
@@ -224,7 +224,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/science-and-technology/operations-analyst" target="_blank"
+                        <a href="https://www.airforce.com/careers/science-and-technology/operations-analyst" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 15AX Ops Analyst</a>
                     </div>
                 </div>
@@ -253,7 +253,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/aviation-and-flight/weather-and-environmental-sciences-officer" target="_blank"
+                        <a href="https://www.airforce.com/careers/aviation-and-flight/weather-and-environmental-sciences-officer" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 15WX Weather</a>
                     </div>
                 </div>
@@ -294,7 +294,7 @@ require_once __DIR__ . '/poc_guard.php';
                         <div class="faq-answer">Keesler AFB, MS</div>
                     </div>
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/intelligence/cyberspace-operations-officer" target="_blank"
+                        <a href="https://www.airforce.com/careers/intelligence/cyberspace-operations-officer" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 17X Cyber</a>
                     </div>
                 </div>
@@ -324,7 +324,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/logistics-and-administration/logistics-readiness-officer" target="_blank"
+                        <a href="https://www.airforce.com/careers/logistics-and-administration/logistics-readiness-officer" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 21RX LOR</a>
                     </div>
                 </div>
@@ -352,7 +352,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/law-and-order/security-forces-officer" target="_blank"
+                        <a href="https://www.airforce.com/careers/law-and-order/security-forces-officer" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 31PX SECFO</a>
                     </div>
                 </div>
@@ -381,7 +381,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/maintenance-and-repair/civil-engineer" target="_blank"
+                        <a href="https://www.airforce.com/careers/maintenance-and-repair/civil-engineer" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 32EXE CE</a>
                     </div>
                 </div>
@@ -412,7 +412,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <div class="faq">
                     <div class="faq-item">
                         <a href="https://www.airforce.com/careers/logistics-and-administration/public-affairs-officer"
-                           target="_blank" class="learn-more-btn"> Learn More About 35PX PA</a>
+                           target="_blank" rel="noopener noreferrer" class="learn-more-btn"> Learn More About 35PX PA</a>
                     </div>
                 </div>
             </div>
@@ -442,7 +442,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <div class="faq">
                     <div class="faq-item">
                         <a href="https://www.airforce.com/careers/logistics-and-administration/force-support-officer"
-                           target="_blank" class="learn-more-btn"> Learn More About 38PX Force Support</a>
+                           target="_blank" rel="noopener noreferrer" class="learn-more-btn"> Learn More About 38PX Force Support</a>
                     </div>
                 </div>
             </div>
@@ -472,7 +472,7 @@ require_once __DIR__ . '/poc_guard.php';
 
                 <!-- FAQ -->
                 <div class="faq-item"><br>
-                    <a href="https://www.airforce.com/careers/healthcare/nurse" target="_blank"
+                    <a href="https://www.airforce.com/careers/healthcare/nurse" target="_blank" rel="noopener noreferrer"
                        class="learn-more-btn"> Learn More About Air Force Nursing</a>
                 </div>
             </div>
@@ -503,7 +503,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <div class="faq">
                     <div class="faq-item">
                         <a href="https://www.airforce.com/careers/logistics-and-administration/developmental-engineer"
-                           target="_blank" class="learn-more-btn"> Learn More About 35EX Dev Engineer</a>
+                           target="_blank" rel="noopener noreferrer" class="learn-more-btn"> Learn More About 35EX Dev Engineer</a>
                     </div>
                 </div>
             </div>
@@ -530,7 +530,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.airforce.com/careers/logistics-and-administration/acquisition-manager" target="_blank"
+                        <a href="https://www.airforce.com/careers/logistics-and-administration/acquisition-manager" target="_blank" rel="noopener noreferrer"
                            class="learn-more-btn"> Learn More About 63AX Aquisitions</a>
                     </div>
                 </div>
@@ -564,7 +564,7 @@ require_once __DIR__ . '/poc_guard.php';
                 <!-- FAQ -->
                 <div class="faq">
                     <div class="faq-item">
-                        <a href="https://www.spaceforce.com/career-finder?type=officer" target="_blank" class="learn-more-btn">
+                        <a href="https://www.spaceforce.com/career-finder?type=officer" target="_blank" rel="noopener noreferrer" class="learn-more-btn">
                             Learn More About Space Force Officer Careers</a>
                     </div>
                 </div>
@@ -584,9 +584,9 @@ require_once __DIR__ . '/poc_guard.php';
                 <h2>Explore <span>More</span></h2>
             </div>
             <div class="links-grid">
-                <a href="https://www.airforce.com/careers" target="_blank">Air Force Careers</a>
-                <a href="https://www.spaceforce.com/careers" target="_blank">Space Force Careers</a>
-                <a href="https://www.airuniversity.af.edu/" target="_blank">Air University</a>
+                <a href="https://www.airforce.com/careers" target="_blank" rel="noopener noreferrer">Air Force Careers</a>
+                <a href="https://www.spaceforce.com/careers" target="_blank" rel="noopener noreferrer">Space Force Careers</a>
+                <a href="https://www.airuniversity.af.edu/" target="_blank" rel="noopener noreferrer">Air University</a>
             </div>
         </div>
     </section>
