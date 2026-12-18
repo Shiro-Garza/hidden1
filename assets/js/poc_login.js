@@ -32,10 +32,21 @@ document.addEventListener("DOMContentLoaded", function () {
 
         const data = await response.json();
 
+        if (response.status === 429) {
+          errorMessage.textContent = "Too many attempts. Wait about 15 minutes and try again.";
+          errorMessage.style.display = "block";
+          return;
+        }
+        errorMessage.textContent = "Incorrect password. Try again.";
+
         if (data.success && data.token) {
           sessionStorage.setItem("poc_tab_token", data.token);
 
-          const targetUrl = new URL(targetInput.value || "poc_afscs.php", window.location.origin);
+          let targetUrl = new URL(targetInput.value || "poc_afscs.php", window.location.href);
+          // Never send the token to another website, whatever the link said
+          if (targetUrl.origin !== window.location.origin) {
+            targetUrl = new URL("poc_afscs.php", window.location.href);
+          }
           targetUrl.searchParams.set("poc_token", data.token);
 
           window.location.href = targetUrl.toString();

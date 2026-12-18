@@ -1,4 +1,5 @@
-<?php require('header.php'); ?>
+<?php $page_title = 'UT San Antonio Detachment 842 | Air Force ROTC';
+  require('header.php'); ?>
 <link rel="stylesheet" href="assets/css/index.css">
 
  <!-- Begin Page Content -->
@@ -328,6 +329,18 @@
                 Next
             </span>
 
+        </button>
+
+
+        <!-- Pause / play (WCAG 2.2.2: moving content needs a way to stop it) -->
+
+        <button
+            type="button"
+            class="carousel-pause"
+            id="carouselPause"
+            aria-label="Pause slideshow"
+            aria-pressed="false">
+            Pause
         </button>
 
     </div>
@@ -804,5 +817,7 @@
 
 
 </section>
+
+<script src="assets/js/carousel-controls.js"></script>
 
 <?php require('footer.php'); ?>

@@ -1,0 +1,40 @@
+/* privacy.php */
+.legal-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+  color: var(--text);
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.65;
+}
+
+.legal-page .section-label {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: var(--air-force-blue);
+}
+
+.legal-page h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.7rem;
+  color: var(--navy);
+  margin-bottom: 1.5rem;
+}
+
+.legal-page h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin: 2.25rem 0 0.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.legal-page a {
+  color: var(--air-force-blue);
+  text-decoration: underline;
+}

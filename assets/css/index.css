@@ -1520,3 +1520,25 @@ a {
     }
 
 }
+
+/* Slideshow pause / play button */
+.carousel-pause {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    z-index: 6;
+    padding: 6px 14px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #fff;
+    background: rgba(7, 26, 51, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+}
+
+.carousel-pause:hover,
+.carousel-pause:focus-visible {
+    background: var(--utsa-orange, #F15A24);
+}

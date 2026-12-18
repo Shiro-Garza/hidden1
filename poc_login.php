@@ -3,12 +3,11 @@
 
 require_once __DIR__ . '/poc_config.php';
 
-$target = $_GET['target'] ?? ($_POST['target'] ?? 'poc_afscs.php');
+$target = poc_safe_target((string) ($_GET['target'] ?? ($_POST['target'] ?? '')));
 
+$page_title = 'POC Access | Detachment 842';
 require('header.php');
 ?>
-
-    <title>POC Access | Detachment 842</title>
 
     <style>
         :root {
@@ -197,7 +196,7 @@ require('header.php');
                     </button>
                 </div>
 
-                <p class="error-message" id="error-message">Incorrect password. Try again.</p>
+                <p class="error-message" id="error-message" role="alert">Incorrect password. Try again.</p>
 
                 <button type="submit" class="btn">LOG IN</button>
             </form>

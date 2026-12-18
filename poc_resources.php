@@ -2,29 +2,27 @@
 $poc_required_level = 2;   // optional, 1 is the default
 require_once __DIR__ . '/poc_guard.php';
 ?>
-<?php require('header.php'); ?>
+<?php $page_title = 'POC Resources | Detachment 842'; require('header.php'); ?>
 
     <link rel="stylesheet" href="assets/css/poc_resources.css">
-
-    <title>POC Resources | Detachment 842</title>
 
 <?php
 
 $pocResources = [
         [
                 "title" => "Cadet Duty Descriptions",
-                "link"  => "assets/resources/F26duty.pdf",
+                "link"  => "file.php?f=duty",
                 "image" => "/assets/images/poc_resources/s26dutydesc.jpg",
         ],
         [
                 "title" => "Fall 26 OPLAN",
-                "link"  => "assets/resources/F26oplan.pdf",
+                "link"  => "file.php?f=oplan",
                 "image" => "/assets/images/poc_resources/s26oplan.jpg",
         ],
         [
                 "title" => "Feedback Form",
-                "link"  => "assets/resources/Fall 26 Feedback Form.pdf",
-                "image" => "/assets/images/poc_resources/s26feedback.JPG",
+                "link"  => "file.php?f=feedback",
+                "image" => "/assets/images/poc_resources/s26feedback.jpg",
         ],
         [
                 "title" => "USAF Form 724",
